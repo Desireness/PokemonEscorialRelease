@@ -1,0 +1,14 @@
+#-------------------------------
+[FICHA]
+Name = Ficha
+NamePlural = Fichas
+Pocket = 1
+Price = 0
+Description = Una ficha para el casino y la maquina gacha.
+#-------------------------------
+[FICHA_ORO]
+Name = Ficha dorada
+NamePlural = Fichas doradas
+Pocket = 1
+Price = 0
+Description = Garantiza un premio raro o mejor en la maquina gacha.

@@ -1,0 +1,6 @@
+Name       = Voltseon's Multiplayer Solution
+Version    = 3.0.3
+Essentials = 21.1
+Requires   = rainefallUtils
+Link       = https://eeveeexpo.com/resources/1453/
+Credits    = Voltseon,ThankfulHyena170
