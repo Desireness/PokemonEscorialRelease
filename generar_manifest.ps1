@@ -3,7 +3,7 @@
 $ErrorActionPreference = 'Stop'
 $root = Split-Path -Parent $MyInvocation.MyCommand.Path
 Set-Location $root
-$excluir = '^(\.git/|\.gitignore$|\.gitattributes$|Claude outputs/|Data/_backup|manifest\.txt$|version\.txt$|no_actualizar\.txt$)|\.zip$|\.descarga$'
+$excluir = '^(\.git/|\.gitignore$|\.gitattributes$|Claude outputs/|Data/_backup|manifest\.txt$|version\.txt$|no_actualizar\.txt$|actualizador_log\.txt$)|\.zip$|\.descarga$'
 $out = New-Object System.Collections.Generic.List[string]
 $files = Get-ChildItem -LiteralPath $root -Recurse -File -Force
 $n = 0
