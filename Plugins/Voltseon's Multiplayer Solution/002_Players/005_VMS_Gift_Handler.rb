@@ -60,9 +60,9 @@ module VMS
       $game_temp.vms[:state] = [:idle, nil]
 
       if Game.save
-        VMS.message("\\se[]" + _INTL("{1} saved the game.", $player.name) + "\\me[GUI save game]\\wtnp[30]")
+        VMS.message("\\se[]" + _INTL("{1} ha guardado la partida.", $player.name) + "\\me[GUI save game]\\wtnp[30]")
       else
-        VMS.message("\\se[]" + _INTL("Save failed.") + "\\wtnp[30]")
+        VMS.message("\\se[]" + _INTL("No se ha podido guardar.") + "\\wtnp[30]")
       end
     end
   rescue StandardError => e

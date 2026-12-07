@@ -52,14 +52,14 @@ module VMS
       end
 
       $game_temp.vms[:state] = [:battle_selection, player.id, new_party]
-      if !VMS.await_player_state(player, :battle_selection, _INTL("Waiting for {1} to select Pokémon...", player.name), true, true)
+      if !VMS.await_player_state(player, :battle_selection, _INTL("Esperando a que {1} elija Pokémon...", player.name), true, true)
         $game_temp.vms[:state] = [:idle, nil]
         return
       end
       filtered_opponent_party = player.state[2]
 
       if filtered_opponent_party.nil? || !filtered_opponent_party.is_a?(Array) || filtered_opponent_party.empty?
-        VMS.message(_INTL("Unable to start battle - opponent has no valid Pokémon."))
+        VMS.message(_INTL("No se puede empezar: el rival no tiene Pokémon válidos."))
         $game_temp.vms[:state] = [:idle, nil]
         return
       end
@@ -81,7 +81,7 @@ module VMS
       $game_temp.vms[:state] = [:idle, nil]
       VMS.sync_seed
     rescue StandardError => e
-      VMS.message(_INTL("An error has occurred: {1}", e.message))
+      VMS.message(_INTL("Se ha producido un error: {1}", e.message))
       $player.party = old_party if old_party
       $game_temp.vms[:state] = [:idle, nil]
     end
@@ -237,7 +237,7 @@ class Battle
   class VMS_AI < AI
     def pbDefaultChooseNewEnemy(idxBattler)
       set_up(idxBattler)
-      player_name = $game_temp.vms[:state][1] ? VMS.get_player($game_temp.vms[:state][1])&.name : "Unknown"
+      player_name = $game_temp.vms[:state][1] ? VMS.get_player($game_temp.vms[:state][1])&.name : "Desconocido"
       msgwindow = @battle.scene.sprites["messageWindow"]
       loop do
         player = VMS.get_player($game_temp.vms[:state][1])
@@ -249,7 +249,7 @@ class Battle
           return -1
         end
         if !VMS.is_connected?
-          @battle.pbDisplayPaused(_INTL("You have disconnected..."))
+          @battle.pbDisplayPaused(_INTL("Te has desconectado..."))
           @battle.decision = 2
           msgwindow.visible = false
           msgwindow.setText("")
@@ -267,7 +267,7 @@ class Battle
         if msgwindow.text == ""
           @battle.scene.pbShowWindow(Battle::Scene::MESSAGE_BOX)
           msgwindow.visible = true
-          msgwindow.setText(_INTL("Waiting for {1} to select a new Pokémon...", player.name))
+          msgwindow.setText(_INTL("Esperando a que {1} elija otro Pokémon...", player.name))
           while msgwindow.busy?
             @battle.scene.pbUpdate(msgwindow)
           end
@@ -293,7 +293,7 @@ class Battle
           return
         end
         if !VMS.is_connected?
-          @battle.pbDisplayPaused(_INTL("You have disconnected..."))
+          @battle.pbDisplayPaused(_INTL("Te has desconectado..."))
           @battle.decision = 2
           msgwindow.visible = false
           msgwindow.setText("")
@@ -302,7 +302,7 @@ class Battle
         if player.state&.length >= 1 && player.state[0] == :idle
           msgwindow.visible = false
           msgwindow.setText("")
-          @battle.pbDisplayPaused(_INTL("{1} has forfeited.", player_name))
+          @battle.pbDisplayPaused(_INTL("{1} se ha rendido.", player_name))
           @battle.decision = 1
           return
         end
@@ -368,7 +368,7 @@ class Battle
               when :Call
                 msgwindow.visible = false
                 msgwindow.setText("")
-                @battle.pbDisplayPaused(_INTL("{1} has forfeited.", player_name))
+                @battle.pbDisplayPaused(_INTL("{1} se ha rendido.", player_name))
                 @battle.decision = 1
                 return
               end
@@ -380,7 +380,7 @@ class Battle
         if msgwindow.text == ""
           @battle.scene.pbShowWindow(Battle::Scene::MESSAGE_BOX)
           msgwindow.visible = true
-          msgwindow.setText(_INTL("Waiting for {1} to select a move...", player_name))
+          msgwindow.setText(_INTL("Esperando a que {1} elija movimiento...", player_name))
           while msgwindow.busy?
             @battle.scene.pbUpdate(msgwindow)
           end
@@ -400,11 +400,11 @@ class Battle::Scene
 
     shadowTrainer = false
     cmds = [
-      _INTL("What will\n{1} do?", @battle.battlers[idxBattler].name),
-      _INTL("Fight"),
-      _INTL("Bag"),
+      _INTL("¿Qué debería hacer\n{1}?", @battle.battlers[idxBattler].name),
+      _INTL("Luchar"),
+      _INTL("Mochila"),
       _INTL("Pokémon"),
-      (firstAction) ? _INTL("Run") : _INTL("Cancel")
+      (firstAction) ? _INTL("Huir") : _INTL("Cancelar")
     ]
     ret = pbCommandMenuEx(idxBattler, cmds, (firstAction) ? 0 : 1)
     ret = -1 if ret == 3 && !firstAction

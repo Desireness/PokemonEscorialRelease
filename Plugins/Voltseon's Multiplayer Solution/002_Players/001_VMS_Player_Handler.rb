@@ -152,7 +152,7 @@ module VMS
       return
     end
     loop do
-      choice = VMS.message(VMS::INTERACTION_CHOICE, ["Swap", "Trade", "Battle", "Gift", "Cancel"])
+      choice = VMS.message(VMS::INTERACTION_CHOICE, ["Hablar", "Intercambiar", "Combatir", "Regalar", "Cancelar"])
       case choice
       when 0
         $game_temp.vms[:state] = [:interact_switch, id]
@@ -194,14 +194,14 @@ module VMS
           VMS.message(_INTL(VMS::INTERACTION_NO_BATTLE_MESSAGE, player_name))
           next
         end
-        battle_type_choice = VMS.message(VMS::SELECT_BATTLE_TYPE_MESSAGE, [VMS::BATTLE_TYPE_SINGLE, VMS::BATTLE_TYPE_DOUBLE, _INTL("Cancel")])
+        battle_type_choice = VMS.message(VMS::SELECT_BATTLE_TYPE_MESSAGE, [VMS::BATTLE_TYPE_SINGLE, VMS::BATTLE_TYPE_DOUBLE, _INTL("Cancelar")])
         case battle_type_choice
         when 0 then type = :single
         when 1 then type = :double
         else next
         end
-        size_choices = (type == :single) ? [VMS::PARTY_SIZE_3, VMS::PARTY_SIZE_6, _INTL("No Limit")] : [VMS::PARTY_SIZE_4, VMS::PARTY_SIZE_6, _INTL("No Limit")]
-        size_choice = VMS.message(VMS::SELECT_PARTY_SIZE_MESSAGE, size_choices + [_INTL("Cancel")])
+        size_choices = (type == :single) ? [VMS::PARTY_SIZE_3, VMS::PARTY_SIZE_6, _INTL("Sin límite")] : [VMS::PARTY_SIZE_4, VMS::PARTY_SIZE_6, _INTL("Sin límite")]
+        size_choice = VMS.message(VMS::SELECT_PARTY_SIZE_MESSAGE, size_choices + [_INTL("Cancelar")])
         if size_choice == size_choices.length
           next
         end
@@ -232,7 +232,7 @@ module VMS
         VMS.start_battle(player, type, size, battle_seed)
         break
       when 3
-        gift_choice = VMS.message(VMS::GIFT_TYPE_CHOICE, [_INTL("Item"), _INTL("Money"), _INTL("Cancel")])
+        gift_choice = VMS.message(VMS::GIFT_TYPE_CHOICE, [_INTL("Objeto"), _INTL("Dinero"), _INTL("Cancelar")])
         case gift_choice
         when 0
           item = VMS.choose_giftable_item

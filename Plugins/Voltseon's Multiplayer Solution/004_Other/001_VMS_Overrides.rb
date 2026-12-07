@@ -405,7 +405,7 @@ class PokemonPauseMenu
   def pbShowInfo
     vms_pbShowInfo
     if VMS.is_connected? && VMS::SHOW_CLUSTER_ID_IN_PAUSE_MENU
-      @scene.pbShowInfo(_INTL("Cluster ID: {1}", VMS.get_cluster_id))
+      @scene.pbShowInfo(_INTL("Sala: {1}", VMS.get_cluster_id))
     end
   end
 end
@@ -490,13 +490,13 @@ MenuHandlers.add(:pause_menu, :vms, {
     menu.pbHideMenu
 
     if VMS::USE_EXTERNAL_SERVER
-      mode_choices = ["Local Play", "Online Play", "Cancel"]
-      mode_choice = VMS.message(_INTL("Choose a play mode:"), mode_choices, -1)
+      mode_choices = ["Juego local", "Juego online", "Cancelar"]
+      mode_choice = VMS.message(_INTL("Elige el modo de juego:"), mode_choices, -1)
 
       case mode_choice
       when 0
         $game_temp.vms[:using_external_server] = false
-        choices = ["Host Game", "Join Server", "Cancel"]
+        choices = ["Crear partida", "Unirse a partida", "Cancelar"]
         choice = VMS.message(VMS::MENU_CHOICES_MESSAGE, choices, -1)
         case choice
         when 0
@@ -505,7 +505,7 @@ MenuHandlers.add(:pause_menu, :vms, {
           VMS.join(0)
         when 1
           VMS.target_host = "127.0.0.1"
-          ip = pbEnterBoxName(_INTL("Enter Server IPv4"), 0, 15, VMS.target_host)
+          ip = pbEnterBoxName(_INTL("IP del anfitrión"), 0, 15, VMS.target_host)
           if !ip.nil? && ip != ""
             VMS.target_host = ip
             VMS.join(0)
@@ -522,7 +522,7 @@ MenuHandlers.add(:pause_menu, :vms, {
 
       when 1
         $game_temp.vms[:using_external_server] = true
-        choices = ["Create cluster", "Browse clusters", "Cancel"]
+        choices = ["Crear sala", "Ver salas", "Cancelar"]
         choice = VMS.message(VMS::MENU_CHOICES_MESSAGE, choices, -1)
         case choice
         when 0
@@ -541,9 +541,9 @@ MenuHandlers.add(:pause_menu, :vms, {
           else
             cluster_choices = []
             clusters.each do |cluster|
-              cluster_choices.push("Cluster #{cluster[:id]} (#{cluster[:player_count]}/4 players)")
+              cluster_choices.push("Sala #{cluster[:id]} (#{cluster[:player_count]}/4 jugadores)")
             end
-            cluster_choices.push("Cancel")
+            cluster_choices.push("Cancelar")
 
             cluster_choice = VMS.message(VMS::SELECT_CLUSTER_MESSAGE, cluster_choices, -1)
 
@@ -569,7 +569,7 @@ MenuHandlers.add(:pause_menu, :vms, {
       end
     else
       $game_temp.vms[:using_external_server] = false
-      choices = ["Host Game", "Join Server", "Cancel"]
+      choices = ["Crear partida", "Unirse a partida", "Cancelar"]
       choice = VMS.message(VMS::MENU_CHOICES_MESSAGE, choices, -1)
       case choice
       when 0
@@ -578,7 +578,7 @@ MenuHandlers.add(:pause_menu, :vms, {
         VMS.join(0)
       when 1
         VMS.target_host = "127.0.0.1"
-        ip = pbEnterBoxName(_INTL("Enter Server IPv4"), 0, 15, VMS.target_host)
+        ip = pbEnterBoxName(_INTL("IP del anfitrión"), 0, 15, VMS.target_host)
         if !ip.nil? && ip != ""
           VMS.target_host = ip
           VMS.join(0)
@@ -600,7 +600,7 @@ MenuHandlers.add(:pause_menu, :vms, {
 })
 
 MenuHandlers.add(:pause_menu, :vms_disconnect, {
-  "name"      => "Disconnect",
+  "name"      => "Desconectarse",
   "order"     => 45,
   "condition" => proc { VMS::ACCESSIBLE_PROC.call && VMS::ACCESSIBLE_FROM_PAUSE_MENU && VMS.is_connected? },
   "effect"    => proc { |menu|

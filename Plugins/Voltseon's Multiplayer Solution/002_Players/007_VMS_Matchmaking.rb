@@ -6,7 +6,7 @@ module VMS
       VMS.message(VMS::MM_NOT_CONNECTED_MESSAGE)
       return
     end
-    choices = [VMS::MM_BATTLE_MENU_NAME, VMS::MB_MENU_NAME, VMS::MM_TRADE_MENU_NAME, _INTL("Cancel")]
+    choices = [VMS::MM_BATTLE_MENU_NAME, VMS::MB_MENU_NAME, VMS::MM_TRADE_MENU_NAME, _INTL("Cancelar")]
     choice = VMS.message(VMS::MENU_CHOICES_MESSAGE, choices, -1)
     case choice
     when 0 then VMS.open_battle_matchmaking_menu
@@ -86,15 +86,15 @@ module VMS
       return
     end
 
-    battle_type_choice = VMS.message(VMS::SELECT_BATTLE_TYPE_MESSAGE, [VMS::BATTLE_TYPE_SINGLE, VMS::BATTLE_TYPE_DOUBLE, _INTL("Cancel")])
+    battle_type_choice = VMS.message(VMS::SELECT_BATTLE_TYPE_MESSAGE, [VMS::BATTLE_TYPE_SINGLE, VMS::BATTLE_TYPE_DOUBLE, _INTL("Cancelar")])
     case battle_type_choice
     when 0 then type = :single
     when 1 then type = :double
     else return
     end
 
-    size_choices = (type == :single) ? [VMS::PARTY_SIZE_3, VMS::PARTY_SIZE_6, _INTL("No Limit")] : [VMS::PARTY_SIZE_4, VMS::PARTY_SIZE_6, _INTL("No Limit")]
-    size_choice = VMS.message(VMS::SELECT_PARTY_SIZE_MESSAGE, size_choices + [_INTL("Cancel")])
+    size_choices = (type == :single) ? [VMS::PARTY_SIZE_3, VMS::PARTY_SIZE_6, _INTL("Sin límite")] : [VMS::PARTY_SIZE_4, VMS::PARTY_SIZE_6, _INTL("Sin límite")]
+    size_choice = VMS.message(VMS::SELECT_PARTY_SIZE_MESSAGE, size_choices + [_INTL("Cancelar")])
     return if size_choice == size_choices.length
     if size_choice == 2
       size = nil

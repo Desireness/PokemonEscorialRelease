@@ -625,3 +625,27 @@ BattleBack = indoor1
 [132]   # Casa del pescador retirado
 Outdoor = false
 ShowArea = false
+#-------------------------------
+[133]   # Tienda del mercader de especias
+Outdoor = false
+ShowArea = false
+#-------------------------------
+[134]   # Casa del payaso
+Outdoor = false
+ShowArea = false
+#-------------------------------
+[135]   # Casa de la señora de luto
+Outdoor = false
+ShowArea = false
+#-------------------------------
+[136]   # Casa del señor de la despensa
+Outdoor = false
+ShowArea = false
+#-------------------------------
+[137]   # Desván de la despensa
+Outdoor = false
+ShowArea = false
+#-------------------------------
+[138]   # Taller del ingeniero de Renfe
+Outdoor = false
+ShowArea = false

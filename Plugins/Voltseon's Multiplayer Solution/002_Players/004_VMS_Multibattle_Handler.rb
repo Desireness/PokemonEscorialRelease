@@ -153,7 +153,7 @@ module VMS
       filled = lb[:slots].values.count { |s| !s.nil? }
       "Lobby #{lb[:lobby_id]} (#{filled}/4)"
     end
-    choices << VMS::MB_CREATE_LOBBY_OPTION << _INTL("Cancel")
+    choices << VMS::MB_CREATE_LOBBY_OPTION << _INTL("Cancelar")
     choice = VMS.message(VMS::MB_MENU_TITLE, choices)
     return if choice.nil? || choice == choices.length - 1
     if choice < lobbies.length
@@ -165,7 +165,7 @@ module VMS
 
   def self.create_multibattle_lobby
     lobby_id = rand(10000...99999)
-    team_choices = [VMS::MB_TEAM_0_SLOT_0, VMS::MB_TEAM_1_SLOT_0, _INTL("Cancel")]
+    team_choices = [VMS::MB_TEAM_0_SLOT_0, VMS::MB_TEAM_1_SLOT_0, _INTL("Cancelar")]
     choice = VMS.message(VMS::MB_SELECT_TEAM_MESSAGE, team_choices)
     return if choice.nil? || choice == 2
     team_idx = choice
@@ -186,7 +186,7 @@ module VMS
     end
     open_slots = [[0,0],[0,1],[1,0],[1,1]].select { |pair| lobby_data[:slots][pair].nil? }
     slot_choices = open_slots.map { |t,s| VMS::MB_SLOT_LABELS[[t,s]] || "Team #{t} Slot #{s}" }
-    slot_choices << _INTL("Cancel")
+    slot_choices << _INTL("Cancelar")
     choice = VMS.message(VMS::MB_SELECT_TEAM_MESSAGE, slot_choices)
     return if choice.nil? || choice == open_slots.length
     team_idx, slot_idx = open_slots[choice]
@@ -206,7 +206,7 @@ module VMS
       VMS.scene_update
       VMS.mb_resolve_slot_conflict
       lobby = VMS.get_multibattle_lobbies.find { |lb| lb[:lobby_id] == lobby_id }
-      lines = ["Multi Battle Lobby #{lobby_id}"]
+      lines = ["Sala de combate múltiple #{lobby_id}"]
       [[0,0],[0,1],[1,0],[1,1]].each do |pair|
         entry      = lobby&.dig(:slots, pair)
         slot_label = VMS::MB_SLOT_LABELS[pair] || "Team #{pair[0]} Slot #{pair[1]}"
@@ -218,7 +218,7 @@ module VMS
           lines << "#{slot_label}: <empty>"
         end
       end
-      lines << "" << "Press BACK to leave"
+      lines << "" << "Pulsa ATRÁS para salir"
       msgwindow.setText(lines.join("\n"))
       msgwindow.update
       if Input.trigger?(Input::BACK)
@@ -476,7 +476,7 @@ class Battle
       global_idx = l2g[idxBattler]
 
       remote_player = VMS.mb_get_player_for_global_battler(global_idx)
-      remote_name   = remote_player&.name || "Unknown"
+      remote_name   = remote_player&.name || "Desconocido"
       msgwindow     = @battle.scene.sprites["messageWindow"]
 
       loop do
@@ -484,14 +484,14 @@ class Battle
         remote_player = VMS.mb_get_player_for_global_battler(global_idx)
 
         if remote_player.nil? || remote_player.state[0] == :idle
-          @battle.pbDisplayPaused(_INTL("{1} has disconnected.", remote_name))
+          @battle.pbDisplayPaused(_INTL("{1} se ha desconectado.", remote_name))
           @battle.decision = 1
           msgwindow.visible = false
           msgwindow.setText("")
           return
         end
         unless VMS.is_connected?
-          @battle.pbDisplayPaused(_INTL("You have disconnected..."))
+          @battle.pbDisplayPaused(_INTL("Te has desconectado..."))
           @battle.decision = 2
           msgwindow.visible = false
           msgwindow.setText("")
@@ -503,7 +503,7 @@ class Battle
           msgwindow.visible = false
           msgwindow.setText("")
           if st[5]&.first == :Call
-            @battle.pbDisplayPaused(_INTL("{1} has forfeited.", remote_name))
+            @battle.pbDisplayPaused(_INTL("{1} se ha rendido.", remote_name))
             @battle.decision = 1
             return
           end
@@ -514,7 +514,7 @@ class Battle
         if msgwindow.text.to_s == ""
           @battle.scene.pbShowWindow(Battle::Scene::MESSAGE_BOX)
           msgwindow.visible = true
-          msgwindow.setText(_INTL("Waiting for {1}...", remote_name))
+          msgwindow.setText(_INTL("Esperando a {1}...", remote_name))
           while msgwindow.busy?
             @battle.scene.pbUpdate(msgwindow)
           end
@@ -530,7 +530,7 @@ class Battle
       global_idx = l2g[idxBattler]
 
       remote_player = VMS.mb_get_player_for_global_battler(global_idx)
-      remote_name   = remote_player&.name || "Unknown"
+      remote_name   = remote_player&.name || "Desconocido"
       msgwindow     = @battle.scene.sprites["messageWindow"]
 
       loop do
@@ -538,14 +538,14 @@ class Battle
         remote_player = VMS.mb_get_player_for_global_battler(global_idx)
 
         if remote_player.nil? || remote_player.state[0] == :idle
-          @battle.pbDisplayPaused(_INTL("{1} has disconnected.", remote_name))
+          @battle.pbDisplayPaused(_INTL("{1} se ha desconectado.", remote_name))
           @battle.decision = 1
           msgwindow.visible = false
           msgwindow.setText("")
           return -1
         end
         unless VMS.is_connected?
-          @battle.pbDisplayPaused(_INTL("You have disconnected..."))
+          @battle.pbDisplayPaused(_INTL("Te has desconectado..."))
           @battle.decision = 2
           msgwindow.visible = false
           msgwindow.setText("")
@@ -569,7 +569,7 @@ class Battle
         if msgwindow.text.to_s == ""
           @battle.scene.pbShowWindow(Battle::Scene::MESSAGE_BOX)
           msgwindow.visible = true
-          msgwindow.setText(_INTL("Waiting for {1} to pick a Pokémon...", remote_name))
+          msgwindow.setText(_INTL("Esperando a que {1} elija un Pokémon...", remote_name))
           while msgwindow.busy?
             @battle.scene.pbUpdate(msgwindow)
           end

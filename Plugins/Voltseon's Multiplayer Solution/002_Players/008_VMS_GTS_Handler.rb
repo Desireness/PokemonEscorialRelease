@@ -136,7 +136,7 @@ module VMS
       return
     end
     loop do
-      choices = [VMS::GTS_MENU_BROWSE, VMS::GTS_MENU_LIST_POKEMON, VMS::GTS_MENU_LIST_ITEM, VMS::GTS_MENU_MY_LISTINGS, _INTL("Cancel")]
+      choices = [VMS::GTS_MENU_BROWSE, VMS::GTS_MENU_LIST_POKEMON, VMS::GTS_MENU_LIST_ITEM, VMS::GTS_MENU_MY_LISTINGS, _INTL("Cancelar")]
       choice = VMS.message(VMS::GTS_MENU_TITLE, choices, -1)
       case choice
       when 0 then VMS.gts_browse_menu
@@ -155,7 +155,7 @@ module VMS
       return
     end
     choices = listings.map { |l| _INTL("{1} - ${2} ({3})", l[:summary], l[:price], l[:seller_name]) }
-    choices.push(_INTL("Cancel"))
+    choices.push(_INTL("Cancelar"))
     choice = VMS.message(VMS::GTS_BROWSE_TITLE, choices, -1)
     return if choice.nil? || choice < 0 || choice >= listings.length
     VMS.gts_listing_details_menu(listings[choice])
@@ -167,7 +167,7 @@ module VMS
       options = []
       options.push([:summary, VMS::GTS_MENU_VIEW_SUMMARY]) if listing[:kind] == :pokemon
       options.push(is_own ? [:take_back, VMS::GTS_MENU_TAKE_BACK] : [:claim, VMS::GTS_MENU_CLAIM])
-      options.push([:back, _INTL("Back")])
+      options.push([:back, _INTL("Volver")])
 
       message = _INTL(VMS::GTS_LISTING_DETAILS_MESSAGE, listing[:summary], listing[:seller_name], listing[:price])
       choice = VMS.message(message, options.map { |o| o[1] }, -1)
@@ -328,7 +328,7 @@ module VMS
     end
 
     choices = listings.map { |l| _INTL("{1} - ${2} [{3}]", l[:summary], l[:price], status_label.call(l[:status])) }
-    choices.push(_INTL("Cancel"))
+    choices.push(_INTL("Cancelar"))
     choice = VMS.message(VMS::GTS_MY_LISTINGS_TITLE, choices, -1)
     return if choice.nil? || choice < 0 || choice >= listings.length
     listing = listings[choice]

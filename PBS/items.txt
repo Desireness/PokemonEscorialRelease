@@ -7267,3 +7267,20 @@ Pocket = 8
 Price = 0
 Flags = KeyItem
 Description = Un billete de tren con el sello de RENFE. Alguien de la estación lo estará buscando.
+#-------------------------------
+[ESPECIAINVERSA]
+Name = Especia Inversa
+NamePlural = Especias Inversas
+Pocket = 2
+Price = 15000
+FieldUse = OnPokemon
+Flags = Fling_10
+Description = Especia de dudosa procedencia. Invierte la naturaleza del Pokémon: lo que subía pasa a bajar y lo que bajaba pasa a subir.
+#-------------------------------
+[PIEZAMETALICA]
+Name = Pieza metálica
+NamePlural = Piezas metálicas
+Pocket = 8
+Price = 0
+Flags = KeyItem
+Description = Un trozo de metal de alguna máquina antigua. Al ingeniero de detrás de la Renfe le vendría de perlas.
