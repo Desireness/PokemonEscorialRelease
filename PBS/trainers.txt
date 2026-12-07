@@ -634,3 +634,15 @@ Pokemon = SCOVILLAIN,24
 	Item = WACANBERRY
 	Nature = MODEST
 	Moves = FLAMETHROWER,GIGADRAIN,GROWTH,PROTECT
+#-------------------------------
+[POKEMANIAC,Álvaro]
+LoseText = Mis fósiles... digo, mis Pokémon... ¡bah!
+Pokemon = RHYHORN,24
+Pokemon = CUBONE,25
+Pokemon = TEDDIURSA,25
+#-------------------------------
+[CHANNELER,Encarna]
+LoseText = Los espíritus me dijeron que ganarías... y no les hice caso.
+Pokemon = GASTLY,25
+Pokemon = DUSKULL,25
+Pokemon = MISDREAVUS,26

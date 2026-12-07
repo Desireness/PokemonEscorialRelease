@@ -667,3 +667,29 @@ ShowArea = false
 SnapEdges = true
 Outdoor = false
 ShowArea = false
+#-------------------------------
+[139]   # Calle de los Jardines
+Outdoor = true
+SnapEdges = true
+ShowArea = true
+LocationSign = Pt town
+BattleBack = city
+#-------------------------------
+[140]   # Calle de la Iglesia
+Outdoor = true
+SnapEdges = true
+ShowArea = true
+LocationSign = Pt town
+BattleBack = city
+#-------------------------------
+[141]   # Casa del abuelo
+Outdoor = false
+SnapEdges = true
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[142]   # Casa de la estudiante
+Outdoor = false
+SnapEdges = true
+ShowArea = false
+BattleBack = indoor1

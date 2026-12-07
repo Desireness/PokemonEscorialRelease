@@ -1768,3 +1768,14 @@ Land,21
     1,ZORUA,24
     1,SINISTEA,24
 #-------------------------------
+[140] # Calle de la Iglesia
+Land,21
+    20,CHINGLING,15,18
+    20,NATU,15,18
+    15,BRONZOR,16,19
+    15,DUSKULL,15,18
+    10,MISDREAVUS,16,19
+    10,RALTS,15,17
+    9,YAMASK,16,19
+    1,SPIRITOMB,19
+#-------------------------------
