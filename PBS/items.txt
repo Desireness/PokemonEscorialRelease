@@ -7284,3 +7284,12 @@ Pocket = 8
 Price = 0
 Flags = KeyItem
 Description = Un trozo de metal de alguna máquina antigua. Al ingeniero de detrás de la Renfe le vendría de perlas.
+#-------------------------------
+[VSSEEKER]
+Name = Buscapelea
+NamePlural = Buscapeleas
+Pocket = 8
+Price = 0
+FieldUse = Direct
+Flags = KeyItem
+Description = Aparato que localiza a los entrenadores derrotados que quieren revancha. Se recarga andando 100 pasos.

@@ -505,7 +505,7 @@ LoseText = Me has cortado el rollo.
 Pokemon = SKITTY,26
 Pokemon = SWABLU,27
 #-------------------------------
-[SEGARRO,Kevin]
+[BIKER,Kevin]
 LoseText = Me has quitado hasta el pedo.
 Pokemon = KOFFING,26
 Pokemon = GRIMER,27
@@ -525,7 +525,7 @@ LoseText = Ni mi guitarra suena tan mal como yo.
 Pokemon = ELECTRIKE,26
 Pokemon = LOUDRED,27
 #-------------------------------
-[DJ,Sergio]
+[ROCKER,Sergio]
 LoseText = Se me ha rayado el vinilo.
 Pokemon = NOIBAT,27
 Pokemon = LOUDRED,28
@@ -535,7 +535,7 @@ LoseText = Me he dejado los frenos en casa.
 Pokemon = DODUO,27
 Pokemon = ELECTRIKE,28
 #-------------------------------
-[HITBOY,Kike]
+[YOUNGSTER,Kike]
 LoseText = Esto no me pasaba en el Fortnite.
 Pokemon = SCRAGGY,28
 Pokemon = GOLBAT,28
@@ -596,3 +596,41 @@ Pokemon = GYARADOS,31
 	IV = 31,31,31,31,31,31
 	EV = 4,252,0,252,0,0
 	Moves = DRAGONDANCE,WATERFALL,BOUNCE,ICEFANG
+#-------------------------------
+[LEADER_JAVI,Javi]
+LoseText = ¿Te renta explorar manin?
+Pokemon = LANTURN,24
+	Ability = VOLTABSORB
+	Item = SITRUSBERRY
+	Nature = MODEST
+	Moves = DISCHARGE,SCALD,ICEBEAM,PROTECT
+Pokemon = MARSHTOMP,24
+	Ability = DAMP
+	Item = PASSHOBERRY
+	Nature = ADAMANT
+	Moves = EARTHQUAKE,ROCKSLIDE,AQUAJET,PROTECT
+Pokemon = TOTODILE,24
+	Form = 1
+	Ability = IMPULSOSCOVILLAIN
+	Item = LIFEORB
+	Nature = ADAMANT
+	Moves = PATINACUATICO,CRUNCH,ICEFANG,PROTECT
+#-------------------------------
+[LEADER_GERAL,Geral]
+LoseText = ...Nada mal.
+Pokemon = FLETCHINDER,24
+	Ability = GALEWINGS
+	Item = FOCUSSASH
+	Nature = JOLLY
+	Moves = TAILWIND,ACROBATICS,FLAMECHARGE,PROTECT
+Pokemon = MAGMAR,24
+	Ability = FLAMEBODY
+	Item = EVIOLITE
+	Nature = TIMID
+	Moves = FOLLOWME,HEATWAVE,TAUNT,PROTECT
+Pokemon = SCOVILLAIN,24
+	Form = 2
+	Ability = IMPULSOTOTODILE
+	Item = WACANBERRY
+	Nature = MODEST
+	Moves = FLAMETHROWER,GIGADRAIN,GROWTH,PROTECT

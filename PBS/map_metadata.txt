@@ -554,29 +554,34 @@ Outdoor = true
 SnapEdges = true
 #-------------------------------
 [120]   # Av. Reyes Católicos
+SnapEdges = true
 Outdoor = true
 ShowArea = true
 LocationSign = Pt route
 BattleBack = forest
 #-------------------------------
 [121]   # Jardines de la Casita
+SnapEdges = true
 Outdoor = true
 ShowArea = true
 LocationSign = Pt park
 BattleBack = field
 #-------------------------------
 [122]   # Casita del Príncipe
+SnapEdges = true
 ShowArea = true
 LocationSign = Pt city
 BattleBack = indoor1
 #-------------------------------
 [123]   # Cuesta de San Lorenzo
+SnapEdges = true
 Outdoor = true
 ShowArea = true
 LocationSign = Pt town
 BattleBack = city
 #-------------------------------
 [124]   # Bosque de la Manguilla
+SnapEdges = true
 Outdoor = false
 ShowArea = true
 LocationSign = Pt forest
@@ -588,64 +593,77 @@ SnapEdges = true
 BattleBack = indoor1
 #-------------------------------
 [126]   # Lonja del Monasterio
+SnapEdges = true
 Outdoor = true
 ShowArea = true
 LocationSign = Pt town
 BattleBack = city
 #-------------------------------
 [127]   # Calle Floridablanca
+SnapEdges = true
 Outdoor = true
 ShowArea = true
 LocationSign = Pt town
 BattleBack = city
 #-------------------------------
 [128]   # Plaza de la Constitución
+SnapEdges = true
 Outdoor = true
 ShowArea = true
 LocationSign = Pt town
 BattleBack = city
 #-------------------------------
 [129]   # Calle del Rey
+SnapEdges = true
 Outdoor = true
 ShowArea = true
 LocationSign = Pt town
 BattleBack = city
 #-------------------------------
 [130]   # Calle del Gimnasio
+SnapEdges = true
 Outdoor = true
 ShowArea = true
 LocationSign = Pt town
 BattleBack = city
 #-------------------------------
 [131]   # Gimnasio de Hernán
+SnapEdges = true
 Outdoor = false
 ShowArea = true
 BattleBack = indoor1
 #-------------------------------
 [132]   # Casa del pescador retirado
+SnapEdges = true
 Outdoor = false
 ShowArea = false
 #-------------------------------
 [133]   # Tienda del mercader de especias
+SnapEdges = true
 Outdoor = false
 ShowArea = false
 #-------------------------------
 [134]   # Casa del payaso
+SnapEdges = true
 Outdoor = false
 ShowArea = false
 #-------------------------------
 [135]   # Casa de la señora de luto
+SnapEdges = true
 Outdoor = false
 ShowArea = false
 #-------------------------------
 [136]   # Casa del señor de la despensa
+SnapEdges = true
 Outdoor = false
 ShowArea = false
 #-------------------------------
 [137]   # Desván de la despensa
+SnapEdges = true
 Outdoor = false
 ShowArea = false
 #-------------------------------
 [138]   # Taller del ingeniero de Renfe
+SnapEdges = true
 Outdoor = false
 ShowArea = false

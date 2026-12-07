@@ -107,7 +107,6 @@
 0185a7456b08ecc9681eff17252e5aeffff97fa0|1035|Graphics/Pokemon/Icons shiny/CHARMELEON.png
 0186fc08fe2d852b0beadcb0f46a47a12afa6248|2271|Graphics/Pokemon/Back/CHATOT.png
 018bc8da8796952ebd8715b25d2d0e6a92cd689b|1553|Graphics/Pokemon/Front/WORMADAM.png
-019234cf55a4fbf514ded4579eac7da0e9e71fd0|26582|Data/Animations.rxdata
 0194941f82b3afe1938ed4a2bfc9b6971e0fea6d|969|Graphics/UI/Location/Pt town.png
 019f0c22d33fd48042eb830697bbcdc9ba3b013d|1904|Graphics/Pokemon/Icons/KABUTOPS.png
 01a3d314f7ebb16122d8c79ebb5b936e50547133|2077|Graphics/Pokemon/Back shiny/SWALOT_female.png
@@ -269,6 +268,7 @@
 03ff2293c06b0348580fb94feb0e2b512122db20|3266|Graphics/Characters/Followers shiny/CHEWTLE.png
 0405b0c56824ff2cbf01e89b80ff371fb19a9727|4508|Graphics/Items/WATERGEM.png
 040769b65cfe3f6c303e8ba4184175739a50ecf1|3613|Graphics/Characters/trainer_BIKER.png
+040d7c26ac135d7822298fb1eb1334c27e4ff2be|9097|Graphics/Trainers/DJ.png
 0413061b216eba7f34ee0681a881c7ad01b57852|2472|Graphics/Pictures/Balls/ball_REPEATBALL.png
 0417c340ef7a8f813260c1fe1ba802558d15817d|6012|Audio/SE/Anim/Slash1.ogg
 04193d260797c9703d8faee1663edba483efffdf|1931|Graphics/Pokemon/Back/CRAMORANT.png
@@ -670,6 +670,7 @@
 0847f25c3f65bcc2d3839aebe4a4da33483c30b6|1012|Graphics/Items/ESPECIAINVERSA.png
 084b0491474cd3db06f800cf47839257caad7a21|1544|Graphics/Pokemon/Back shiny/UNOWN_7.png
 0851ffd91c796a198a7a93314b19e22818d6dcc4|1790|Graphics/Pokemon/Back/TAILLOW.png
+0855fdfef6afb8a44cacfa0524a885bdf0c4d42d|5933|Plugins/Escorial_Fixes/buscapelea.rb
 08572052b53e959460c5d4ebfe4c47004d356298|1070|Graphics/Pokemon/Front/SUNKERN.png
 08575bf883a296c78e31cde23d22a9f79d9b6128|5511|Graphics/Pokemon/Front shiny/GROUDON_1.png
 08594d5c3138b717588639ba336b111c1b04edb9|3459|Graphics/Pokemon/Front/SIMISAGE.png
@@ -681,6 +682,7 @@
 08679814733ac9f0a8ba769be866716e65442ac2|2156|Graphics/Pokemon/Back shiny/DUSCLOPS.png
 086a222f82451cccbd310373dd9fbf0a1e43ca47|2518|Graphics/Animations/PRAS- Coil.png
 086db5a95c673ac2ca2bd49a4649975e92c87cb9|18738|Graphics/Pokemon/Back/SILVALLY_7.png
+0872004dd55bd8a514a06d27d79ab979130f005a|26116|Data/encounters.dat
 087eacf3e723a0fd622c025d6989522006eb028b|719|Graphics/UI/Summary/icon_ball_SAFARIBALL.png
 0883046635f1550da1a1670f0eccf1aafe35363e|1533|Graphics/Battlebacks/sand_base1.png
 0883941e86c0e8e803976fa1e3dc6b648fe211bd|120|Graphics/UI/Summary/overlay_hp.png
@@ -1172,7 +1174,6 @@
 0f488345421a06be3992864afcfed6695b6f4bfb|15375|Audio/SE/Cries/RAYQUAZA.ogg
 0f4afdfc8e4cf4ae540d0db19571502dfb8f1d63|2122|Graphics/Pokemon/Back/GRAVELER.png
 0f4fb5902e0d23df044f40088e2194f321c7fbef|3049|Graphics/Pokemon/Icons/ZACIAN.png
-0f52ff7f293a0299d0ef2b25c230379d6da1b59d|5884|Data/System.rxdata
 0f55388e93c1e722aa03c192159116d1d89e1bee|2206|Graphics/Pokemon/Back/TINKATINK.png
 0f55bbc5d85c2031673e68ac47b31f54962b0fbf|10224|Audio/SE/Cries/FROAKIE.ogg
 0f57ab0d0ff440380d25b8157d9f63feccbac7a2|1089|Graphics/Pokemon/Icons shiny/CARVANHA.png
@@ -1262,7 +1263,6 @@
 1071023be62dd4c5383b244593ea212ccb8ab1f7|15609|Audio/SE/Cries/BIDOOF.ogg
 107176e7d41339a544fbfb58e1f2cb5bd22bfbdc|2507|Graphics/Pokemon/Back shiny/CARNIVINE.png
 107bc72b227dee27ed5212ffdddaacbe22e44140|7116|Audio/SE/Cries/SCORBUNNY.ogg
-107d92a4afd2d7fb3ffca9a9be125032114fcf27|26984|Data/Map124.rxdata
 1081c968bc30e46343e8181e20e8afd65f254d21|930|Graphics/Pokemon/Icons shiny/FRAXURE.png
 108c786500de483e66a53222be9c5836d4ee8b3d|6296|Graphics/Characters/Followers shiny/SANDYSHOCKS.png
 109029e8a0c9f2ebea4ded335f3113edc2ff38a8|5646|Graphics/Characters/Followers/MISMAGIUS.png
@@ -1423,6 +1423,7 @@
 12bfc42904188213610b97eb4721d9dc2aaaff13|1112|Graphics/Pokemon/Front/WIGLETT.png
 12c28d7fde73b757c28c1cfbd6cd04cf82df8d50|5296|Graphics/Characters/Followers shiny/TAPUKOKO.png
 12c8e9adb1ba3c86a4f632765f129e0e581a5f09|4406|Graphics/Characters/Followers shiny/PARASECT.png
+12c9424cbe6e7ee7c58ab4c42a89f3d90cd53dd4|93|Plugins/Escorial_Fixes/meta.txt
 12cb0765c26e039c87879fa31ac01343034ec5e0|4748|Graphics/Characters/Followers/DUSTOX.png
 12d56e3c0a3fd6432350dba82981d0bf0af9643a|3224|Graphics/Pokemon/Front shiny/DACHSBUN.png
 12d65e49b0158d5563be9d6a321ce066b10f5ca1|1340|Graphics/Pokemon/Icons shiny/FLAPPLE.png
@@ -1516,6 +1517,7 @@
 140b029d8cc72467fbf504e551d8d8e1751b9eb3|12862|Audio/SE/Cries/COALOSSAL.ogg
 140e806fc1ceabf7d76b95382a43e4e77b023825|3060|Graphics/Animations/PRAS- Dream Eater.png
 141012e2e68fc2e9b925246200b4e71f751465e2|5884|Graphics/Items/GALARICAWREATH.png
+141480507e60a2044653ef0220c9b71dc81ed2fd|18979|Data/Map080.rxdata
 1416551873e0579339e630a07ed09af30856f9f7|3011|Graphics/Pokemon/Icons/SIRFETCHD.png
 141737d7c3b763d6abc604f3a716991963d0ba9d|20825|Graphics/Animations/PRAS- Savage Spin Out.png
 142068105335174076c4b25b8075c18305b1c13a|25568|Audio/SE/Anim/PRSFX- Round.wav
@@ -1603,6 +1605,7 @@
 154126ef5c502c3c2f85208600f1a6256296a318|5603|Graphics/Characters/Followers/SILVALLY_17.png
 154153949bf69246d8f554a8cca0b19a351007d4|4737|Graphics/Characters/Followers/SNORLAX.png
 1541ed234204e595b95d8a72d573010d138ffc8e|1350|Graphics/Pokemon/Icons shiny/GOLEM.png
+1553628b04bda5d7332203ebcea15dd3ebf049a2|58733|PBS/abilities.txt
 15544d22d84fe461d4c952959fbb4f5393c3163c|2562|Graphics/Pokemon/Icons/EEVEE_2.png
 15544d22d84fe461d4c952959fbb4f5393c3163c|2562|Graphics/Pokemon/Icons/EEVEE_gmax.png
 15564a1e6f2b870e5411f6f7488fad4201701ebf|4486|Graphics/Pokemon/Front shiny/BLASTOISE_1.png
@@ -1647,7 +1650,6 @@
 15c65d43f7d2e8357b7b8d670d85adf3e140319c|1571|Graphics/Pokemon/Front/POPPLIO.png
 15c9b60a64cff3cf789eaed046dfe1f587a39b04|30386|Audio/SE/Anim/PRSFX- Stored Power1.wav
 15cf8402d78b5282d5ce1ee62cc987f91b677573|3017|Graphics/Pokemon/Front shiny/CARKOL.png
-15d6a05b42b8cfd2899b78a22fbedaf429c98157|431|Data/States.rxdata
 15d7bb648af16384d7e1a861471baeccc832a7a3|3453|Graphics/Pokemon/Front shiny/ARCEUS_7.png
 15e3eec74e3be94b9df50719eba06e3e81a20477|9441|Audio/SE/Cries/CRANIDOS.ogg
 15e82db5c51e45c2399eaf280cf2cf36ff294b69|3008|Graphics/Characters/Followers/SHROODLE.png
@@ -1757,6 +1759,7 @@
 177643d18e68ddd0c656f7a3ea44635fd2095654|1773|Graphics/Pokemon/Back/ARCTOVISH.png
 17765e83d1ee1772476f8f3100f25987c47a6e8c|545|Graphics/Pokemon/Icons/CROCALOR.png
 1779cdfe8bafb80ae82ad07fbf61031348d2bf01|2993|Graphics/Animations/Scratch + Shadow Claw.png
+177bcbcd7f8d188781b37e98654112b2c077f620|8186|Graphics/Trainers/VIRTUOSO.png
 177e59b9fbb6ec32d95ac2422d66abc2a545374b|2843|Graphics/Pokemon/Icons/BRELOOM.png
 177f27c97ab0f2a45ba93c45dee93dc8bca88dfa|2335|Graphics/Pokemon/Back shiny/HATTERENE_gmax.png
 178681661dd58b6d4e960184484802f6b8bc2012|5373|Graphics/Pokemon/Front/CHARIZARD.png
@@ -2044,6 +2047,8 @@
 1b06e7c642260aaf00922d47205485158431ebed|2667|Graphics/Pokemon/Back shiny/IRONMOTH.png
 1b07a5f2d843633d74d2080c4680c2b3685126cc|4558|Graphics/Items/XSPATK.png
 1b11d43a0e8fd1e14368c3dfc1eeadc3b7c03188|4561|Graphics/Items/DOWSINGMACHINE.png
+1b128701aca7e038cf49dfed78618a3a16c29dc7|11033|Graphics/Pokemon/Front shiny/SCOVILLAIN_2.png
+1b128701aca7e038cf49dfed78618a3a16c29dc7|11033|Graphics/Pokemon/Front/SCOVILLAIN_2.png
 1b15796713ed0c8bb70a259bbff0207d10e4a7b6|609|Graphics/UI/Pokedex/cursor_list.png
 1b1613c61d39e090654bd19dbdf04ad3c88d8351|2071|Graphics/Pokemon/Back/BRONZOR.png
 1b18e1048d97e9486fe3e244fa8b79d349e5b649|767|Graphics/Pokemon/Icons/WOCHIEN.png
@@ -2435,7 +2440,6 @@
 2050f572f2d07022f9cdd9e190849b846fbc97aa|10872|Audio/SE/Cries/SWALOT.ogg
 2053ef430b2f157d0ae5abaa8e4a574ec5e8d426|4668|Graphics/Items/SACREDASH.png
 2055cb71c0289dd5780d20586d4431547e9ed2f0|4358|Graphics/Items/YELLOWSHARD.png
-20577427c25722c7b16871bdab93e48b37a3d086|13799|Data/Map084.rxdata
 2059c80a46d7a184996b54a4006ae05b3072a743|4902|PBS/Shadow Pok├®mon backup/moves_shadow_pkmn.txt
 2061962c776158e13d4aa2fcc6b5d9da286fc8e5|7431|Audio/SE/Cries/SLAKOTH.ogg
 20642ca5f21fdd2fe745ea479fd4e8b86061f922|6131|Graphics/UI/Storage/box_9.png
@@ -2496,7 +2500,6 @@
 2105375c293ba6675a4d298686dbe6d2cb671c4d|68214|Audio/SE/Anim/PRSFX- Glaciate1.wav
 210a396fc5ebc0d8487a873afb326fc3c6c9b57d|1184|Graphics/Pokemon/Back shiny/RELLOR.png
 210e0996a2d7c2af464482355da5a3530f912fdc|19052|Audio/SE/Cries/FLAMIGO.ogg
-21139373b7831d9b3d2e9d0b6619a5519ddacde0|15838|PBS/trainers.txt
 2117d515aa3fb99d61e4e214abd8a3c9ee0b251e|1084|Graphics/Pokemon/Icons shiny/GROWLITHE.png
 211c710db96988bc7f2f1710ce8af1a00c73a714|2085|Graphics/Pokemon/Icons shiny/HOOH.png
 211d871bbf85bd0028d5c8bd06212cb368148b62|2540|Graphics/Pokemon/Back shiny/SABLEYE_1.png
@@ -2582,6 +2585,7 @@
 2204fb7b22aa05b6ccb575ce03c355986b6a6a91|2529|Graphics/Pictures/Balls/ball_HEALBALL.png
 220575b588a0bbda3cd2dfcf513a673d4b33395b|5141|Graphics/Items/THROATSPRAY.png
 2205a6a2338785f8f22d731dd6629d2595ba6e24|4556|Graphics/Characters/Followers/RAICHU.png
+22063f063a7cbe124fd7f8913b0d3e68574f4608|925002|Data/Tilesets.rxdata
 22097842f9e63e1513f65a0e99277b2459c9a6d6|1714|Graphics/Pokemon/Back shiny/BOMBIRDIER.png
 220a6bdd8581b226b2949b6b2f258cfcb867de0a|1979|Graphics/Pokemon/Icons/SILVALLY_5.png
 2213b833d9033e3404b65cc905cdd658ce9a9200|27116|Audio/SE/Anim/PRSFX- Hidden Power2.wav
@@ -3026,6 +3030,7 @@
 2761a2308c7fdcaf95cb30af956b60c9b78126e1|1638|Graphics/Pokemon/Icons shiny/NECROZMA_2.png
 2764df4386317e7a579105435e3847adf95db1a3|313|Graphics/Pokemon/Footprints/STARLY.png
 2765ad4e6d6a3578f90e65c4b45ab98bbb5e3c4e|1480|Graphics/Animations/PRAS- Drain Punch.png
+276a12f45de5496719048a17ef787ed6aeadba4d|20186|Data/Map079.rxdata
 2771beaf5ecb687d5af61d36e34a1fb71a402835|1317|Graphics/Pokemon/Front/SMOOCHUM.png
 2778947a405d252ee81660aa18fef5b959b7b8eb|3387|Graphics/Pokemon/Front shiny/TAPUBULU.png
 2779ee434d1ecf203cbcbac819a6b86805e9395e|1740|Graphics/Trainers/PIJA.png
@@ -3062,6 +3067,7 @@
 27d62274e76ed4b1eb4486848ed8ee7565a6341c|638|Graphics/Items/GRENINJITE.png
 27d818db8f0532310549749d786872866c790d66|1433|Graphics/Pokemon/Back/FLABEBE_3.png
 27d9f324e153224a4f854f24617154faa170b460|4705|Graphics/Characters/Followers shiny/ORICORIO.png
+27dbaf7936c3059123e520497718add7b7eed9de|5884|Data/System.rxdata
 27dc035f0f4499368b66808737570feee4716f14|1151|Graphics/Pokemon/Front/GRUBBIN.png
 27dcb6ef2346d226e1b20a6d5fe6c68d99d398a0|19616|Audio/SE/Cries/SOLGALEO.ogg
 27dd71affebb5991054cf009f940b6e0dbb2aecd|1471|Graphics/Pokemon/Icons shiny/SLOWKING.png
@@ -3384,6 +3390,7 @@
 2c2719ecdebf5c60dc969df8dd1e3ccd994fa7b0|5705|Graphics/Characters/Followers shiny/GALVANTULA.png
 2c280a254bb257bdc5ab0e2648fef1cf287f57f6|16726|Audio/SE/Anim/PRSFX- Close Combat.wav
 2c280a254bb257bdc5ab0e2648fef1cf287f57f6|16726|Audio/SE/Anim/PRSFX- Play Rough4.wav
+2c358160240f0a494e0094aad62ebd8f22fc8439|7339|Data/Map089.rxdata
 2c3834cce827257301558a5405a6579bf8f0b300|1495|Graphics/Pokemon/Front/YAMASK_1.png
 2c38395c872bfe13eb2d3b1f7df40cd009d9d96b|1403|Graphics/Battlebacks/water_base0.png
 2c38784c8ea6673af6ac9d205ecafe02a8d12326|1673|Graphics/Pokemon/Back/VOLTORB.png
@@ -3574,7 +3581,6 @@
 2e7223a19861a342abd6715097366169b6168dae|4831|Graphics/Characters/Followers shiny/RELICANTH.png
 2e7462086187035777351c6b425e48d42a8801d8|3537|Graphics/Pokemon/Front shiny/DRACOVISH.png
 2e764f1db8c09b02fce840a9d695fd6d59372d3c|316|Graphics/Pokemon/Footprints/LICKILICKY.png
-2e7e2540d313cb6171c96e9f045b90330a415bfb|18543|Data/Map079.rxdata
 2e83b8d186d8f599322abdef6b457b10128a6736|1729|Graphics/Pokemon/Back shiny/ARCTOVISH.png
 2e849a9d95516250739c45788d058a7137c45a20|5649|Graphics/Characters/Followers shiny/SILVALLY_12.png
 2e85132ea8cb333d5e0913d12eabecbc1ed2e322|4046|Graphics/Characters/Followers/ROOKIDEE_fly.png
@@ -3582,6 +3588,7 @@
 2e9382642583b9926153461527c3613eea862130|9709|Graphics/Pokemon/Front/RILLABOOM_gmax.png
 2e997c0c7caaa9766b40ee160008d9004a338d89|789|Graphics/Animations/Anima (1).png
 2ea0972c5b5e87050ffccb5767be822784a2d93e|4127|Graphics/Pokemon/Back/FURFROU_6.png
+2ea3640db059434b5d275e4dc68ff2529905cb2a|245|Data/Weapons.rxdata
 2ea424fad45dcd18427b656313c7dd7566d28c3e|15320|Audio/SE/Cries/KANGASKHAN_1.ogg
 2ebcc6dcb876e50d1d1181b65d718735febc3d3a|2583|Graphics/Pokemon/Front/IRONBUNDLE.png
 2ebd8ff8ea2d7f23d568c1cbac636b008d59adb0|1650|Graphics/Pokemon/Back shiny/KYOGRE.png
@@ -3869,7 +3876,6 @@
 329fcd816f4310f167713676afb10952c80268a5|2508|Graphics/Pokemon/Front/FARFETCHD.png
 32a8c2ed89d60b159ba5417a54ed22fb46f37eb9|20512|Fonts/power red and blue intl.ttf
 32aa90ca73ba69b6b9a00c02fdebb35121d259b4|14915|Graphics/Animations/PRAS- SunMoonZ.png
-32ad8d94cfa8b96dbfc1b41aff200b955ffc4836|924954|Data/Tilesets.rxdata
 32af6d17ddd8fdf125bf4ee0ea2dc9660e3fbaad|1900|Graphics/Pokemon/Back/PALKIA_1.png
 32b6cc92efab8c427e9f48531974afa64eb89d6e|9343|Graphics/Characters/Followers shiny/TAUROS_3.png
 32b8d3159ddce5bcf49cb420534862e69425dcdf|618|Graphics/Windowskins/speech hgss 10.png
@@ -4020,7 +4026,6 @@
 3470c61269b6e8b827d48a4774376c5e085c958f|9536|Audio/SE/Anim/PRSFX- Spiky Shield2.wav
 34782cab3b5d848539f173d666f3f9702da69c57|939|Graphics/Pokemon/Back shiny/JELLICENT.png
 347be506273670197a5885a1df8af918639028f0|1381|Graphics/Pokemon/Icons/GIBLE.png
-347d95e418b38c41b9e0f5edbe8323682f6a843a|36638|Data/Map126.rxdata
 348681ebc1cc2531a2c9426193e80dcced11992f|713|Graphics/Pokemon/Icons shiny/SOLOSIS.png
 348aa010cdd26d1827431df289270b21a0224378|1877|Graphics/Pokemon/Front shiny/ELEKID.png
 34930e2ffa102e49d8d2d4738ca77ffdcd698f37|1260|Graphics/Pokemon/Icons/UNOWN_26.png
@@ -4065,7 +4070,6 @@
 353215a41bbae5a0427e51773cf289c0fc74e6f9|1577|Graphics/Pokemon/Icons shiny/CARRACOSTA.png
 353234e63cf4e1403c0bdbc3a658b55863d56f28|2282|Graphics/Pokemon/Back/LEDYBA.png
 35343140def16e5d97624a48b30dba0d6139624d|2187|Graphics/Pokemon/Back shiny/PIKACHU_7.png
-3536b1a119d447eca2daa50b517abbcfacba8092|722|Graphics/Trainers/VIRTUOSO.png
 3538648c9a094296bf1666aba728795ebd089348|25766|Audio/SE/Anim/PRSFX- Dragon Rush2.wav
 3538c418ff2865b9f375aebfb3615c775497fd8d|7445|Audio/SE/Battle catch click.ogg
 3539a9f8f6260c242abd411933a377c389c27a8c|2767|Graphics/Pokemon/Icons/MACHOKE.png
@@ -4090,7 +4094,6 @@
 357ce027e6a7db98f91570ae2db9663f6cace9bf|4838|Graphics/Characters/Followers shiny/EXEGGUTOR.png
 357debf668f5adf388ac390aad12d3e6f9409964|1290042|Graphics/Tilesets/ExteriorPrimavera.png
 3581767e6a4388f0509c479799ed6528e6349400|5876|Graphics/Pokemon/Icons shiny/FLUTTERMANE.png
-35820331922677d91ef5ae641011dce11d941939|7257|Data/MapInfos.rxdata
 35827d04002b37cf89ff125e890ba614343d9901|4023|Graphics/Characters/Followers shiny/TYRUNT.png
 3584640e09153fb1a5125200114537e2eb5ae434|309|Graphics/Pokemon/Footprints/AMPHAROS.png
 3585fa7d007b89c6f83c4c67cccc23e4e678c594|8225|Graphics/Characters/Followers/FEZANDIPITI.png
@@ -4322,7 +4325,6 @@
 3859616aeb81813481d1bf66eba92829ea457ee4|1111|Graphics/UI/Pokedex/bg_search_shape.png
 385a07bab458b49ca14407fe017256cb06330e3e|6686|Deluxe Battle Kit/Plugins/[DBK_000] Deluxe Battle Kit/[000] Essentials Patches/[001] Trainer Editor Refactor.rb
 385a07bab458b49ca14407fe017256cb06330e3e|6686|Plugins/[DBK_000] Deluxe Battle Kit/[000] Essentials Patches/[001] Trainer Editor Refactor.rb
-385c1e6cea805d5935fbb7ae1476cffed818dffa|39637|Data/Map086.rxdata
 385cf263df1e75c6dfe09a4f93892332c3766095|6614|Graphics/Characters/Followers/VOLCANION.png
 38630b8805555e1f02b95d76364727d4bfedcbb1|2806|Graphics/Characters/berrytree_PECHABERRY.png
 3863c3590336a9412a42d85469e7879b2ab677e6|3469|Graphics/Pokemon/Front/ROTOM_2.png
@@ -4353,7 +4355,6 @@
 38cf406d09a90c38e48ddd8c7bdd933c17e4882d|1841|Graphics/Pokemon/Icons/VIVILLON_13.png
 38d1fa006ecb2537806c89a50b5367614261f85f|18890|Graphics/Pokemon/Back/NECROZMA.png
 38e1207ee80b63174d5f8f3156e1dfda6405902f|4498|Graphics/Characters/Followers shiny/FLABEBE_1.png
-38e7e5d0d98b8027d731cd2f0be7aa3267f0e3de|7090|Data/Map089.rxdata
 38ed8b6023ec34cb300c38dc44a42a14630e1caa|2373|Graphics/Pokemon/Back/TENTACRUEL.png
 38f3d9b7d09c366386bc4a1062b235154c6acf3f|1187|Graphics/Pokemon/Back shiny/SNEASEL_1.png
 38f4e59281b1894c201b18f1e18d0201c1577cd5|23654|Audio/SE/Cries/BARBARACLE_1.ogg
@@ -4571,7 +4572,6 @@
 3b9ff8bf082e3927c916efffa35ecefa4f96b73e|1158|Graphics/Pokemon/Icons shiny/GOREBYSS.png
 3ba24d3e6585bc132193d14bbedef29efb1b473c|2989|Graphics/Pokemon/Icons/URSHIFU_2.png
 3ba24d3e6585bc132193d14bbedef29efb1b473c|2989|Graphics/Pokemon/Icons/URSHIFU_gmax.png
-3ba297268a299856152c66754b314353dcca572b|206509|PBS/items.txt
 3ba6d555530851b703b248a52c17d14d7f2b7e6a|4976|Graphics/Characters/Followers shiny/HERACROSS.png
 3baa61b2ee7676e63223ab4cc4d7916e7997b350|2566|Graphics/Pokemon/Back/MIGHTYENA.png
 3baaf145c43f53a73a89302c06aa5ebba654688f|2348|Graphics/Pokemon/Front/ALCREMIE_3.png
@@ -4626,7 +4626,6 @@
 3c2872260392c1ceca24d22c43f77005e980f745|5400|Graphics/Characters/Followers shiny/GREAVARD.png
 3c2d35d19a2e1c6fd10858d89960d0e2889255be|1090|Graphics/Pokemon/Icons shiny/LEDYBA.png
 3c2df6ee01698d521eb03cb70b8d1e579a62de07|1502|Graphics/Pokemon/Front/SKRELP.png
-3c31e2feac9e6e2561c8f9c4937eb641057af616|28063|Data/Map077.rxdata
 3c35dc2f6aaf5416811a009778c1d1e76f47c5b3|6358|Graphics/Characters/Followers shiny/EXPLOUD.png
 3c3a38c7f47b0b56e43bf6b984056e4c7b07ab78|5009|Graphics/Pokemon/Front/PHEROMOSA.png
 3c3f4996bee3f8146a764b19301b8b88b966ef38|5856|Graphics/Characters/Followers/ENTEI.png
@@ -4653,7 +4652,6 @@
 3c8452d76ff0375bb0570ce9957b31b02b80f764|33290|Audio/SE/Anim/PRSFX- Fusion Flare1.wav
 3c951e0f512a354e9ccf4b0297eb2a94bad864e1|1989|Graphics/Pokemon/Back/QWILFISH.png
 3c97900ac993cb3beec28f83978df4c43eb77831|3222|Graphics/Characters/Followers/SOLOSIS.png
-3c9bca0222bb7855fbf607534ac74a2f73282269|35322|PBS/encounters.txt
 3ca09a5beda0f77d629d103e36e660f3cd4c0627|1981|Graphics/Pokemon/Front/STARAVIA_female.png
 3ca6113f6da47f9bb3692c75b95dbbad21adfdcf|3510|Graphics/Pokemon/Front shiny/INTELEON_gmax.png
 3ca639aeff0a5c6ab4b18e7fd1796c76dbe84d84|61398|Audio/SE/Anim/PRSFX- Venom Drench.wav
@@ -4896,6 +4894,7 @@
 3fa29df4909ebfe6dc50752a60da66a417db1ba8|4056|Graphics/Pokemon/Front shiny/RHYDON.png
 3fa2e91fa6a408340c9e1a099ebfaf4194239103|10557|Graphics/Battle animations/ball_MASTERBALL.png
 3fa5773785acd31f92ef00cf36a8923befdd8058|1993|Graphics/Pokemon/Front/GOLDEEN.png
+3fab62149d9ecfcd2e60a9f67e10fc2b111943ff|1655709|Data/messages_game.dat
 3fae25488f6ad4afb84cf2ad8322c03bb749b0d1|1393|Graphics/Pokemon/Back/SPHEAL.png
 3fb77c274199835485e38df24dce8bc0afef13f5|2976|Graphics/Pokemon/Icons/SANDSLASH.png
 3fb7f9dcc3adb96b22fe42d6174ae51d497fcaa3|3458|Graphics/Pokemon/Front shiny/RHYHORN.png
@@ -4929,6 +4928,7 @@
 40009d960edc00984e0960627bc46268364c0092|1031|Graphics/Windowskins/choice 15.png
 4001cc10363a0313e56de1f6871a8960a102dbb6|1497|Graphics/Pokemon/Icons shiny/TANGROWTH.png
 400476f3da512502059416efa026eaba7fae97ee|2950|Graphics/Pokemon/Icons/CARRACOSTA.png
+40070fe540c2bd5738b7a9c2d36a75439e119796|8744|Graphics/Trainers/HITBOY.png
 400b1a593fa9c05193ff62aa944b076a6cef478a|4569|Graphics/Items/MAGOBERRY.png
 400bb621507c19f3c84190023f3863fa65d5a521|5561|Graphics/Characters/Followers/RAPIDASH.png
 400f2bcbe7da3abce103c22204bde87fe3e94b0e|2153|Graphics/Pokemon/Back/BRAIXEN.png
@@ -4950,7 +4950,6 @@
 40463cdb051d4072505b4ccf7aa92bf5c4cfd726|11478|Audio/SE/Cries/MILTANK.ogg
 404a26a81f3c37c095d3f5fb8565667add9cfc55|1146|Graphics/Pokemon/Front/GULPIN_female.png
 404ae036c7250753593f14bbf5b91bb7985af5ee|1774|Graphics/Pokemon/Icons/WOBBUFFET.png
-404cd1333e45ed246cb04f7f0ae4b9210611a245|7145|Data/Map090.rxdata
 405477fc823036046c7c3dbb2cd21fe65420059a|4116|Graphics/Characters/Followers/STARMIE.png
 40548e1cb99dd1f5ad5655e696a56f73f6f62228|10439|Audio/SE/Cries/DRAKLOAK.ogg
 4054ca386172db5be7fecfd078449b93ce7a608d|1106|Graphics/Pokemon/Back shiny/DEERLING_1.png
@@ -4971,6 +4970,7 @@
 4092cdf38588decfac24733730afc515661fb64e|1844|Graphics/Characters/shadows/MAUSHOLD_1.png
 409627e0fcc5f958f26fac7b17547f093705022d|5110|Graphics/Animations/PRAS- Burning BG.png
 409a13f1cf0fe9a0465e3fa912768d2c10e62ec8|21400|Audio/SE/Cries/GOLURK_1.ogg
+409d400d322ef04692604d7ba1f5c3d33b30400d|15378|PBS/map_metadata.txt
 409d8bc946143580c60e7e6f9b9eed9e34e3ab76|4509|Graphics/Characters/Followers shiny/TERAPAGOS.png
 409e5dda9c3b249fce938f36c356c0679bdd9788|5770|Graphics/Characters/Followers shiny/DARKRAI.png
 40a3cd50b56fc9e1f368d6012be2d6a6c29df99e|3260|Graphics/Characters/Followers/ZAMAZENTA.png
@@ -5352,6 +5352,7 @@
 4316edc7f36b189eaeca1e67dea862d2e0c2c182|7529|Audio/SE/Cries/BELLSPROUT.ogg
 431aa4d87cea47704a71d3204bc766fe079ba7bb|4761|Graphics/Characters/Followers/LAPRAS.png
 431bc8bd264be8fc6544af5638765b48a164f616|3900|Graphics/Characters/Followers shiny/GOLETT.png
+431bd3f4cb5c28304c9485367e6478077d2ca4ba|1168437|Data/species.dat
 431e06540862f2f6837b37ac8e3fea5e6c76f8b8|3340|Graphics/Pokemon/Back shiny/TOEDSCRUEL.png
 431f81c2a209ae5077d30ad558a878c6ac18cb59|2023|Graphics/Pokemon/Front shiny/DIPPLIN.png
 43278a7ad873559f4e5bf49ced82834c5c662632|4333|Graphics/Pokemon/Front/BLAZIKEN_1.png
@@ -5447,7 +5448,9 @@
 4451ca22c440a80918a3e4b1a537abd1fc91def4|3513|Graphics/Pokemon/Back/WOCHIEN.png
 445330a1baa2cd74cb254bf67515a9f20f0be40b|1514|Graphics/Pokemon/Back shiny/UNOWN_20.png
 4454c2c34260361ac6bd6c39af8756dbdd874c55|1582|Graphics/Pokemon/Back/GOURGEIST.png
+445a53dda34693f61596fe5ef79add5b9b464efa|68928|Data/Map032.rxdata
 445a73bdd307105a2621c6e5ff6e53e25e37396f|1621|Graphics/Pokemon/Icons shiny/PALKIA_1.png
+445b034758d387f6d40f77b953174a7d7b067933|2594|Data/CommonEvents.rxdata
 445ec725b95e7ad8f826d9e5e2ed8eadbbb9bcb0|4889|Graphics/Items/LOVESWEET.png
 445f32e3cbc2fe4fffcf89b4d3d598595a1e97cc|3690|Graphics/Characters/Followers shiny/HITMONLEE.png
 446097c8ae6157c4d6ea4822e8aaeaf77abf6f3a|2578|Graphics/Pokemon/Back/KANGASKHAN_1.png
@@ -5644,10 +5647,10 @@
 46e4fcded08add386b4500c374c09f8a6e28ddeb|2551|Graphics/Pokemon/Back/MEDICHAM.png
 46e6379635c7ac7837d7c73973e29c75e1ba0c59|6673|Graphics/Trainers/POKEMONTRAINER_Brendan_back.png
 46e75c94ec13f945ca46e97f5c475a580ce6ec90|4323|Graphics/Characters/Followers/KADABRA.png
+46e99a0eb0ced5a826bd9174529d993a823b3499|179725|Data/items.dat
 46f348cabb6429837d230cd2c9c34f49d6bf5006|2182|Graphics/Pokemon/Front/NUZLEAF_female.png
 46f360c21dfdd2967f15d56f952ed8be6747ccb4|1605|Graphics/Pokemon/Icons/TERAPAGOS_1.png
 46f47954c99070c1345d68a7fdf8245082856719|45356|Graphics/Animations/PRAS- Thousand WA BG.png
-46f76358e0cc7fa5e48620c4e44f8532ef7631cf|11293|Data/Map129.rxdata
 46f9f27181ab5364f8ef8487c692ce481be81ac8|3255|Graphics/Characters/Followers/TRUBBISH.png
 46fe886879614cd265229f926ac886feb3a6b187|8638|Audio/SE/Cries/ELEKID.ogg
 4700f09a0817fc0515217c5f2683fc1a9df4b32d|4565|Graphics/Items/LIGHTBALL.png
@@ -5709,7 +5712,6 @@
 4798402e7696cf02c8fb8b688f9d09b1dc8e83e8|2042|Graphics/Pokemon/Icons/TOTODILE.png
 479977edc70febb6417de9e92af5933de2084d07|2288|Graphics/Pokemon/Icons/LOMBRE.png
 479a795ab2bcd184d05eb6e1ace3bf637b61d89e|1136|Graphics/Pokemon/Icons shiny/VIVILLON_8.png
-479e41884fa72ce45000c4dfe433ce3aa284aad4|3131|Graphics/Trainers/HITBOY.png
 479fd032293f7bea08e57e988b825482faf5aacd|18897|Graphics/Pokemon/Back shiny/GEODUDE_1.png
 47a22fd7d93722f7825284745107385ff758871e|4373|Graphics/Pokemon/Front/AERODACTYL_1.png
 47a2e934f4f21fa3e44f1ecbf2b66340c4a4486d|33259|Audio/SE/Cries/QUAQUAVAL.ogg
@@ -5811,7 +5813,6 @@
 490cf61d43828718e2abb1447f82e73c5e2e1be2|1233|Graphics/Pokemon/Icons shiny/ZAPDOS_1.png
 490ef3edbac5a8ba690f1029617e40bb0afef47a|4232|Graphics/Characters/Followers/ALCREMIE_18.png
 490efda8b944c6adf1a55a2ce00712fe02d84e28|378|Graphics/Pokemon/Footprints/WHISMUR.png
-49161132c90b0d2d0f60fb909cb6521e9c368a7c|178793|PBS/pokemon_forms.txt
 4920db5a85cb1d376b430f00d1a3d6019455dae8|6950|Graphics/Characters/Followers/ARTICUNO_1.png
 49230549c6ec5622c0cd3c8f333937f26968f3d4|489|Graphics/Pokemon/Icons/TOEDSCRUEL.png
 49238ebde70a68b8504daebfc1bdd9490999bd31|1522|Graphics/UI/Town Map/UI/Theme 1/locationPreview/mapLocBox1.png
@@ -6542,7 +6543,6 @@
 527346522d5e23b5e786ae6b58467d94d1d56374|5441|Graphics/Characters/Followers/SWAMPERT.png
 527445948352767bf16d6ab69c3b569c8316c5ed|2048|Graphics/Animations/PRAS- Magnet bomb.png
 5274d185021e63ec1d1ea300fb25c896e9719f93|3617|Graphics/Characters/morosoverworld.png
-52750254706af670dc3165a9b63bbf910704db97|17121|Data/map_metadata.dat
 52762493e0ae07a1c37358c3b7a07e8c89b7ad99|2956|Graphics/Pokemon/Icons/POLIWRATH.png
 5276d878049cd4e16e40a6064d2111b16c250083|1110|Graphics/Pokemon/Front shiny/WIGLETT.png
 527aaa44cdfc677dbc9cd1680a435d863c46f633|1020|Graphics/Pokemon/Icons shiny/SANDACONDA.png
@@ -6798,11 +6798,11 @@
 558102a99a1438ba75b6b8f3cc6c8b2b98b54dde|6928|Audio/SE/Cries/MAKUHITA.ogg
 55828381b37e9416443ac4119d9ae2295349c35c|4595|Graphics/Items/METEORITE.png
 5586a09937aa0503fcae5219c4f2d12449a2d75a|1077|Graphics/Pokemon/Icons shiny/LUCARIO.png
-558ac4c06f84292efdd54159b010d9c81763d77f|635610|Graphics/Tilesets/Hgss.png
 559373c40a3d4e7755e59fe2a398e6c09f135d6a|1186|Graphics/Pokemon/Icons shiny/MISDREAVUS.png
 559e532915ceec8e6d5b98b762171cd5460e88e4|5159|Graphics/Characters/Followers shiny/VENUSAUR.png
 559edb7d264b10b7591b1997de2bed579f6b7e71|2301|Graphics/Pokemon/Back shiny/KILOWATTREL.png
 55a45d4ef4248a9be0b1f7284d86b587e170c8b3|5083|Graphics/Pokemon/Front/CINDERACE_gmax.png
+55a5de0ea69597bed6fd8d5d7fa92075d1312721|17683|Data/Map088.rxdata
 55a7047d34b0a7b8ff24189b98f93c01d5e50cb0|824|Graphics/Pokemon/Icons/GOOMY.png
 55b50cf4b466b1b86b09e9ea9246bf32a8767403|17804|Audio/SE/Anim/PRSFX- Sacred Sword2.wav
 55b50cf4b466b1b86b09e9ea9246bf32a8767403|17804|Audio/SE/Anim/PRSFX- Secret Sword1.wav
@@ -6821,7 +6821,6 @@
 55d4fa63fb38b216a2f227526b0acbed0d3b84f0|1075|Graphics/Pokemon/Back shiny/OGERPON_1.png
 55d92ee79e0e972789dc408cb38cc7fb6e089f75|5490|Graphics/Pokemon/Front/CRABOMINABLE.png
 55d9cc52dd0819231fc013217bfdb1c02f5c54fd|11066|Audio/SE/Cries/PRIMEAPE.ogg
-55da35758ba5c4780212e10a728ad72297959813|1166876|Data/species.dat
 55e3c9870aed136d12b14608debb444ba3b0d9c2|1837|Graphics/Animations/PRAS- Leer.png
 55e7847a4c79e7cd34ad0a2b2c735640586c45bc|1787|Graphics/Pokemon/Front shiny/SABLEYE.png
 55eafe2c90795136b9ea48982c710c37f92c83a8|10281|Audio/SE/Cries/UMBREON.ogg
@@ -7449,6 +7448,7 @@
 5ddc25f1bb2c1c97849282087a41eb417370bf40|803|Graphics/Pokemon/Front/UNOWN_19.png
 5dde5c187c9698ba438f3ea31b69e2b1aabbbd9a|1864|Graphics/Pokemon/Icons/MANECTRIC.png
 5de31476b71415c2b2798d4d8d9c010a388309b2|1520|Graphics/Pokemon/Icons shiny/COMFEY.png
+5dea46f67905bae929e4f55a5733b166f40f5ec6|428|Data/Items.rxdata
 5deb53ab7bb2a38c1365d7963246e43088e4a7dd|289|Graphics/Pokemon/Footprints/ROSERADE.png
 5dee7641eeb6384da27eb4a5e2e3c33a06b19970|2386|Graphics/Pokemon/Back/SALAMENCE.png
 5df2119da04100b8c7ce1d43c888271c147235e1|4834|Graphics/Characters/Followers/FLAREON.png
@@ -7501,7 +7501,6 @@
 5e8f9200f3e8751dcd10558119be6a5c3a729eb5|4913|Graphics/Pokemon/Back shiny/FURFROU_9.png
 5e8fa03ecc5c316a998ee5b711f708f3aa6cb075|1994|Graphics/Pokemon/Back/SHELGON.png
 5e96116278ab4fb82d3e62d09c0fb234c7303ba9|2335|Graphics/Pokemon/Front shiny/LEDIAN.png
-5e9dbe7c6e24cafa48a40a3a213a313cbda90082|5003|Data/Map091.rxdata
 5e9e3f97e5a8b3bfe5df3cdf3043153e519f5905|4642|Graphics/Items/DUBIOUSDISC.png
 5e9e59e2c76865c3229593e01ee7c10315043bdd|5514|Graphics/Animations/zan03.png
 5ea3a22b43622ccfc6dd1677c6ad3801bbedd758|987|Graphics/Pokemon/Icons shiny/CAPSAKID.png
@@ -7514,6 +7513,7 @@
 5ebf06c1f97c266f63681341d1bf76722f936165|88516|Audio/SE/Anim/PRSFX- Psychic Terrain3.wav
 5ec1c6b40babe65d41296b2ac2c0d02d30a01b45|3206|Graphics/Characters/Followers/MEDITITE.png
 5ec6d2e42a9f8cd366c177789a96b888ccbb5718|3476|Graphics/Characters/Followers/DARUMAKA.png
+5ec717724b243de8984523cb7de2b624afba5639|3723|Plugins/Escorial_Fixes/habilidades_y_javi_geral.rb
 5ec78d7f6f025ec4c797463da862164496e93a8d|3726|Graphics/Characters/Followers shiny/JIRACHI.png
 5ec8aa6ee00277538e1dc762bb1e4b768c34624b|1583|Graphics/Pokemon/Icons shiny/RABSCA.png
 5ecb12089218730e820af91b4ac396dbfbca60e3|7308|Audio/SE/Battle ball shake.ogg
@@ -7741,7 +7741,6 @@
 616af88038e6e96f8b2eaee635f544d1dc7f58b8|2681|Graphics/Pokemon/Back/VENUSAUR_gmax.png
 616b553e267adf6cf1fb3a43192bc0b0970fb5ec|2445|Graphics/Pokemon/Icons/MEOWTH_3.png
 616b553e267adf6cf1fb3a43192bc0b0970fb5ec|2445|Graphics/Pokemon/Icons/MEOWTH_gmax.png
-616ebbee19467713217080d94b00b4e008891787|377|Data/Skills.rxdata
 616f3c53dda7f7ea80652494315bcb80a0a01143|325|Graphics/Pokemon/Footprints/PIDGEOTTO.png
 6172c750b4b86794b830340dc3046074d1e398ed|18864|Graphics/Pokemon/Back shiny/MEOWTH_1.png
 6173c8d4dd388e2de92355eff17cca3553cdd219|13567|Audio/SE/Cries/ZWEILOUS.ogg
@@ -7769,7 +7768,6 @@
 61d5146c9bb8eb269c764d29cd7a98549591dc00|1967|Graphics/Pokemon/Back/WOOPER.png
 61d9aab9993ed6c3efb74bd35e4b12608f04c297|2798|Graphics/Pokemon/Icons/URSHIFU_1_gmax.png
 61d9aab9993ed6c3efb74bd35e4b12608f04c297|2798|Graphics/Pokemon/Icons/URSHIFU_3.png
-61dd94148db75463c9665b44b2f979fec172c8f0|1650028|Data/messages_game.dat
 61e1a7d14c6e11c642c02cb0169fb87eed9043d6|10085|Audio/SE/Cries/PAWNIARD.ogg
 61e1c9f2aac44228703b4ff85203205db23c39f6|1770|Graphics/Pokemon/Back shiny/HIPPOPOTAS.png
 61e618c6747219298c57814dd7604a76bef3eb7a|4558|Graphics/Items/DIREHIT.png
@@ -7993,7 +7991,6 @@
 6538be1fb0ac24278e1f0840a7085dd5828479d4|3330|Graphics/Pokemon/Front shiny/EXCADRILL.png
 6540e6ded53b46a71282bf12d1047aef4e45eec5|5991|Graphics/Animations/Custom_Wildbolt Storm.png
 65430b71648e7e705e67855c6c1f71c7c2a4496e|1064|Graphics/Animations/PRAS- Tail slap.png
-6544a8ba1fb1ef42eee8833a3cd1011cd7d7bdbf|18898|Data/Map123.rxdata
 654baa105aabd83591a23e3e3cbcf8f08de9f617|2469|Graphics/Pokemon/Back/CORVIKNIGHT.png
 654cd1de137be8f6f917330f016775a779c55d2e|892|Graphics/Pokemon/Icons shiny/BEWEAR.png
 654df0d9dc8fdb5bdce2735f8a5ba08145bea70b|4535|Graphics/Items/DIANCITE.png
@@ -8065,6 +8062,7 @@
 663f2d5e1702a059e00109c4808eddf66ed1174b|4221|Graphics/Characters/Followers shiny/MINCCINO.png
 6641a536a24255e2acfe3620a57156d404a05e24|2006|Graphics/Pokemon/Front/CHANSEY.png
 6641e67eebba181af582a12b05ed5a13f3ed93a5|2777|Graphics/Pokemon/Front shiny/WUGTRIO.png
+6647274d6aebb91f18b5fde034a848da6e40c59c|7291|Graphics/Characters/Obras valla.png
 66491232da74232f02207d29a48855f374bf068c|10086|PBS_Editor/PBS_backups/trainer_types_backup_20261114_201934.txt
 664b8dda2ceadf1f32ecf6113235fa14801f9eb0|7527|Audio/SE/Anim/PRSFX- Let's Snuggle Forever11.ogg
 664c52678a62222256fa26d5655ebf39c9812f12|15252|Audio/SE/Cries/TALONFLAME.ogg
@@ -8151,7 +8149,6 @@
 67756a66bd4e5e27dd5bc983fd4e58a37abf5461|5136|Graphics/Characters/Followers/MASCHIFF.png
 6778d18dc40fb5768bcf29434a656867459da8d6|2121|Graphics/Pokemon/Front shiny/KUBFU.png
 677a5462fe39db9a9d57378ae9f666f4ed04a077|663|Graphics/UI/Storage/cursor_fist.png
-677b2a24edb7cf2ee8e31472567e238b72850f25|15629|Data/Map085.rxdata
 6780c9b5c975475a62ae3cda96f0e63f09694874|264|Graphics/Pokemon/Footprints/MELMETAL.png
 6786aa4ce9d07cae1a38b56970468f2b2cb7edc0|3015|Graphics/Pokemon/Front shiny/UNFEZANT.png
 67909491837190165ab61e22998d57b0978e7da3|5561|Graphics/Characters/Followers/REUNICLUS.png
@@ -8401,11 +8398,11 @@
 6abdd8619954e3cd22e952061b2d4efe34315fa8|1227|Graphics/Pokemon/Front/CUBCHOO.png
 6abf07c596f3975b19070ab07f7749caf00c6b05|3426|Graphics/Characters/Followers shiny/ESPURR.png
 6ac4bbaff0569edffc068ddb9e287db915b9a511|3765|Graphics/Characters/Followers/SPINARAK.png
-6ac4c6f1fcb827ccaca08bf906f00692169fc071|1909|Graphics/Trainers/DJ.png
 6acefdd6669daff5b05f916929125779d648e694|25935|Audio/SE/Cries/GOLISOPOD_1.ogg
 6ad065ccd1de1b78a07a652a5c45acc6bcfd7b8f|1846|Graphics/Pokemon/Icons/MINIOR_8.png
 6ad6c175ca969789beeb2c3e60025a2430bda221|4606|Graphics/Items/FULLHEAL.png
 6ad75c92c66d6aedc2a227f3fe0ef3c44224ca7f|2095|Graphics/Pokemon/Icons/HONEDGE.png
+6ad943d1169dd7ffaeb4d0864a909b3b2e798cd4|17121|Data/map_metadata.dat
 6adbfa59c069242e9c8737103bc75f604ece529f|1049|Graphics/Pokemon/Back shiny/OGERPON_3.png
 6adc7d8d4226fb345f0b77f17f87a47a97f257b8|2598|Graphics/Pokemon/Front/LUCARIO.png
 6adcc8ee2f02a2fc7b32783cd7042a7501123814|2047|Graphics/Pokemon/Front/SEADRA.png
@@ -8575,6 +8572,7 @@
 6d20e49ee6d335083094b80fa63c4cf9a7c03035|2626|Graphics/Pokemon/Back/GOLDUCK.png
 6d2897466dd6c99c85a68bf7767a448b1e10f3ef|2547|Graphics/Pokemon/Back shiny/SLOWBRO.png
 6d302fa45ccfcf8bd14fbe7dcb5a4b48becc3f4c|4279|Graphics/Characters/Followers shiny/MEDICHAM.png
+6d318e0ee58752d218085a72f2147fea90a4761f|1090|Plugins/Escorial_Fixes/camara_mapas.rb
 6d32d92eae40fdcab6f03200d95a01ef5d3768be|4895|Graphics/Items/MIRRORHERB.png
 6d33c08a1c1cefaedcb2124968d9c0c9d22d4bdd|4154|Graphics/Pokemon/Front/RAPIDASH_1.png
 6d3499bba083b0eb867a3afc7389b3cbb136eb81|5279|Graphics/Characters/Followers/TYRANITAR.png
@@ -8589,6 +8587,7 @@
 6d533629837a26fa4280a4c425e2aab45b9720aa|4831|Graphics/Characters/Followers shiny/GOTHITELLE.png
 6d5343fd5f72fd6ec1d7c5ef2329a8e381180780|787|Graphics/Pokemon/Back/SEWADDLE.png
 6d5914c823e724b4e5ae27f0dc3100567b85ed12|1221|Graphics/Pokemon/Icons/UNOWN_11.png
+6d6f856c5b8459c51b496a013308e24d2fb564cd|222|Data/Armors.rxdata
 6d73379365e014ca1640d4633ffe453ca4796bce|2266|Graphics/Pokemon/Back/PACHIRISU.png
 6d736bc10c75c81118175d38dd156a1ec44fc28f|6984|Graphics/Animations/PRAS- Multi Attack.png
 6d7823acf2377465ca6c8de7f7b1ead72ed9b684|4040|Graphics/Characters/Followers/QUILLADIN.png
@@ -8682,6 +8681,7 @@
 6e7d7abe78638ef0339357e3b29078c7e7bdbe1b|3100|Graphics/Characters/trainer_COOLTRAINER_F.png
 6e7dd0f3235e491f2b93f58672d31274119515c3|2976|Graphics/Pokemon/Back/SANDSLASH.png
 6e7e6f730a5d825e2f5fd05c51bf0a5f61ba7fbd|4873|Graphics/Items/MIGHTYCANDY.png
+6e837d50ec35aab2f3a18d20dde8d56c323c3e9c|14853|Data/trainers.dat
 6e8690346d86924488688a6d3d231033af9e0a74|3848|Graphics/Pokemon/Front/FLORGES_2.png
 6e8a888fd7e3221f96c4fd7f8c4a2abb5508e780|7312|Graphics/Characters/Followers shiny/MELMETAL.png
 6e8de9abea5010a94f86f26388bfe0362395a751|2334|Graphics/Pokemon/Front shiny/QUILLADIN.png
@@ -9605,6 +9605,7 @@
 79ee07de549c1281ff55239a32718e81867ec269|944|Graphics/Pokemon/Icons shiny/GRIMER_1.png
 79f51fd7c27cce862cb2d1d60f8057f8b78dfba2|2852|Graphics/Pokemon/Front/TAPUFINI.png
 79f7fc9b3524ffcfd6c9b1ec7221b2cf4879fc48|4727|Graphics/UI/Storage/box_0.png
+79fb496e312758c57a735796cb1a95be537849f9|1574|Data/Actors.rxdata
 79fcdd7b8b3501f9410e9b51f71f43be52793746|16542|Audio/SE/Anim/PRSFX- Aurora Veil1.wav
 79fcdd7b8b3501f9410e9b51f71f43be52793746|16542|Audio/SE/Anim/PRSFX- Hail.wav
 79fcdd7b8b3501f9410e9b51f71f43be52793746|16542|Audio/SE/Anim/PRSFX- Ice Punch2.wav
@@ -9703,6 +9704,7 @@
 7b2627b1c5f4dcb4a8184591fa9002d218c41e35|3543|Graphics/Pokemon/Back shiny/OINKOLOGNE_1.png
 7b28125a3d481ffa9f2440e8ab15c83b78ad7259|1405|Graphics/Battlebacks/unused/blue1_base1.png
 7b29b83adc2841c3afdbb674d93505b24a653a41|4601|Graphics/Characters/Followers shiny/SLOWBRO.png
+7b2e75acba6e2ef25128d57b4115ac4e479debfe|7010|Graphics/Characters/Obras cono.png
 7b39485218bade953db0b0ab6877e4b6d2016719|2825|Graphics/Pokemon/Back shiny/ALAKAZAM_female.png
 7b3d61ac3e2d69ff6aedc96629faa655d101a07f|4668|Graphics/Items/TIMERBALL.png
 7b3e7892c090bfef1962e879a4b55f5dee7560ed|4518|Graphics/Pokemon/Front shiny/OGERPON_4.png
@@ -9895,6 +9897,7 @@
 7d89711a493a9aa47bc9be3cb932c93acbb6dcbc|230|Graphics/Battlebacks/underwater_message.png
 7d89711a493a9aa47bc9be3cb932c93acbb6dcbc|230|Graphics/Battlebacks/water_message.png
 7d932e340b6085a3aa578fb4e7791e60819971d4|1935|Graphics/Pokemon/Icons/SYLVEON.png
+7d9645b12ac97f03221eda11431a9a5b5557d3fa|431|Data/States.rxdata
 7d9c79ef254fee76244d345e742a62f14d34b98a|149218|Graphics/Animations/018-Water01.png
 7da1809ed801cb57000908d27d7f9e9bf67a1d70|1171|Graphics/Pokemon/Icons shiny/LOUDRED.png
 7da35fe28db814c94554bfe09dfa1cf5c9d694b2|12538|Audio/SE/Cries/CAMERUPT.ogg
@@ -10132,6 +10135,7 @@
 8098c2ed27399305514f0df5a358a22bda55b473|2610|Graphics/Pokemon/Icons/VAPOREON.png
 8099c9c703c66ef1142f89f61b31ec364d5aee0a|47953|Graphics/Animations/PRAS- Magnitude BG.png
 809b343d557ec96f4840f0adb1ead19225652f01|928|Graphics/Pokemon/Icons shiny/WOBBUFFET.png
+809c6d1bd262022d5adb745e6b98a53e2c4c7389|18470|Data/Map085.rxdata
 809ec2e3cda7ee2c60212f483c05aba231090207|10616|Graphics/Battle animations/ball_DUSKBALL.png
 809f4d8c0d879535b8572a87d1daf25a9c05cb0b|1507|Graphics/Pokemon/Back shiny/ROTOM_3.png
 80a0189e89a6649db5904c6578cf49794c2bffc9|2045|Data/Map022.rxdata
@@ -10227,6 +10231,7 @@
 81dbfbdbd0492751253f04b6678fb2fb9df798ad|2622|Graphics/Pokemon/Icons/YANMA.png
 81dc349df4236772d6d7178da6043a4209990e62|4459|Graphics/Pokemon/Icons shiny/SCOVILLAIN_1.png
 81ddffcb6c483dfaf1e99e75bde0e8cf1271c4c0|6788|Graphics/Characters/Followers shiny/DREDNAW.png
+81e153b61056a12ed746e3a9366f5181e5c404f6|36634|Data/Map126.rxdata
 81e5cba05440dd26b09c4ee386ec26e78b4a02be|1979|Graphics/Pokemon/Back/ARTICUNO_1.png
 81eae143700d10da75558a2697f4885ff58c40a3|1633|Graphics/Pokemon/Back/FRIGIBAX.png
 81eaedb42ebdffa8c4334a0f5584779b4d3351eb|3443|Graphics/Characters/Followers shiny/FROAKIE.png
@@ -10502,7 +10507,6 @@
 84faaa43890f4853dd0ceed8f42932676291c13e|1540|Graphics/Pokemon/Back shiny/HEATMOR.png
 85009cd002b7b075e29a7aa214159950592b6a72|91460|Audio/SE/Anim/PRSFX- Aurora Veil4.wav
 850110e949f98382b216efb10d9236d0c2a29f55|4400|Graphics/Characters/Followers/DEWPIDER.png
-850a60b971f00979607d96e4a191cba3f3f0f952|179494|Data/items.dat
 850c5d6d7f1cf4c98a3b06ce1344bcc6b7fb8f6c|8958|Audio/SE/Anim/PRSFX- Power Up Punch1.wav
 850da8163be872cb392aab991b83a730bfeb1696|2710|Graphics/Pokemon/Back shiny/TOXTRICITY_1.png
 850e557cd86f7c4c4c61edb87f0107e8eb84c842|16654|Audio/SE/Cries/SYLVEON.ogg
@@ -11369,7 +11373,6 @@
 909d6adac922226095161ecd680d7fc0f82ae7fc|1848|Graphics/Pokemon/Front/CLODSIRE.png
 909ec92707adf2a3a0f00733cbb834868a99bc3c|1320|Graphics/Pokemon/Icons shiny/BRAIXEN.png
 909fc22936e53ef0a71eadb8b766e469f978f1f1|1618|Graphics/Animations/PRAS- Bug Bite.png
-909fef9f4e0f4df02b571be80e6103005455684b|5807|Graphics/Transitions/hgss_vs_VIRTUOSO.png
 90a0c55641c35493267289a763bf5a6afa1f056a|37284|Audio/SE/Anim/PRSFX- Psycho Shift.wav
 90a72d9ffde0fe838f723794a4df292fd3c8fd10|4573|Data/Map074.rxdata
 90a985ef4f6520a55be7d2573335bbfeb2dfb68f|1154|Graphics/Pokemon/Icons/ALCREMIE_41.png
@@ -11412,7 +11415,6 @@
 914254a0f324c928752024316a39456078f55d43|1667|Graphics/Pokemon/Front shiny/SENTRET.png
 9143dc3f1b14e4e1321d298d1d1aef66a83086ee|1121|Graphics/Pokemon/Icons shiny/ALCREMIE_1.png
 9144f2156cbec1f921a9dda8d7f29195885e3fba|2932|Graphics/Pokemon/Icons/RATICATE.png
-9147403c866878ff53440098314481256be8ec4a|18918|Data/Map080.rxdata
 91499a5357bcbde5b3a74a3d501e98ac0fb6d139|1883|Graphics/Pokemon/Front shiny/PANSEAR.png
 914bd3208b4ad1f9f7250644c17611a694028415|396|Graphics/Pokemon/Icons/SMOLIV.png
 9150ab049ee8110ee8c7fbf841886e5bf3254898|1979|Graphics/Pokemon/Icons/SILVALLY_13.png
@@ -11464,6 +11466,7 @@
 91f00cdbf98cff771b4e0646d36c7d95c396ef00|2726|Graphics/Pokemon/Front/BOLTUND.png
 91f4013ab602eb39e7a5931c7e396dcc7f405caf|1986|Graphics/Pokemon/Icons/BASTIODON.png
 91f57c0ec1fff7ac856b11c694d6ddcc85a8d9b7|2037|Graphics/Pokemon/Icons/EXCADRILL.png
+91f72a726205087c2d087a859c876030cf7f21a3|14468|Data/Map084.rxdata
 91f77507022d6543373ffb2e0a5f51f0fcfc2c8d|2759|Graphics/Pokemon/Front/PIGNITE.png
 92001713fcf5793fdaad580258322902a5fbcb68|4588|Graphics/Characters/Followers shiny/MELOETTA.png
 92074ae8f9f7b6d4ccd52ee8e985bb8ae3e1a667|6548|Graphics/Characters/Followers shiny/KLINKLANG.png
@@ -11809,6 +11812,7 @@
 962bb2ad244d294fadf2417ae931fcf6f23ee804|30358|Audio/SE/Anim/PRSFX- Outrage1.wav
 962ec89836f4aaf91b2ea795b54076a5e1452a15|2349|Graphics/Pokemon/Front/VIRIZION.png
 9631d202df3431d798b29d67dd2bdf7c91df23f1|5430|Graphics/Pokemon/Front/MACHAMP_gmax.png
+963282f9f8c91adcc4a50b5a7659dc19cf0e113d|10514|Graphics/Transitions/hgss_vs_VIRTUOSO.png
 964026221a86eb3135d439e2d6d0383c6219fdbd|2640|Graphics/Pokemon/Front/GARDEVOIR.png
 9642a6394eabc62d38ce98a8ba221f2b4b3ba461|808|Graphics/Pokemon/Front/UNOWN_15.png
 964b93f88e290598764bd52eb0d0a689e610e863|2121|Graphics/Trainers/SWIMMER_F.png
@@ -11857,6 +11861,8 @@
 96da1df18ecc1ddccc79646dafeac7e40c3165bf|4537|Graphics/Items/GENGARITE.png
 96dda4dd5c7e9d6411c0c48937c159af170c3762|4559|Graphics/Items/LUMIOSEGALETTE.png
 96dea1df53bb0e594b8625fbcd66a673c0ea09c1|25494|Audio/SE/Anim/Swords Dance.mp3
+96e6864e2598da633a5a086b630f09d93b278715|8577|Graphics/Pokemon/Front shiny/TOTODILE_1.png
+96e6864e2598da633a5a086b630f09d93b278715|8577|Graphics/Pokemon/Front/TOTODILE_1.png
 96e7aceb0ef4d2a7c81c87248b67bdd2cdc2d161|1775|Graphics/Pokemon/Back/CHEWTLE.png
 96eb445fbba653cd336dbf067d2a77e97871ffdd|3269|Graphics/Pokemon/Front shiny/WALREIN.png
 96f0b9c555dd22b6eed14fbe1d86cddaefcd34a7|4880|Graphics/Pokemon/Front/MEOWTH_gmax.png
@@ -12060,7 +12066,6 @@
 9954f0f7e0fa6947fb3f302aed8d2a98cd01c508|1458|Graphics/UI/Summary/bg_5.png
 99595512882af4b422d3803231158ca0091f2e3d|2337|Graphics/Characters/trainer_TUBER2_F.png
 995b2e0ea77340198d2c38ecdaf98a0611d44d99|2274|Graphics/Pokemon/Front/GLOOM_female.png
-996d46c9f9d99a6071fe74e499e8aa76310962e5|58199|PBS/abilities.txt
 9973a153d61688d5436982ba013e50f3103607ba|1933|Graphics/Pokemon/Icons shiny/WEEZING_1.png
 997699988ffb8f4bc1a684fdb1ed77200d8b75aa|2162|Graphics/Pokemon/Icons/GREEDENT.png
 9976bb038b9ead1dc711a248c07c57f3e413ed31|2118|Graphics/Characters/Followers shiny/ELECTRODE_1.png
@@ -12125,6 +12130,7 @@
 9a3bd429dc7422f020d67c7674186a58eba03be5|1826|Graphics/Pokemon/Front/FROSLASS.png
 9a3d97ed3394a1abdca4122190aba4620c64580f|1444|Graphics/Pokemon/Front shiny/DUNSPARCE.png
 9a3e3bb39844c76f75b61e84019cd45b7cf7d123|12662|Audio/SE/Anim/PRSFX- Genesis Supernova10.ogg
+9a44f96769d37db52f1ffe841eeb0911a300bee9|7760|Graphics/Items/VSSEEKER.png
 9a465e5d3ae949e1a86a06f9b86e2da25113f260|11620|Graphics/Pokemon/Back shiny/CHARCADET.png
 9a46e2dde0e8edfe9e01256d4e01afbf48990377|18788|Graphics/Pokemon/Back shiny/HAKAMOO.png
 9a4df0331405d148e955b198560afc400720c58d|19581|Audio/SE/Battle item.ogg
@@ -12162,6 +12168,7 @@
 9a9bfa1868fd1ba3cf8283c26f0ba81bbce15f54|1442|Graphics/Pokemon/Back/ARCHEN.png
 9a9f6924dd4490e4245e171859a15e5985a58f23|1538|Graphics/UI/Naming/overlay_tab_2.png
 9aa16ef0b613fab3d0e190ec8a831385910b8275|3242|Graphics/Characters/Followers/SANDYGAST.png
+9aa318152db9e0c2a34888527151fa5644bd9ac2|36892|PBS/encounters.txt
 9aaa6ff839aca6f9275ac91af6569051c16179a6|4134|Graphics/Pokemon/Front/OGERPON_1.png
 9aac6ef7b333f6cd7d81606ebc2dda6513be2a3c|3161|Graphics/Characters/Followers/TADBULB.png
 9ab56ab055efad05891bb28d6beee22ca283e68d|2424|Graphics/Pokemon/Back shiny/KOFFING.png
@@ -12225,6 +12232,7 @@
 9b9f07bfd6ce1e4399f484d3dee186dfdec7ed00|3796|Graphics/Characters/Followers/CYNDAQUIL.png
 9ba229c7240497e8554ac9070e9b91c06220c086|7869|Audio/SE/Cries/ZIGZAGOON.ogg
 9ba2a4c00c80e1e5a429005b7065d2f2786f6ae9|1415|Graphics/Pokemon/Front/ESPURR.png
+9ba64cb3b3dd5a6fc7d8083e363151b00a72d93c|11776|Data/Map081.rxdata
 9ba8bbb2b6c2edf73d964cc9bc0a6eb411b50509|35156|Audio/SE/Anim/PRSFX- Retaliate1.wav
 9ba8bbb2b6c2edf73d964cc9bc0a6eb411b50509|35156|Audio/SE/Anim/PRSFX- Theif2.wav
 9ba96ccbf1cde1a692765b8ec706f2ca75a21f62|44240|Audio/SE/Anim/UseItem.ogg
@@ -12770,7 +12778,6 @@ a2ac0a07f247c377674b493f0d932a6dfacd67a3|5098|Graphics/Characters/Followers shin
 a2aedbffb27c5d2e98921c18af5113f71d61d781|4083|Graphics/Characters/Followers shiny/ONIX.png
 a2b32c63df48708a49d955e5e35b1b26c9ff6de0|12776|Audio/SE/Anim/PRSFX- Focus Blast3.wav
 a2b47686ac5fc7841ed0f1df0f75f854f46233ec|3570|Graphics/Characters/Followers/DOTTLER.png
-a2b6866b58fb7e4724991649a673ca5dcb53208e|11347|PBS/trainer_types.txt
 a2bc8668607396df9dd11ccf8f5d86bd73ffcca8|1108|Graphics/Pokemon/Back shiny/ALOMOMOLA.png
 a2c57c1904cbdab9faff19ee9610653adf6507d7|2188|Graphics/Pokemon/Front/SHELGON.png
 a2d43869f733279854949993658a35673b02aa1a|1256|Graphics/Pokemon/Front/SPHEAL.png
@@ -12818,6 +12825,7 @@ a3741b7a3e0641f7ff8532721b05e844df88b8ac|5502|Audio/SE/Anim/PRSFX- Cotton Guard.
 a3741b7a3e0641f7ff8532721b05e844df88b8ac|5502|Audio/SE/Anim/PRSFX- Pollen Puff2.wav
 a3743aca6ba0d64828c537baedfe331afdf0abca|11222|Audio/SE/Cries/FLETCHLING.ogg
 a375a235ccc94643887bda320b9abee2da38d447|185|Graphics/Pokemon/Footprints/ROLYCOLY.png
+a377b9fcacd88e273044035eac5bdf1b4dafe448|7145|Data/Map090.rxdata
 a38df431d12b314a6db1a5d093ddabcc1ee69232|1871|Graphics/Animations/Pokemon-Follow.png
 a390910ba8da0b916e7795ea51703f0ae0950c78|4093|Graphics/Pokemon/Front/GARCHOMP_2.png
 a394377e8c4fd2c3261ac0796a47b1416ae92bd5|1694|Graphics/Pokemon/Back shiny/FIDOUGH.png
@@ -12845,7 +12853,6 @@ a3e41c6b3fc45be22e151107abbf82939783be23|1082|Graphics/Pokemon/Icons shiny/MINCC
 a3e4dfe482e045f4138be03e72435bbfc2f1fbe0|2157|Graphics/Pokemon/Back/ALCREMIE.png
 a3e8c965ec946359e190c49658960db85d4455c0|2432|Graphics/Pokemon/Front/ELDEGOSS.png
 a3ee97803e156070b5c6c4c6e378e9ff06809c90|288|Graphics/Pokemon/Footprints/OMANYTE.png
-a3eecc97b2a55d018a03e57f167fc724258c0c80|245|Data/Weapons.rxdata
 a3ffb4db5aae834e687ed3c79d6cf23a6a55a38f|11428|Data/Map044.rxdata
 a4037cb8f8a2e2402a61362236f70e2655dab46f|2446|Graphics/Pokemon/Front/NICKIT.png
 a40669e54013b7a70e7f1bce54380cb9f0d84cb6|2023|Graphics/Fogs/explosionsmoke.png
@@ -13114,6 +13121,7 @@ a70dc12fb891a837751a2e27d00b35cc855bd4cc|1476|Graphics/Pokemon/Icons shiny/DEOXY
 a716388b7d8348dd457e3d213fb7de2df7e65f27|19233|Graphics/Pokemon/Back/LYCANROC_1.png
 a719f84b77f4af49e892bc420a30bf9f28784c5c|602|Graphics/UI/Town Map/UI/Theme 6/QuestPreview/mapQuestBox2.png
 a721097d426640129fd1c34d64bb118c73f82d7d|1588|Graphics/Pokemon/Front/DEERLING_3.png
+a7231daadc6eca494cb52ab6f911da731a295399|26984|Data/Map124.rxdata
 a72a7973bcab8d264321f36391446b773c16e31f|102|Graphics/UI/Town Map/UI/Theme 2/locationPreview/mapLocDash2.png
 a72c747a6a25d52a3597e76d42169d47c0581d3f|2065|Graphics/Pokemon/Icons/AEGISLASH.png
 a72d9691590dbfb2f0769c9a6e1837a2e5b4c8b6|3437|Graphics/UI/Enhanced Pokemon UI/bg_legacy.png
@@ -13186,6 +13194,7 @@ a814cf77165539921d4ffa0a4a7242a2551f600d|1295|Graphics/Transitions/hgss_vsBar_LE
 a815e87edc2027a762b8fa198924eebb1ba1edec|2535|Graphics/Pokemon/Back/WEEZING_1.png
 a8164a8745a50af7daf1a28be23fb7e7d4634a9c|16230|Audio/SE/Cries/VOLCANION.ogg
 a8178c32a1e06156c950a9452de9ca78721f9668|4658|Graphics/Items/OLDSEAMAP.png
+a81814d2859768f632c7277b7ddc1e4387117b63|51740|Data/abilities.dat
 a81b90892d4b33d0bd89b7ff1b5a09fcfab57aca|14504|Audio/SE/Anim/PRSFX- Wild Charge1.wav
 a820b2c61ff560d511f1d51cbcd9685350631ef5|2759|Graphics/Pokemon/Back/LUDICOLO_female.png
 a826094bdc3a1a510f870b5c9b2171140fcb5a06|2972|Graphics/Pokemon/Front/STARMIE_1.png
@@ -13797,7 +13806,6 @@ b03c3f20a59f92f24cf6907d70f67fe2c69ca350|2627|Graphics/Pokemon/Icons/WORMADAM.pn
 b04983d5bfc8ee343331c999e6137958573618f5|333|Graphics/Pokemon/Footprints/BISHARP.png
 b04e02b4924c42f0400d899236dcd0dc082905d4|1989|Graphics/Pokemon/Front shiny/GOLDEEN_female.png
 b051a231344758a6f6b9b2dbc0d4f4514509a6da|882|Graphics/Pokemon/Icons/METAPOD.png
-b05c8ee7039a54685a1f1f0620106dc929b4727b|7797|Data/trainer_types.dat
 b0697b4ad530b6e5684d50c4add432a8f8fe1a40|18855|Graphics/Pokemon/Back shiny/MAGEARNA.png
 b06a2a4339bc49863bcd176c12b1bd146d303a0a|4146440|soundfont.sf2
 b06c42516cb07868424976cb7163891b6d079d18|2311|Graphics/Pokemon/Front/ALCREMIE_50.png
@@ -14147,7 +14155,6 @@ b4c8b82b3d07567816f852d19d9aba1f43e62d30|5082|Graphics/Pokemon/Front shiny/OGERP
 b4c8b82b3d07567816f852d19d9aba1f43e62d30|5082|Graphics/Pokemon/Front/OGERPON_9.png
 b4c968861a68015149bc775a1c19c0cf8ce51501|2138|Graphics/Pokemon/Back shiny/KRABBY.png
 b4d400602acda7b63166cdf05828b9239065b47f|1961|Graphics/Pokemon/Front shiny/TIRTOUGA.png
-b4dbd492eb2f835988c33fcc75c452ac7358b066|17052|Data/Map088.rxdata
 b4ddfb244ee459810569cbb96096bcb648aa5344|1323|Graphics/Battlebacks/champion1_base0.png
 b4de4475677e49b8b004883b3d7f376cb3139191|1598|Graphics/Pokemon/Back shiny/CLEFFA.png
 b4ea95364eb4dee20f8a934c587315cbb4724b58|4392|Graphics/Pokemon/Front shiny/VIVILLON_4.png
@@ -14282,7 +14289,6 @@ b6b7187348a78387ae70cdf034f98b43a15b4031|903|Graphics/Pokemon/Icons shiny/ELECTR
 b6b9cc7b1530472d8395540b66b3f00bcea4d107|2131|Graphics/Pokemon/Back shiny/IRONTHORNS.png
 b6bb5449590e1bbc0e8b57bcb93ab3e4ce1b3713|2873|Graphics/Pokemon/Back shiny/ONIX.png
 b6bd2b1667e51185c5ce82bef8f30442100c3e49|28142|Audio/SE/Cries/TINKATON.ogg
-b6c1336063381cb5a6278f4d7164754dd0ece88a|15072|PBS/map_metadata.txt
 b6c80c68da7df994d1f5483f90c7cba9a9165bc1|14766|Audio/SE/Anim/PRSFX- Fiery Dance1.wav
 b6cbb85e9842343ce874c847d66b89bb642ea6e8|343|Graphics/Pokemon/Footprints/LAIRON.png
 b6d46722139e104cfe82182bc07008e7ec276e78|15379|Audio/SE/Cries/LAMPENT.ogg
@@ -14303,8 +14309,8 @@ b6f690e8bf2aa181a30f7f77244f673a398916ac|134|Graphics/Pokemon/Footprints/VOLCANI
 b6f90e93726fdb94749f06ed13d28c80aab81248|3638|Graphics/Pokemon/Front/FROSMOTH.png
 b6fa2377d10d4282a3c71956ac51eec35e52f73a|737|Graphics/UI/Enhanced Pokemon UI/Party Ball/CHERISHBALL.PNG
 b6fd65dad37ee6ff376300db10282be8295715b2|209|Graphics/Pokemon/Footprints/NICKIT.png
-b7026b1d1651d0eaabb9dedf19344b9147455089|51269|Data/abilities.dat
 b706f19f7663ede2a60071d3df81e0dcc8baf052|13456|Graphics/Animations/many.png
+b707bbb31db11ccea6e72a84bd13026f8bf52c94|199506|PBS/items.txt
 b7119751e0f86630c7e2e140b996974853797f8b|6044|PBS/Gen 7 backup/encounters.txt
 b7119751e0f86630c7e2e140b996974853797f8b|6044|PBS/Gen 8 backup/encounters.txt
 b719be06bffaf64a9a66f5146d69cc38d7d6d195|5867|Graphics/Pokemon/Front/AGGRON_1.png
@@ -14471,6 +14477,7 @@ b999604d46b188f278e41420925a45dd1cbe6c24|4624|Graphics/Items/DAWNSTONE.png
 b99a3185a953781230ada53a674524fec203dae6|99|Graphics/UI/Town Map/UI/Theme 5/locationPreview/mapLocDash.png
 b9a4d86ad1cf0347a219a2da053aed2f532214e0|2512|Graphics/Trainers/POKEMANIAC.png
 b9aa961caac296b12ea79118533d6e5e653a5645|18496|Audio/SE/Anim/PRSFX- Stoked Sparksurfer7.ogg
+b9b62e5648ed4c58667a55d0cf9bf0531ea345c1|11138|PBS/trainer_types.txt
 b9b83f0fb7c8a6b662989925ea525360c1031cfe|1501|Graphics/Characters/Followers/UNOWN_24.png
 b9b949494c74cfe821b89c2a03aeb4b3153ff8fa|3618|Graphics/Characters/Followers/CORSOLA.png
 b9bfd014b785ca145e47e486ab0894ad2533f016|1007|Graphics/Pokemon/Icons shiny/VELUZA.png
@@ -14480,6 +14487,7 @@ b9c946f39421bd91b00d8834c1a240e8060de0f9|1146|Graphics/Pokemon/Icons/APPLIN.png
 b9c9760bfbe1aa12a1db23947d69e8211ee3e9ef|4717|Graphics/Items/LUMINOUSMOSS.png
 b9cd673abead227e0ef043b881f9c792211f5fb3|102|Graphics/UI/Town Map/UI/Theme 5/locationPreview/mapLocDash2.png
 b9dd2c02fc636763ed030c04e78d0a10f7946feb|1722|Graphics/Pokemon/Front shiny/SHUCKLE.png
+b9dddb6401b868fc9439773560f3d964719eba99|541|Data/Enemies.rxdata
 b9e1aae11847cad5cfd86bcb23a8c8624e83f4df|1204|Graphics/Pokemon/Icons shiny/ALCREMIE_23.png
 b9ec99a2b5bb18b09422ffce2bf2fc50bf120bb6|1103|Graphics/Animations/PRAS- Spore.png
 b9ee4168ccdcd90da88d33fadef9840226c1c8fc|4508|Graphics/Items/STARPIECE.png
@@ -15069,6 +15077,7 @@ c18dddc635c945abc1af6cd42748f8a713e38bb0|18445|Graphics/Pokemon/Back/CUTIEFLY.pn
 c195a7855eacc14d4151937597db46ce9ca404d3|2299|Graphics/Pokemon/Back shiny/FLAMIGO.png
 c19a29ee54e3e068480c8c8b9a4dd7243e67ea6d|1261|Graphics/Pokemon/Icons shiny/RATTATA.png
 c19a55bbb57a08d58bbe41c2d8cfd60f8e212096|1110|Graphics/Pokemon/Icons/ALCREMIE.png
+c19c3a3e9bf3dfd4133a5652ecc000564575a5b7|5003|Data/Map091.rxdata
 c1a6172606a07c8bbb948df77190b4ad27092801|1816|Graphics/Pokemon/Back shiny/TALONFLAME.png
 c1a908cb0d5d78d7923b5f7d854d1fde2bde0f80|3487|Graphics/Characters/Followers/INDEEDEE.png
 c1a91ce27c96c181b9cfc16d62a55fb6f346fe6f|971|Graphics/Pokemon/Icons shiny/WIGGLYTUFF.png
@@ -15443,6 +15452,7 @@ c61d8d5d18fb13e2cda65ca13d03596a2a19186d|4107|Graphics/Characters/Followers shin
 c624d600b694c3b3f0a0977dae3d79c97fd92e47|2240|Graphics/Animations/PRAS- Ominous Wind FG.png
 c625bab7a189d38e13626305d46923373be0aaeb|3166|Graphics/Pokemon/Front shiny/TSAREENA.png
 c62d63d57793bb53aeea2108153c9ff0b4888516|1710|Graphics/Autotiles/Dirt cave highlight.png
+c634058d1bd25d759f9005f68a60c9d06214a04a|26582|Data/Animations.rxdata
 c634fc157a3b740030e0b2b8d4d0691ab788c296|13478|Audio/SE/Cries/VANILLITE.ogg
 c63c5f7eb391c56b36483c80a74830242afeb7f3|4887|Graphics/Battlebacks/elite6_bg.png
 c63cd06d4d4bcc6e5930c531552ba97af5e09c6a|1981|Graphics/Pokemon/Front shiny/TAROUNTULA.png
@@ -15782,7 +15792,6 @@ cb10f58e6270a9b3ff89b3bed28383f2c73151d8|3652|Graphics/Characters/Followers shin
 cb1244d730abfc96a6cdc061c5b8019108114e88|3587|Graphics/Pokemon/Front/BEEDRILL_1.png
 cb13e9be6ee0d83baf287fda0dbaee8a167275f6|16425|Audio/SE/Anim/Natural Gift.ogg
 cb167d2bb6fa2f2ce1fec537b17db6ff4e9a3ce7|2308|Graphics/Pokemon/Back/IRONBOULDER.png
-cb16d3235ead41a86a4b818d1fe778cad5f436f5|25301|Data/encounters.dat
 cb1cbb8f54a9682443dbfc2772d7770d50078a80|3569|Graphics/Pokemon/Front shiny/DRAGALGE.png
 cb217566c0aaca3d603bed87de47dad386134328|1460|Graphics/Pokemon/Icons shiny/KINGAMBIT.png
 cb2b2ae8a7fc9c59d06a04cf7a4e90ef0dac8d55|3344|Graphics/Characters/Followers shiny/BURMY_1.png
@@ -15908,6 +15917,7 @@ cc84a655fc8fca05e3619846a1c4b98aaf117010|758|Graphics/Characters/doors7.png
 cc886b6b5005c43bf81a360693b7cbf65245f9d9|31654|Audio/SE/Anim/PRSFX- Hyperspace Hole2.wav
 cc8881ce28eef62cd23e7ea3672c8045b4ee544b|4483|Graphics/Characters/Followers/GARDEVOIR.png
 cc88ffe6a9ae8995e31f94368beee38eb833781d|2143|Graphics/Pokemon/Icons/BLITZLE.png
+cc8cd10768162dbcc6ef4b4d81e8b1e43494c56a|16784|PBS/trainers.txt
 cc90129a7db458ad11077a9e0df527f2cde084d9|2295|Graphics/Animations/PRAS- Bloom Doom.png
 cc93975d5db95d5d0a2b30e0eaf64fe64792c6a6|313|Graphics/Pokemon/Footprints/MEW.png
 cc97a91cd10b80fa2e9038b9153c7d0ba6f17de3|4202|Graphics/Pokemon/Front/BAXCALIBUR_1.png
@@ -16447,7 +16457,6 @@ d3ce15902801b9aa041873d4e2e3388e62166b02|2409|Graphics/Pokemon/Back shiny/GLASTR
 d3d289aa886dd81ee3c0455e5cd65a5ba806fd5f|10532|Audio/SE/Cries/ELDEGOSS.ogg
 d3d495f0fe0fb0163bac36b4ffcd361cf0fd7f10|5274|Graphics/Items/SERIOUSMINT.png
 d3d4e9c8bf64c740ff9f4684a92202c0ccbe5d5f|3895|Graphics/Pokemon/Front shiny/POLTCHAGEIST.png
-d3d735a493a3270ccb1c2c86dfb45ebf919f9bb7|14312|Data/trainers.dat
 d3de4bae4ad024ed4b76b4a5a76ff503c4cf0439|210|Graphics/Pokemon/Footprints/ANNIHILAPE.png
 d3df778b9004ee3a2a23310b36dd4d24bb0b3077|8276|Audio/SE/Cries/SCRAGGY.ogg
 d3e017428f1486df6ca6d65e9c1dfb93c2d24874|6140|Graphics/Characters/Followers shiny/IRONTHORNS.png
@@ -16626,6 +16635,7 @@ d5fe9b85e7f11be08a2877cc388a2e2942513eb8|23074|Audio/SE/Anim/PRSFX- Earthquake1.
 d5fe9b85e7f11be08a2877cc388a2e2942513eb8|23074|Audio/SE/Anim/PRSFX- Egg Bomb2.wav
 d5fe9b85e7f11be08a2877cc388a2e2942513eb8|23074|Audio/SE/Anim/PRSFX- Magnet Bomb2.wav
 d5fe9b85e7f11be08a2877cc388a2e2942513eb8|23074|Audio/SE/Anim/PRSFX- Seed Bomb2.wav
+d603c8b01274359631a6d93ab81bfa4ca27f21dd|7255|Data/MapInfos.rxdata
 d60655bcbba5514d9b3107783853b7d975c54e59|20292|Audio/SE/Anim/GEN8- LevelUp DPP.ogg
 d60b5fd5b1783ccc1428c0b9229c71a0c0b88755|1712|Graphics/Pokemon/Back shiny/MEOWSTIC.png
 d614d7efbb929518fdb9f0ef4e013db48240397e|5084|Graphics/Characters/Followers shiny/NIHILEGO.png
@@ -16636,6 +16646,7 @@ d623804ede0cfa84f239298e759835c2e7d75ad9|4759|Graphics/Pokemon/Front/ORBEETLE_gm
 d625a55145371ea395fa05da42303c0bbb959b8b|69673|Audio/ME/Bug catching 2nd.ogg
 d62690b4b722e0649402570eab784bff159cc7ef|17790|Audio/SE/Anim/PRSFX- Baby Doll Eyes.wav
 d62963def967939da9804a0561858891bfae8ac0|1285|Graphics/Pokemon/Front shiny/UNOWN_12.png
+d62b8cc98a42afa3ed0870a9f85e8f141139b49e|39865|Data/Map086.rxdata
 d62c92debb72a1aef3bdf6859c3b21cd5b67afda|5089|Graphics/Characters/Followers/TENTACRUEL.png
 d63438ef412d8f1ad2a0e0d21417af40da3969cd|4154|Graphics/Characters/Followers/GOLDEEN.png
 d639ea8451c301b8533317df2e64c9a995e0e2de|2206|Graphics/Pokemon/Icons/SCRAFTY.png
@@ -16758,6 +16769,7 @@ d7a9100aead36781ee892b6916b17167796f6e17|4430|Graphics/Characters/Followers shin
 d7ae9ed7d1e2475106634cb2cb469693c4149731|22298|Audio/SE/Cries/REGIELEKI.ogg
 d7bacec57b2e3fde9847b1e63ea2df050a147281|1445|Graphics/Pokemon/Icons/VULLABY.png
 d7be6d7c9a3895a7d134fe147106fe47c9944b5a|2353|Graphics/Pokemon/Back shiny/TYRANITAR.png
+d7beb06534bcdac98dfc4498e5966ffaa78a6e75|186790|Data/PluginScripts.rxdata
 d7c034b6f73be20e73146c673e329543f74d92aa|26748|Audio/SE/Anim/MiningCollapse.mp3
 d7c231315cd753752e23f521b8f2f19c64a726e4|2954|Graphics/Pokemon/Back/TYPHLOSION.png
 d7c27576cd61b4d55604f04172174dd1a415ef72|1462|Graphics/Pokemon/Back/MORPEKO_1.png
@@ -16775,6 +16787,7 @@ d7da7a5fda77a0fcbe47a88995c65ba4298dd087|1322|Graphics/Pokemon/Front/FOMANTIS.pn
 d7dc663b425187a8c251be64eca0413e260fed8e|2811|Graphics/Pokemon/Front/BEEDRILL.png
 d7dc8eb6cf7b62a640f04fb384f079947264c004|1722|Graphics/Pokemon/Icons/FERROSEED.png
 d7dd5433926608766a4f851d474992099b49a3ca|5034|Graphics/Characters/Followers/RABOOT.png
+d7e2e064c7c5218ad569d4e16b1b5b242e0748a9|377|Data/Skills.rxdata
 d7e640128d9e388bd9b9836e979fe50ca371a49c|3346|Graphics/Characters/Followers/PINECO.png
 d7e6fdd5b008a0d25a1958a4363cf7190ec33d66|11038|Audio/SE/Cries/GRUBBIN.ogg
 d7e8f75b100f1010d41a03f460df2cea0941acef|2151|Graphics/Pokemon/Front shiny/SALANDIT.png
@@ -16808,7 +16821,6 @@ d83eeefb360d16634750e160118e82323807d387|1493|Graphics/Pokemon/Back shiny/QUAXLY
 d842031a56e2481472c69c5669a36175f6b9cea3|4433|Graphics/Animations/PRAS- Luster Purge.png
 d8434909d38d951254c625c71dda04de6a99a48f|4569|Graphics/Items/RELICVASE.png
 d8437e6873e0a4f5f30c606cdcb41809c658987f|4684|Graphics/Items/FULLINCENSE.png
-d8489d443f9e582be1560af61e0df589b90b40fa|541|Data/Enemies.rxdata
 d8490804cb44942b1b720d3012210569b6cf09fd|1365|Graphics/Pokemon/Icons/UNOWN_21.png
 d849994375127ecba54fa98fb423aa8d96a46541|1581|Graphics/Pokemon/Icons/NOSEPASS.png
 d8499f3a07800c10da9e29ec2db747560efad3b7|909|Graphics/Pokemon/Front/TADBULB.png
@@ -16824,7 +16836,6 @@ d86d7d49c418fde5d352f8ffeb20efa5a95c6d9a|1193|Graphics/Pokemon/Front/DIGLETT.png
 d86dba24484c55d68ded1128e6f9019fbb4db4fe|18742|Graphics/Pokemon/Back/SILVALLY_18.png
 d874c8cc27c67b45546c428f218ce4fc2b5c2da2|1794|Graphics/Pokemon/Icons/BEHEEYEM.png
 d87e42296bf7db399e5e2ea4c1dbef9c694e35ef|2594|Graphics/UI/Bag/bag_2.png
-d87e9ea44fa5556698cd61f1478e5ad68362d98e|2594|Data/CommonEvents.rxdata
 d87f4829c9b85b942b1e418289acea0bb29b611f|30668|Audio/SE/Anim/PRSFX- Barrier.wav
 d87f4829c9b85b942b1e418289acea0bb29b611f|30668|Audio/SE/Anim/PRSFX- Plasma Fist3.wav
 d87f8cfd1087a837852573d7837a3ac5e5ff640e|1215|Graphics/Pokemon/Icons shiny/ALCREMIE_45.png
@@ -16914,6 +16925,7 @@ d9772007e7044f099f60059dc85c6064d477e2de|583|Graphics/Pokemon/Icons/IRONTREADS.p
 d97a987dc5840ae8097c861d722a69bdb60e8236|3018|Graphics/Pokemon/Front/URSARING_female.png
 d98829e29e196c6b7ce0791568d3bebcd4388ced|2076|Graphics/Pokemon/Icons/HIPPOPOTAS.png
 d98e789ba49edabfd9cb0b94bb15e8e403ba0bd1|9432|Audio/BGM/Cedolan City.mid
+d991d078b6beec7eadd2e8f6c3f61cb5dd62f379|9668|Graphics/Trainers/LEADER_JAVI.png
 d99229136dfef60f816b97d73879031e5d28b16b|2167|Graphics/Pokemon/Back shiny/CINDERACE_gmax.png
 d99908468bb46541e920257ec58ac163711a2f72|4015|Graphics/Characters/Followers/HATENNA.png
 d99c915156b3d5bfdf314e069adcbeedc7858533|4900|Graphics/Battlebacks/rocky_night_bg.png
@@ -17231,7 +17243,6 @@ ddcea3dd092c1c379ef3697c443cab7822e3bc21|3608|Graphics/Characters/Followers shin
 ddcfb8ea0fa11a397836b8ae7a44df14d64a3223|282|Graphics/Pokemon/Footprints/LITLEO.png
 ddd148a2d5d1c44c2000f00be3990f44998b1d44|718|Graphics/Pokemon/Icons shiny/ESPURR.png
 ddd6b447b1337185b1a79feba0e98c56c114f74c|1168|Graphics/Pokemon/Icons shiny/BISHARP.png
-dddc0ffe626b489b9428ccc9dd540abeb416913e|68928|Data/Map032.rxdata
 dde019aa3f5d8ec20d43184652f7ee3e6cdb76e1|1006|Graphics/Pokemon/Icons shiny/DOTTLER.png
 dde41eecb4e4f78b364fb280153a6729e71eadf5|3558|Graphics/Characters/Followers/NIDORINA.png
 dde9137447a1dd1cffc63524404023884bafaac3|2668|Graphics/Pokemon/Back/MEOWTH.png
@@ -17307,6 +17318,7 @@ dee924798833496cc941c71d6c2a19181784839e|2134|Graphics/Pokemon/Back shiny/AZUMAR
 deeb833e2b324e82881a648b67fcea2b96284d1e|14036|Audio/SE/Anim/PRSFX- Stoked Sparksurfer6.ogg
 deefad4ffc90f2aca073ce8258c8d1fd7e41fb41|895|Graphics/Pokemon/Front shiny/UNOWN_24.png
 def42987725b9777a341e25b710199b12d81aa88|11674|Audio/BGM/Route 3.mid
+def518523f98934a3031a8458f58722482a6e84a|900097|Graphics/Tilesets/Hgss.png
 def553b4c7b7ed31443ee3591a18500237aaae86|4540|Graphics/Pictures/negro.png
 def66e7100ac3dc2dc57ddfb91fdd2ab585f8b03|2304|Graphics/Characters/Followers/OSHAWOTT.png
 defbfb79d104226d611825a944c5dc196c9242f9|946|Graphics/Pokemon/Icons shiny/PICHU.png
@@ -17404,6 +17416,7 @@ e046014a7a794b46f8e464480cc57dcd15ba835a|431|Graphics/UI/Bag Screen with Party/p
 e046d9c8a63ac1d91305c4ad87af8dd956b7a0bf|19467|Graphics/Pokemon/Back shiny/PRIMARINA.png
 e04ae143d29ef986cefdce4277fff9b84e6dc8b3|1655|Graphics/Pokemon/Front shiny/SLUGMA.png
 e04b5d57b2e8d2240ed4bec111bf3e936f136fdc|3210|Graphics/Characters/Followers shiny/SPOINK.png
+e050a9534d539b059a0e26f6238945ddafee4ec4|11299|Data/Map129.rxdata
 e052cf67aed0bc2bd28e1de6f76b40d4283da5a5|511|Graphics/Pokemon/Back/WIGLETT.png
 e05615911b360786685c90258f9530327713f28e|1106|Graphics/Pokemon/Icons shiny/PIKACHU_gmax.png
 e0599211d7a2cb365ee95a5f9d0d8c082a0adace|4493|Graphics/Characters/Followers/SQUAWKABILLY_1.png
@@ -17509,6 +17522,7 @@ e1b08631bffba8934e3f974f32332e4cd183834d|1433|Graphics/Pokemon/Back shiny/FLABEB
 e1b1d0e718ffeae558f723e451bb73ce93110586|12971|Audio/SE/Cries/STARMIE.ogg
 e1b7b958b56b856f3d0bb4fb2f5a55a88eca582d|2143|Graphics/Pokemon/Back shiny/LANTURN.png
 e1ba4b932551889a20afe8c516471301357a58fd|19225|Audio/SE/Anim/Take Down.mp3
+e1bab47a27c1db7322c69047970370d0cf99874e|7720|Graphics/Items/KEBAB.png
 e1bb9f0e3eee5114ee2a78d443036da3d14a9d49|5192|Graphics/Characters/Followers shiny/HATTERENE.png
 e1bd3f965a94bf35a5dcd088ac4d041a2dbf4b95|32696|Audio/SE/Anim/PRSFX- Follow Me.wav
 e1be2791b786d115e8684b8e1809de5c37ef46f3|713|Graphics/UI/Party/panel_rect_faint.png
@@ -17531,7 +17545,6 @@ e1fec23ec19ab1504d14e9faba237abc2ca53cce|1076|Graphics/Pokemon/Icons shiny/MANEC
 e20335d50159784b79f41902e0a3efa6d420090f|45005|Audio/ME/Item get.ogg
 e20513eede8da139d8d367a6b612b6459f41d4ad|1802|Graphics/Pokemon/Icons/RATTATA_1.png
 e20713e6d4189fbcd29b1e93e54cc65215978af0|4578|Graphics/Items/GOOEYMULCH.png
-e2071818262edb11075bc9b0ef90ce7ef6b4622d|1574|Data/Actors.rxdata
 e209fadb8f0035de9d424e9c6ce5d9136d5398b8|4669|Graphics/Items/TANGABERRY.png
 e20a81148c8906e8c3719fff1c75485772968f71|1855|Graphics/Pokemon/Front shiny/MEW.png
 e216809e3557806155c897b11f6d3c978a8cc259|2672|Graphics/Pokemon/Front/ROTOM_4.png
@@ -17597,6 +17610,7 @@ e2f487b51c465537b2260a014fef49161389b092|4531|Graphics/Items/MEDICHAMITE.png
 e2f63d31bdd2d9eb345970155474d9386c2b7424|330|Graphics/Pokemon/Footprints/MEDICHAM.png
 e2fb2714f1b17f90f460b4a7c7e99b6f8fef82f4|2208|Graphics/Pokemon/Back/RAGINGBOLT.png
 e2fbb93ff73b7e8fdc067a41321170270135226b|2042|Graphics/Pokemon/Back/DRAKLOAK.png
+e30178e67d0b059ebe9cf325eea4922ff9f6ae29|179422|PBS/pokemon_forms.txt
 e3021a4c4229fe3c3b21852182a86f67650fb7ee|9095|Audio/SE/Cries/INDEEDEE.ogg
 e30254661df0361b408e8cdfc87714c7b9b7a1ea|4826|Graphics/Characters/Followers shiny/PIKACHU_5.png
 e3032776e5e3207c3f5914d947e675ebd5427d42|1726|Graphics/Pokemon/Front/PIKACHU_2.png
@@ -17702,7 +17716,6 @@ e4568a340a14ff953fd2d19a83dd2ae1cfddd438|1355|Graphics/Pokemon/Icons shiny/MANEC
 e458d54214a67b6b1ad6da8fd5b6cbc97247d18d|9409|Graphics/Characters/Followers/LUGIA.png
 e46256c69d498f67c102c9955da3bf74a1063d51|1205|Graphics/Pokemon/Back/UNOWN_15.png
 e4642a182efccd13dddff909e537bdbc3677da66|2896|Graphics/Pokemon/Front/DARMANITAN.png
-e46b63587b59dbda68b44f717940012eb6b9911f|181369|Data/PluginScripts.rxdata
 e46bc9973889e9b8196b851c60491810330ccf8a|2295|Graphics/Pokemon/Front/VIBRAVA.png
 e47229be6e279a8a342d4775583dc66406d61f6a|3755|Graphics/Pokemon/Front/SILVALLY_6.png
 e473fc2705ec10e833e253179e51514e6005141f|671|Graphics/Pokemon/Icons shiny/UNOWN_27.png
@@ -17864,7 +17877,6 @@ e616174018ce93f02776e36ae61f9344b2dbffd0|8865|Graphics/Animations/PRAS- Frenzy P
 e61a14d5a95f039e6f0dd7d9aa21b1e67dc25e3a|2471|Graphics/Pokemon/Front shiny/VULLABY.png
 e61db19edacbdd8fcd5a8ab052beaeb8c6304e2e|1065|Graphics/UI/Summary/bg_moves.png
 e61f06d4593a6276c6fe7e4f9338e9f85da41680|2916|Graphics/Pokemon/Back/ALAKAZAM_1.png
-e61fbeaba409e55aea7982a059f69364b69c7c1a|222|Data/Armors.rxdata
 e6216a1da9e7625cea17c8e9938ceb36bbe5180e|2939|Graphics/Characters/Followers shiny/MACHOP.png
 e6234a28ed53a23e02f93fb0bb5fd2133855a658|6739|Graphics/Pokemon/Front shiny/METAGROSS_1.png
 e6236ee3af0b04e7c2a97d2e3fed6fb752dbffac|18642|Graphics/Pokemon/Back/FOMANTIS.png
@@ -17901,7 +17913,6 @@ e68375b1281c9797846d516a38da562e0e455c3a|3581|Graphics/Pokemon/Front/GLIMMORA_1.
 e68aaf12eb4a8f3c90d3224567c4d7e34e89c6a1|46428|Audio/SE/Anim/PRSFX- Dragon Dance.wav
 e68d847e43a1069e0bcb18757825ed9b08d38f85|1407|Graphics/Pokemon/Icons shiny/SILVALLY_6.png
 e6926a17d8f71a33906265193d97d1fe52982a00|1090|Graphics/Pokemon/Front/UNOWN_3.png
-e6941244afaf9aa400c705175f0a2244f7454bce|21816|Data/Map127.rxdata
 e69938162ecb2176ea0ffa0b592a3a0002661991|2821|Graphics/Trainers/JUGGLER.png
 e69baf50e7d47ef3ce8c5350937337e141ad3bda|3006|Graphics/Pokemon/Back/DRAGONITE_1.png
 e69c8acce8bca6977a8c6daab5f09d16cf0ad4ba|33018|Audio/SE/Cries/IRONLEAVES.ogg
@@ -18213,6 +18224,7 @@ ea8f55d2108a2be22b779ffd945d7ecebcbccb48|12451|Graphics/Characters/Followers/GIR
 ea94708f78a27c16cda9f53326ebd805417e7444|1044|Graphics/Pokemon/Icons shiny/SKIDDO.png
 ea9729a149fc26d620032b6ab5fae492f29b171f|5702|Graphics/Pokemon/Front/VENUSAUR.png
 ea99c7ca31af5923c1ec6e1a29d45e99355b2086|3777|Graphics/Characters/Followers shiny/BASCULIN_2.png
+ea9b4188767a48a5475f06376722b338fb54c25c|8012|Data/trainer_types.dat
 ea9df7ea8c0989f5b75e43aa37fd1b2c714ca4fb|12222|Audio/SE/Cries/DRILBUR.ogg
 ea9e1446f672c7b9969d9351aa956860670313d0|590|Graphics/Pokemon/Icons shiny/TYNAMO.png
 eaa36dcf60f32511df0a7c098bc57201279fbe8e|1765|Graphics/Pokemon/Back/MARILL.png
@@ -18303,6 +18315,7 @@ eba75c1639becfa74e1f0ecb4b854b972306ff87|873|Graphics/UI/Enhanced Pokemon UI/Par
 ebaf8b2fd5f46f7caa3102cda3ecb0c793e60730|3993|Graphics/UI/Town Map/UI/Theme 6/mapButtonBox.png
 ebb08309bf971ced8f043c2ebed496c435682afa|961|Graphics/UI/Pokegear/icon_button.png
 ebb676ea0ff8f3c5df97e2e5eaef64b3a64897b0|200|Plugins/Voltseon's Multiplayer Solution/meta.txt
+ebb78d6efbe33a01ddaf4459fa905f67c806d301|21824|Data/Map127.rxdata
 ebb7ad672be74195278db92b8d45982bd7bf7ca3|3906|Graphics/Characters/Followers shiny/PALPITOAD.png
 ebb83f1ab0e18ef32db512b6f232f194022cd3aa|1600|Graphics/Pokemon/Back shiny/UNOWN_14.png
 ebb941228406ef099c4fb1156778d387ff82a27f|2229|Graphics/Pokemon/Icons/RHYHORN.png
@@ -18727,7 +18740,6 @@ f10a8c7a3a684cc8baefa65b5561ac84e6ed46c3|1805|Graphics/Pokemon/Back shiny/PSYDUC
 f1109a624ff2f9f941c0d921d43232a253ef5b69|19422|Graphics/Pokemon/Back/EXEGGUTOR_1.png
 f1117417c0b47f8bc36ab841384572ce5131af8a|609|Graphics/Items/SCRAFTINITE.png
 f114eaa3fbebad3fd8f599ea327b8f16733b5ed6|2662|Graphics/Pokemon/Front/KELDEO.png
-f119c5891ff040b90703e3643a9fee28aa4c0132|428|Data/Items.rxdata
 f120dae6830ea034ebcb94e26b9f7efbb68026f2|15109|Audio/SE/Battle ball hit.ogg
 f121c52677457f6591421035216c6fd2874a670f|1115|Graphics/Pokemon/Back/000.png
 f1251a31af7a73eef20468cf893bb0d4e0490f03|4557|Graphics/Characters/Followers/GIMMIGHOUL_1.png
@@ -18735,6 +18747,7 @@ f12a7cdf7a97fe5ef3f103ca76340266ffa4dd0e|2509|Graphics/Pokemon/Front/OINKOLOGNE_
 f12beb0062f949c9c8a959e532dcb6637a54e0d3|1266|Graphics/Animations/PRAS- Gust.png
 f130de97131b8c9e0aef849b56dc063eabe7127c|2038|Graphics/Animations/PRAS- King's Shield.png
 f1337f05bb40494f83253fbeba3c2cd032844b27|2291|Graphics/Characters/NPC custom 19.png
+f13a1984a92461529f6cbeeb00a407dad10929ce|28060|Data/Map077.rxdata
 f13e7de27dc41cf8c2f7af6568421603764e6195|847|Graphics/Pokemon/Icons shiny/CASCOON.png
 f1404f5b1ac63a9d3f21c5a067a4986a8fac651a|1904|Graphics/Pokemon/Back shiny/BLIPBUG.png
 f142e0ef83b5afaae06305ae686f18ab7dbd79e9|3348|Graphics/Pokemon/Front shiny/KLEAVOR.PNG
@@ -18801,7 +18814,6 @@ f1fa5099d446feb020622322006614d8235b0656|4279|Graphics/Pokemon/Front shiny/GIGAL
 f203de794bc4ef1dc1a93148396fd31195afcc7b|1852|Graphics/Pokemon/Front shiny/FLOETTE_2.png
 f2122d39ee94500077b01ed714d7275a384e1b59|4131|Graphics/Characters/Followers shiny/PIKACHU_6.png
 f212effcf2a8677a4539092f7717b6a6e0cdb311|3396|Graphics/Characters/Followers/MANTYKE.png
-f21509765e76f5acdc3d33e8a161f8634dee0e84|11055|Data/Map081.rxdata
 f2163c71e55b0fc618ee00eaafe1b9158ac9f4be|3856|Graphics/Pokemon/Front/GALLADE_1.png
 f217622080a3dd0ad99c58177e9d319953392de5|1802|Graphics/Pokemon/Icons shiny/GYARADOS.png
 f219c281b079b5560fa7e0730f63d8793597ecb3|3249|Graphics/Characters/trainer_GENTLEMAN.png
@@ -18995,6 +19007,7 @@ f49bc9bc222df5443631c10a474ed558faabc439|4205|Graphics/Pokemon/Back/PALAFIN_1.pn
 f49d38d44640120a7fee8d0a87ee7ced89538207|1044|Graphics/Pokemon/Icons shiny/BOMBIRDIER.png
 f49f428e8f9ea3b7ea76fc8013838a0a0ae4ea28|3908|Graphics/Pokemon/Icons/RAPIDASH.png
 f4a1e05f4cef2f22a9941bb247d296aa1a9108e3|4684|Graphics/Items/NETBALL.png
+f4a36eeef8740e26061ec74b4f21f18faa9c3ef0|1582|Plugins/Escorial_Fixes/camara_tienda.rb
 f4a461703a9491d53a46a866ea82688d3bc3a023|3773|Graphics/UI/Pokegear/Theme 2/phonebg.png
 f4aab930d8ff790bae2c892bfa9f40e5aa4b3dd1|598|Graphics/Items/BAXCALIBRITE.png
 f4ac18140544c42355e8fd2e8ad49f8a12ea894f|1940|Graphics/Pokemon/Back shiny/CROAGUNK_female.png
@@ -19219,6 +19232,7 @@ f7b2ee24a0790f00da5f951c25c0514879be1bc4|4779|Graphics/Pokemon/Front/IRONJUGULIS
 f7b48a3c1cc80c02da558aeb2fd735a6f8e76f88|2246|Graphics/Pokemon/Back/LICKITUNG.png
 f7b9116dc6e31f5c2531a41d2622f10ce670c6e2|4263|Graphics/UI/Bag Screen with Party/favourite.png
 f7c2f7c7d92338ccd78d7c6fabca97fd953cd75e|1284|Graphics/Pokemon/Front/MINIOR_13.png
+f7c32a088bb5d3e366ce9f75eb4110bb87be04e3|9011|Graphics/Trainers/LEADER_GERAL.png
 f7cba9ce76d7659d9bab2a793321ef87d24e0f85|2587|Graphics/Pokemon/Icons/GENGAR.png
 f7cc24e47be0b91886980344498f79552f9c3e80|1972|Graphics/Pokemon/Front shiny/LITTEN.png
 f7cc33e6e3c3be372d285afdad9702b87106328f|1391|Graphics/UI/Battle/hazards/sticky_web.png
@@ -19280,6 +19294,7 @@ f85f49808e9455ff7019acb5023d585e6cc76649|549|Graphics/Pokemon/Icons/SCOVILLAIN.p
 f86c9c817a91372fc4cb042a4a108094aea72de0|1283557|Graphics/Tilesets/ExteriorPrimavera3.png
 f870111caf0d7d2302f452103aad900ed5b97bf7|98|Plugins/Escorial_Quests/meta.txt
 f8734c8c05180bb6e01669b7da195bdf5be2346f|2181|Graphics/Pokemon/Back/CAMERUPT.png
+f874ae1701e7a1d12fcec449e8178f210c3eb5b4|790|Plugins/Escorial_Fixes/version_encuentros.rb
 f876ec6ea754a6e3ade635d2af24f48e649980db|348|Graphics/Pokemon/Footprints/PERSIAN.png
 f87857f6aced8fbbd6283d968debe484f0d8eaca|1399|Graphics/Pokemon/Front/GIMMIGHOUL_1.png
 f878bd8fd0170ee07b3f1b6798ec814f2af4047c|22478|Audio/SE/Anim/PRSFX- Flying Press3.wav
@@ -19575,6 +19590,7 @@ fc29f72d8ef9a13041e792e5fe4cbed403f03032|1464|Graphics/Pokemon/Back/OGERPON_7.pn
 fc2af6f2f68c638ea78ad742b6a4211559fe69b3|18422|Graphics/Pokemon/Back shiny/MARSHADOW.png
 fc39b9b8b90fdb344decff445b46b89937770cc8|1358|Graphics/Pokemon/Front shiny/SNORUNT.png
 fc41c0ddcd12271ab27c1379dd6b2564fe229091|514|Graphics/Windowskins/sign hgss loc.png
+fc42ad658fdbaeff300214dbdf10fd255d6740cc|18898|Data/Map123.rxdata
 fc42e7c23c2bcd9c83c5bdd129a276ad792b049d|5094|Graphics/Characters/Followers/TURTONATOR.png
 fc4934ba0677c24cd783172554406d74b407027c|3331|Graphics/Pokemon/Icons/THUNDURUS_1.png
 fc4de819cc23542188521a4db470431dff334a98|2175|Graphics/Pokemon/Back/HOUNDSTONE.png

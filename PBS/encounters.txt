@@ -323,6 +323,11 @@ Land,21
     3,BRAMBLIN,3,4
     1,BULBASAUR,5
     1,LARVITAR,4
+OldRod
+    60,MAGIKARP,8,11
+    25,POLIWAG,8,11
+    14,WOOPER,8,11
+    1,FEEBAS,10
 #-------------------------------
 [032,1] # LaManguilla2 (tras medalla 1)
 Land,21
@@ -339,6 +344,11 @@ Land,21
     1,BULBASAUR,9
     1,LARVITAR,8
     1,GIBLE,8
+OldRod
+    55,MAGIKARP,11,14
+    25,POLIWAG,11,14
+    19,WOOPER,11,14
+    1,FEEBAS,13
 #-------------------------------
 [032,2] # LaManguilla2 (tras medalla 2)
 Land,21
@@ -355,6 +365,11 @@ Land,21
     1,LARVITAR,12
     1,GIBLE,12
     1,DEINO,12
+OldRod
+    50,MAGIKARP,18,22
+    25,POLIWHIRL,19,22
+    24,WOOPER,18,22
+    1,FEEBAS,20
 #-------------------------------
 [079] # Los Jardines	
 Land,21
@@ -368,6 +383,12 @@ Land,21
     3,CAPSAKID,4,7
     1,BULBASAUR,6
     1,BELDUM,5
+OldRod
+    50,MAGIKARP,8,11
+    25,GOLDEEN,8,11
+    14,LOTAD,8,11
+    10,WOOPER,8,11
+    1,FEEBAS,10
 #-------------------------------
 [079,1] # Los Jardines (tras medalla 1)
 Land,21
@@ -384,6 +405,12 @@ Land,21
     1,BULBASAUR,9
     1,BELDUM,8
     1,TOGEPI,8
+OldRod
+    45,MAGIKARP,11,14
+    25,GOLDEEN,11,14
+    15,LOTAD,11,14
+    14,WOOPER,11,14
+    1,FEEBAS,13
 #-------------------------------
 [079,2] # Los Jardines (tras medalla 2)
 Land,21
@@ -399,6 +426,12 @@ Land,21
     1,BELDUM,12
     1,TOGEPI,12
     1,METANG,14
+OldRod
+    40,MAGIKARP,18,22
+    25,GOLDEEN,18,22
+    15,LOMBRE,19,22
+    19,WOOPER,18,22
+    1,FEEBAS,20
 #-------------------------------
 [085] # Plaza Estación / Gimnasio
 Land,21
@@ -441,6 +474,12 @@ Land,21
     3,SNEASEL,14,16
     1,RIOLU,14
     1,DEINO,14
+OldRod
+    60,MAGIKARP,10,14
+    20,CHEWTLE,11,14
+    12,POLIWAG,11,14
+    7,BARBOACH,12,14
+    1,DRATINI,12
 #-------------------------------
 [085,2] # Plaza Estación / Gimnasio (tras medalla 2)
 Land,21
@@ -1623,52 +1662,37 @@ Water,2
     10,QUAQUAVAL,30,45
     10,DONDOZO,30,45
 #-------------------------------
-[090,1] # Camino Entrevías
+[090,1] # Camino Entrevías (tras medalla 1)
 Land,21
-    20,STARLY,6,9
-    18,SANDSHREW,6,9
-    14,SHINX,6,9
-    12,MAGNEMITE,6,9
-    10,DIGLETT,6,9
-    8,VOLTORB,6,9
-    6,KLINK,6,9
-    5,SANDILE,7,9
-    3,TRAPINCH,7,9
-    2,SABLEYE,7,9
-    1,RIOLU,8
-    1,AXEW,8
+    20,STARLY,13,16
+    18,SANDSHREW,13,16
+    14,SHINX,13,16
+    12,MAGNEMITE,13,16
+    10,DIGLETT,13,16
+    8,VOLTORB,13,16
+    6,KLINK,14,16
+    5,SANDILE,14,17
+    3,TRAPINCH,14,17
+    2,SABLEYE,15,17
+    1,RIOLU,16
+    1,AXEW,16
 #-------------------------------
-[090,2] # Camino Entrevías
+[090,2] # Camino Entrevías (tras medalla 2)
 Land,21
-    20,STARLY,6,9
-    18,SANDSHREW,6,9
-    14,SHINX,6,9
-    12,MAGNEMITE,6,9
-    10,DIGLETT,6,9
-    8,VOLTORB,6,9
-    6,KLINK,6,9
-    5,SANDILE,7,9
-    3,TRAPINCH,7,9
-    2,SABLEYE,7,9
-    1,RIOLU,8
-    1,AXEW,8
+    20,STARAVIA,20,23
+    18,SANDSLASH,21,23
+    14,LUXIO,20,23
+    12,MAGNEMITE,20,23
+    10,DIGLETT,20,23
+    8,VOLTORB,20,23
+    6,KLINK,21,23
+    5,KROKOROK,22,24
+    3,TRAPINCH,21,23
+    2,SABLEYE,22,24
+    1,RIOLU,22
+    1,AXEW,22
 #-------------------------------
-[090,3] # Camino Entrevías
-Land,21
-    20,STARLY,6,9
-    18,SANDSHREW,6,9
-    14,SHINX,6,9
-    12,MAGNEMITE,6,9
-    10,DIGLETT,6,9
-    8,VOLTORB,6,9
-    6,KLINK,6,9
-    5,SANDILE,7,9
-    3,TRAPINCH,7,9
-    2,SABLEYE,7,9
-    1,RIOLU,8
-    1,AXEW,8
-#-------------------------------
-[120] # Av. Reyes Católicos
+[120] # Paseo del Príncipe
 Land,21
     20,PIDGEOTTO,22,25
     15,FURRET,22,25
@@ -1679,7 +1703,8 @@ Land,21
     8,HERDIER,23,26
     6,NOCTOWL,24,26
     4,GLOOM,24,26
-    2,SAWSBUCK,26
+    1,SAWSBUCK,26
+    1,EEVEE,24
 #-------------------------------
 [121] # Jardines de la Casita del Príncipe
 Land,21
@@ -1693,3 +1718,53 @@ Land,21
     8,MINUN,23,25
     3,SNUBBULL,22,24
     1,GRANBULL,26
+[090] # Camino Entrevías (solo accesible tras medalla 1)
+Land,21
+    20,STARLY,13,16
+    18,SANDSHREW,13,16
+    14,SHINX,13,16
+    12,MAGNEMITE,13,16
+    10,DIGLETT,13,16
+    8,VOLTORB,13,16
+    6,KLINK,14,16
+    5,SANDILE,14,17
+    3,TRAPINCH,14,17
+    2,SABLEYE,15,17
+    1,RIOLU,16
+    1,AXEW,16
+#-------------------------------
+[086,2] # Extensión Manguilla (tras medalla 2)
+Land,21
+    20,THIEVUL,21,24
+    18,GREEDENT,21,24
+    14,LIEPARD,21,24
+    12,GOLBAT,22,24
+    10,ARIADOS,22,24
+    10,NOCTOWL,21,24
+    6,SKUNTANK,22,24
+    5,SNEASEL,21,24
+    2,PAWNIARD,22,24
+    1,RIOLU,22
+    1,DEINO,22
+    1,ABSOL,23
+OldRod
+    50,MAGIKARP,18,22
+    20,CHEWTLE,19,22
+    15,POLIWHIRL,20,22
+    14,BARBOACH,19,22
+    1,DRATINI,20
+#-------------------------------
+[124] # Bosque de la Manguilla (tras medalla 2)
+Land,21
+    20,PHANTUMP,22,25
+    15,FOONGUS,22,25
+    15,MURKROW,22,25
+    10,PUMPKABOO,22,25
+    10,VENONAT,22,25
+    10,GASTLY,22,24
+    8,MORELULL,22,25
+    6,NOCTOWL,23,26
+    4,ARIADOS,24,26
+    1,ZORUA,24
+    1,SINISTEA,24
+#-------------------------------

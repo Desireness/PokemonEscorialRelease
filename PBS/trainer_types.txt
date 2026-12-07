@@ -543,3 +543,19 @@ Name = Líder
 Gender = Male
 BaseMoney = 100
 #-------------------------------
+#-------------------------------
+[LEADER_JAVI]
+Name = Líder
+Gender = Male
+BaseMoney = 100
+SkillLevel = 100
+Flags = ReserveLastPokemon
+BattleBGM = TemaJavi
+#-------------------------------
+[LEADER_GERAL]
+Name = Líder
+Gender = Female
+BaseMoney = 100
+SkillLevel = 100
+Flags = ReserveLastPokemon
+BattleBGM = TemaJavi

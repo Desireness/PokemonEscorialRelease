@@ -3701,3 +3701,20 @@ Shape = Head
 Pokedex = Adopta esta forma cuando su energía Teracristal se ve amplificada descomunalmente. Se asemeja a la imagen del mundo que la gente tenía antaño.
 Flags = Legendary,TeraType_STELLAR
 #-------------------------------
+
+#-------------------------------
+[TOTODILE,1]
+FormName = Forma Escorial
+Types = WATER,DARK
+BaseStats = 85,110,95,85,75,80
+BaseExp = 180
+Abilities = MENTORIAMINIMA
+HiddenAbilities = IMPULSOSCOVILLAIN
+Pokedex = Variante regional de El Escorial. Se desliza sobre su patín por las cuestas empedradas y no le teme a nada. Su mordisco es temible.
+#-------------------------------
+[SCOVILLAIN,2]
+FormName = Forma Escorial
+Abilities = IMPULSOTOTODILE
+HiddenAbilities = WATERABSORB
+Pokedex = Un Scovillain criado junto a un Totodile muy especial. Cuando lo tiene cerca, su picante arde más que nunca.
+#-------------------------------

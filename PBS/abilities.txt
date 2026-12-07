@@ -1275,3 +1275,15 @@ Description = Si usa un movimiento de contacto, puede infligir daño 1/4 del da�
 [FORTUNAPELUDA]
 Name = Fortuna Peluda
 Description = Su pelaje le trae suerte y aumenta la probabilidad de asestar golpes críticos.
+#-------------------------------
+[IMPULSOSCOVILLAIN]
+Name = Impulso Scovillain
+Description = Si hay un Scovillain en el campo, sube el Ataque, el Ataque Especial, la Velocidad y la Precisión.
+#-------------------------------
+[IMPULSOTOTODILE]
+Name = Impulso Totodile
+Description = Si hay un Totodile en el campo, sube el Ataque, el Ataque Especial, la Velocidad y la Precisión.
+#-------------------------------
+[MENTORIAMINIMA]
+Name = Mentoría Mínima
+Description = Al enfrentarse a un Pokémon evolucionado, sube mucho su Ataque.
