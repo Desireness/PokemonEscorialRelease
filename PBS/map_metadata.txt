@@ -693,3 +693,48 @@ Outdoor = false
 SnapEdges = true
 ShowArea = false
 BattleBack = indoor1
+#-------------------------------
+[143]   # Biblioteca - Planta baja
+Outdoor = false
+SnapEdges = true
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[144]   # Biblioteca - 1ª planta
+Outdoor = false
+SnapEdges = true
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[145]   # Biblioteca - 2ª planta
+Outdoor = false
+SnapEdges = true
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[146]   # Biblioteca - 3ª planta
+Outdoor = false
+SnapEdges = true
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[147]   # Callejón del BM
+Name = Callejón del BM
+Outdoor = true
+SnapEdges = true
+ShowArea = true
+BattleBack = city
+#-------------------------------
+[148]   # Casa de Wael - Garaje
+Name = Casa de Wael
+Outdoor = false
+SnapEdges = true
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[149]   # Casa de Wael - Piso de arriba
+Name = Casa de Wael
+Outdoor = false
+SnapEdges = true
+ShowArea = false
+BattleBack = indoor1

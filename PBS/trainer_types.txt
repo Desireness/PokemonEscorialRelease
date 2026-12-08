@@ -538,10 +538,11 @@ BattleBGM = TemaJavi
 #-------------------------------
 
 
- [LEADER_HERNAN]
+[LEADER_HERNAN]
 Name = Líder
 Gender = Male
 BaseMoney = 100
+BattleBGM = TemaHernan
 #-------------------------------
 #-------------------------------
 [LEADER_JAVI]
