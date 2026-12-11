@@ -661,3 +661,304 @@ Pokemon = DWEBBLE,15
 LoseText = Suspendida... otra vez.
 Pokemon = CHINGLING,14
 Pokemon = SMOOCHUM,15
+#-------------------------------
+[HIKER,Paco]
+LoseText = Desde aquí arriba se ve todo el Monasterio.
+Pokemon = GRAVELER,25
+Pokemon = SKIDDO,25
+#-------------------------------
+[CAMPER,Dani]
+LoseText = Vale, vale... puedes quedarte.
+Pokemon = GROWLITHE,25
+Pokemon = SEWADDLE,24
+Pokemon = NUZLEAF,25
+#-------------------------------
+[PICNICKER,Marina]
+LoseText = Me vuelvo a mi bocadillo.
+Pokemon = MARILL,25
+Pokemon = PONYTA,26
+#-------------------------------
+[BUGCATCHER,Iván]
+LoseText = Voy a buscar un Pineco más fuerte.
+Pokemon = PINECO,25
+Pokemon = SWADLOON,26
+Pokemon = BEEDRILL,26
+#-------------------------------
+[HIKER,Manolo]
+LoseText = Bueno, el puente no es mío... pero casi.
+Pokemon = BOLDORE,27
+Pokemon = NIDORINO,26
+#-------------------------------
+[RUINMANIAC,Rufino]
+LoseText = Esta roca no se mueve ni a la de tres...
+Pokemon = NOSEPASS,26
+Pokemon = DRILBUR,26
+Pokemon = SANDSLASH,27
+#-------------------------------
+[HIKER,Benito]
+LoseText = Me vuelvo a la superficie, que me agobio.
+Pokemon = CARKOL,27
+Pokemon = GRAVELER,28
+#-------------------------------
+[AROMALADY,Flor]
+LoseText = Me llevo unas ramitas de romero y me voy.
+Pokemon = GLOOM,26
+Pokemon = SUNKERN,25
+Pokemon = SKIPLOOM,27
+#-------------------------------
+[BUGCATCHER,Toni]
+LoseText = Mañana vengo con la red más grande.
+Pokemon = SWADLOON,26
+Pokemon = KRICKETUNE,26
+Pokemon = PARASECT,27
+#-------------------------------
+[HIKER,Fermín]
+LoseText = Me voy al huerto a por un caldito.
+Pokemon = GRAVELER,27
+Pokemon = BOLDORE,27
+#-------------------------------
+[POKEMANIAC,Ángel]
+LoseText = Pues no, no era él...
+Pokemon = SLOWPOKE,26
+Pokemon = CUBONE,27
+Pokemon = WOOPER,26
+#-------------------------------
+[BIRDKEEPER,Lola]
+LoseText = Se han ido volando... vuelven seguro.
+Pokemon = PIDGEOTTO,27
+Pokemon = TRANQUILL,27
+Pokemon = NOCTOWL,28
+#-------------------------------
+[CAMPER,Rober]
+LoseText = Bueno, la segunda mejor.
+Pokemon = NIDORINO,28
+Pokemon = PONYTA,28
+#-------------------------------
+[PICNICKER,Sara]
+LoseText = Toma, coge un trozo, que te lo has ganado.
+Pokemon = NIDORINA,28
+Pokemon = DEERLING,27
+Pokemon = MARILL,28
+#-------------------------------
+[BIRDKEEPER,Pablo]
+LoseText = Mis pájaros necesitan un descanso.
+Pokemon = STARAVIA,29
+Pokemon = SWELLOW,30
+#-------------------------------
+[HIKER,Ramón]
+LoseText = Hazme caso: a la cumbre, ni de broma.
+Pokemon = RHYHORN,29
+Pokemon = GRAVELER,30
+Pokemon = SKIDDO,29
+#-------------------------------
+[HIKER,Gregorio]
+LoseText = Treinta años... y nunca me había ganado nadie así.
+Pokemon = BOLDORE,30
+Pokemon = GRAVELER,30
+Pokemon = ONIX,31
+#-------------------------------
+[RUINMANIAC,Lucas]
+LoseText = Pues sí que eran viejas, sí...
+Pokemon = SANDSLASH,30
+Pokemon = CUBONE,30
+Pokemon = LUNATONE,31
+#-------------------------------
+[HIKER,Sebas]
+LoseText = Vale, mis Pokémon no eran tan duros.
+Pokemon = CARKOL,31
+Pokemon = LAIRON,31
+#-------------------------------
+[BLACKBELT,Kike]
+LoseText = Me duelen los nudillos...
+Pokemon = MACHOKE,31
+Pokemon = GURDURR,32
+#-------------------------------
+[HIKER,Tino]
+LoseText = Me iba a dar un chapuzón, pero está helada.
+Pokemon = PALPITOAD,31
+Pokemon = BOLDORE,32
+#-------------------------------
+[POKEMANIAC,Raúl]
+LoseText = Bueno, en algún libro sí salen.
+Pokemon = SLOWBRO,32
+Pokemon = AZUMARILL,32
+#-------------------------------
+[BLACKBELT,Jacinto]
+LoseText = Lo mereces. Coge lo que encuentres por aquí.
+Pokemon = HARIYAMA,34
+Pokemon = EXCADRILL,34
+Pokemon = MACHOKE,33
+#-------------------------------
+[HIKER,Evaristo]
+LoseText = Ahora sí que me he perdido.
+Pokemon = STEELIX,33
+Pokemon = GIGALITH,33
+#-------------------------------
+[BUGCATCHER,Mario]
+LoseText = Vuelvo a mi roble favorito.
+Pokemon = VENIPEDE,22
+Pokemon = COMBEE,22
+Pokemon = PINECO,23
+#-------------------------------
+[PICNICKER,Inés]
+LoseText = Me quedo un rato más, que hace fresquito.
+Pokemon = CHERUBI,23
+Pokemon = DEERLING,24
+#-------------------------------
+[CAMPER,Hugo]
+LoseText = Si encuentras la salida, avísame.
+Pokemon = SEEDOT,23
+Pokemon = PIKIPEK,23
+Pokemon = SKWOVET,24
+#-------------------------------
+[AROMALADY,Rosa]
+LoseText = Las setas son mías, ¿eh?
+Pokemon = FOONGUS,24
+Pokemon = SHROOMISH,24
+#-------------------------------
+[PICNICKER,Carla]
+LoseText = Uf, ahora sí que he bajado la merienda.
+Pokemon = COTTONEE,25
+Pokemon = PETILIL,25
+#-------------------------------
+[HIKER,Julián]
+LoseText = Los monjes no se cansaban tanto como yo.
+Pokemon = GEODUDE,25
+Pokemon = NOSEPASS,26
+Pokemon = GRAVELER,26
+#-------------------------------
+[AROMALADY,Pilar]
+LoseText = Me voy a la ermita con mi ramo.
+Pokemon = FLABEBE,26
+Pokemon = SPRITZEE,26
+Pokemon = GLOOM,27
+#-------------------------------
+# ===== Bajada de San Lorenzo =====
+#-------------------------------
+[COOLTRAINER_F,Lucía]
+LoseText = Bajar la cuesta es fácil. Subirla luego, no tanto.
+Pokemon = FLAAFFY,30
+Pokemon = KIRLIA,31
+#-------------------------------
+[ENGINEER,Ramón]
+LoseText = Me has fundido los plomos.
+Pokemon = MAGNEMITE,30
+Pokemon = ELECTRIKE,30
+Pokemon = KLINK,31
+#-------------------------------
+[SUPERNERD,Óscar]
+LoseText = Error de cálculo...
+Pokemon = BRONZOR,31
+Pokemon = PORYGON,31
+#-------------------------------
+[BIRDKEEPER,Rubén]
+LoseText = Han vuelto al puente a descansar.
+Pokemon = TRANQUILL,31
+Pokemon = NOCTOWL,32
+#-------------------------------
+[LASS,Elena]
+LoseText = Me he quedado sin dinero para tiendas...
+Pokemon = CLEFAIRY,31
+Pokemon = MARILL,31
+Pokemon = SNUBBULL,32
+#-------------------------------
+[BUGCATCHER,Dani]
+LoseText = Me voy a seguir buscando en la hierba.
+Pokemon = KRICKETUNE,31
+Pokemon = BEAUTIFLY,31
+Pokemon = LEDIAN,32
+#-------------------------------
+[PICNICKER,Marta]
+LoseText = Mañana traigo más bocadillos.
+Pokemon = SKIPLOOM,32
+Pokemon = SUNFLORA,32
+#-------------------------------
+[GAMBLER,Paco]
+LoseText = Vale, vale, te lo dejo a mitad de precio.
+Pokemon = MEOWTH,32
+Pokemon = SNEASEL,33
+#-------------------------------
+[LASS,Irene]
+LoseText = Por lo menos la bufanda sigue siendo bonita.
+Pokemon = DEERLING,32
+Pokemon = MARILL,33
+#-------------------------------
+[ENGINEER,Luis]
+LoseText = Voy a repostar energías.
+Pokemon = GRAVELER,32
+Pokemon = MAGNETON,33
+#-------------------------------
+[LASS,Nuria]
+LoseText = Ya me ha dado igual el centro comercial.
+Pokemon = BUNEARY,33
+Pokemon = CLEFAIRY,33
+#-------------------------------
+[POKEMANIAC,Toni]
+LoseText = Mi colección no estaba completa...
+Pokemon = CUBONE,33
+Pokemon = RHYHORN,33
+#-------------------------------
+[COOLTRAINER_F,Sara]
+LoseText = Mañana subo la cuesta dos veces.
+Pokemon = SKIPLOOM,32
+Pokemon = FLAAFFY,33
+Pokemon = KIRLIA,33
+#-------------------------------
+[BIRDKEEPER,Jaime]
+LoseText = Han visto venir la derrota...
+Pokemon = FARFETCHD,33
+Pokemon = TRANQUILL,33
+#-------------------------------
+[SCIENTIST,Ernesto]
+LoseText = Conclusión: has ganado.
+Pokemon = MAGNEMITE,33
+Pokemon = GRIMER,33
+Pokemon = KOFFING,34
+#-------------------------------
+[PSYCHIC_F,Alba]
+LoseText = Mi bola de cristal está rota.
+Pokemon = MEDITITE,33
+Pokemon = KADABRA,34
+#-------------------------------
+[HIKER,Felipe]
+LoseText = Ahora sí que necesito un descanso.
+Pokemon = ONIX,33
+Pokemon = GRAVELER,34
+Pokemon = MACHOKE,34
+#-------------------------------
+# ===== Jardín de los Estufines =====
+#-------------------------------
+[LADY,Inés]
+LoseText = Qué modales tan poco elegantes... pero qué bien combates.
+Pokemon = FURFROU,26
+Pokemon = PERSIAN,27
+#-------------------------------
+[GENTLEMAN,Gonzalo]
+LoseText = Ni el príncipe habría ganado contra ti.
+Pokemon = LIEPARD,26
+Pokemon = PURUGLY,27
+Pokemon = PERSIAN,28
+#-------------------------------
+[AROMALADY,Azucena]
+LoseText = Mis flores se han marchitado...
+Pokemon = ROSELIA,25
+Pokemon = BELLOSSOM,27
+Pokemon = COMFEY,27
+#-------------------------------
+# ===== Túnel del Team Magreb =====
+#-------------------------------
+[RECLUTAMAGREB,Nabil]
+LoseText = Wallah... el jefe me va a matar.
+Pokemon = STUNKY,20
+Pokemon = SANDILE,21
+#-------------------------------
+[RECLUTAMAGREB,Rachid]
+LoseText = Vale, vale, pasa... pero yo no te he visto.
+Pokemon = PURRLOIN,21
+Pokemon = EKANS,21
+#-------------------------------
+[RECLUTAMAGREB,Samir]
+LoseText = Ay premoh, qué fuerte vienes.
+Pokemon = ZIGZAGOON,21
+Pokemon = SCRAGGY,22
+Pokemon = SANDILE,22

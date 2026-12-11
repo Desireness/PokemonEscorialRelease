@@ -1779,3 +1779,238 @@ Land,21
     9,YAMASK,16,19
     1,SPIRITOMB,19
 #-------------------------------
+[150] # Faldas de Abantos (tras medalla 3)
+Land,21
+    20,SKIDDO,24,27
+    15,PINECO,24,27
+    15,SEWADDLE,24,27
+    12,HOOTHOOT,24,27
+    10,PONYTA,25,27
+    10,NIDORINA,25,27
+    8,NIDORINO,25,27
+    5,TEDDIURSA,24,27
+    4,SNEASEL,25,28
+    1,HERACROSS,26
+Water,2
+    50,MARILL,24,27
+    30,PSYDUCK,24,27
+    20,WOOPER,24,27
+OldRod
+    80,MAGIKARP,15,20
+    20,GOLDEEN,18,22
+GoodRod
+    50,GOLDEEN,24,27
+    30,BARBOACH,24,27
+    20,POLIWHIRL,25,28
+#-------------------------------
+[151] # Mina de Abantos (tras medalla 3)
+Cave,8
+    25,ROGGENROLA,24,27
+    20,GEODUDE,24,27
+    20,ZUBAT,24,27
+    12,ROLYCOLY,24,27
+    10,NOSEPASS,25,27
+    6,DRILBUR,25,28
+    5,BOLDORE,27,28
+    2,CARBINK,27
+#-------------------------------
+[152] # Huerto de la Jurisdicción
+Land,21
+    20,ODDISH,25,27
+    18,BELLSPROUT,25,27
+    15,FURRET,25,28
+    12,SUNKERN,25,27
+    10,SHROOMISH,25,27
+    10,SNUBBULL,25,27
+    8,PIDGEOTTO,26,28
+    4,SKIPLOOM,27,28
+    2,MILTANK,28
+    1,MUNCHLAX,27
+#-------------------------------
+[153] # Cueva del Arroyo
+Cave,8
+    30,ZUBAT,25,28
+    20,WOOBAT,25,28
+    20,GEODUDE,25,28
+    15,ROGGENROLA,25,28
+    10,DRILBUR,26,28
+    5,GOLBAT,28,29
+Water,2
+    60,WOOPER,25,28
+    30,POLIWAG,25,28
+    10,QUAGSIRE,28,29
+OldRod
+    80,MAGIKARP,15,20
+    20,GOLDEEN,18,22
+GoodRod
+    60,BARBOACH,25,28
+    40,GOLDEEN,25,28
+#-------------------------------
+[154] # Poza escondida
+Cave,8
+    60,WOOBAT,26,28
+    40,ZUBAT,26,28
+Water,2
+    70,MARILL,26,29
+    30,QUAGSIRE,27,29
+OldRod
+    100,MAGIKARP,18,22
+GoodRod
+    60,BARBOACH,27,29
+    40,POLIWHIRL,27,29
+#-------------------------------
+[155] # Prados de Abantos
+Land,21
+    18,NIDORINA,26,28
+    18,NIDORINO,26,28
+    15,PIDGEOTTO,26,28
+    12,DEERLING,26,28
+    10,VULPIX,26,28
+    10,SWADLOON,26,28
+    8,PINECO,26,28
+    5,GLOOM,27,29
+    3,STANTLER,27,29
+    1,HERACROSS,28
+#-------------------------------
+[156] # Collado de Abantos
+Land,21
+    20,SKIDDO,27,30
+    15,NOCTOWL,27,30
+    15,PONYTA,27,30
+    12,NIDORINO,27,30
+    10,RHYHORN,27,30
+    10,LOUDRED,27,30
+    8,WEEPINBELL,27,29
+    6,BRELOOM,28,30
+    3,STANTLER,28,30
+    1,GOGOAT,30
+Water,2
+    70,MARILL,27,30
+    30,QUAGSIRE,27,30
+OldRod
+    80,MAGIKARP,18,22
+    20,GOLDEEN,20,24
+GoodRod
+    60,GOLDEEN,27,30
+    40,BARBOACH,27,30
+#-------------------------------
+[157] # Galería Lóbrega
+Cave,8
+    25,GOLBAT,28,30
+    20,WOOBAT,28,30
+    20,GRAVELER,28,30
+    15,BOLDORE,28,30
+    10,MAKUHITA,28,30
+    6,TIMBURR,28,30
+    4,SABLEYE,29,30
+Water,2
+    60,QUAGSIRE,28,31
+    40,PALPITOAD,28,31
+OldRod
+    100,MAGIKARP,20,25
+GoodRod
+    60,BARBOACH,28,31
+    40,WHISCASH,30,31
+#-------------------------------
+[158] # Cueva del Granito
+Cave,8
+    25,BOLDORE,29,31
+    20,CARKOL,29,31
+    20,ONIX,29,31
+    15,GRAVELER,29,31
+    10,ARON,29,31
+    6,LAIRON,30,31
+    4,MAWILE,30,31
+#-------------------------------
+[159] # Lago Subterráneo
+Cave,8
+    30,GOLBAT,29,32
+    20,WHISMUR,29,32
+    20,WOOBAT,29,32
+    15,BOLDORE,29,32
+    10,LUNATONE,30,32
+    5,SOLROCK,30,32
+Water,2
+    50,AZUMARILL,30,33
+    30,QUAGSIRE,30,33
+    20,CHINCHOU,30,33
+OldRod
+    100,MAGIKARP,20,25
+GoodRod
+    50,WHISCASH,30,33
+    30,PALPITOAD,30,33
+    20,SEISMITOAD,32,33
+#-------------------------------
+[160] # Sima de Abantos
+Cave,8
+    25,GOLBAT,31,34
+    20,GURDURR,31,34
+    20,GIGALITH,32,34
+    15,STEELIX,32,34
+    10,COALOSSAL,32,34
+    6,EXCADRILL,32,34
+    3,AXEW,31,33
+    1,CROBAT,34
+Water,2
+    100,AZUMARILL,31,34
+#-------------------------------
+[161] # Grieta escondida
+Cave,8
+    50,LUNATONE,30,33
+    40,SOLROCK,30,33
+    10,SABLEYE,31,33
+#-------------------------------
+[162] # Bosque de La Herrería
+Land,21
+    20,SEEDOT,21,24
+    18,PIKIPEK,21,24
+    15,SKWOVET,21,24
+    12,VENIPEDE,21,24
+    10,CHERUBI,21,24
+    8,COMBEE,21,24
+    7,FOONGUS,22,24
+    5,DEERLING,22,25
+    3,NUZLEAF,23,25
+    2,TEDDIURSA,23,25
+#-------------------------------
+[163] # Camino de la Ermita
+Land,21
+    20,PIDGEY,23,26
+    18,SEEDOT,23,26
+    15,SKWOVET,23,26
+    12,NIDORANfE,23,26
+    12,NIDORANmA,23,26
+    10,PIKIPEK,23,26
+    7,DEERLING,24,26
+    4,SKIDDO,24,26
+    2,ABSOL,25
+Water,2
+    70,PSYDUCK,23,26
+    30,LOTAD,23,26
+OldRod
+    80,MAGIKARP,10,18
+    20,GOLDEEN,15,20
+GoodRod
+    60,GOLDEEN,23,26
+    40,LOTAD,23,26
+#-------------------------------
+[164] # Ermita de la Virgen de Gracia
+Land,21
+    25,PIDGEY,24,27
+    20,COTTONEE,24,27
+    20,PETILIL,24,27
+    15,FLABEBE,24,27
+    10,SPRITZEE,24,27
+    8,SWIRLIX,24,27
+    2,TOGEPI,25
+#-------------------------------
+#-------------------------------
+[167] # Plaza de Toros - Parque del Machucho
+Land,21
+    20,LILLIPUP,22,25
+    20,PURRLOIN,22,25
+    20,PIDOVE,22,25
+    15,ZIGZAGOON,22,25
+    10,SKITTY,23,26
+    10,MINCCINO,23,26
+    5,BUNEARY,24,26

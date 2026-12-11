@@ -738,3 +738,309 @@ Outdoor = false
 SnapEdges = true
 ShowArea = false
 BattleBack = indoor1
+#-------------------------------
+[150]   # Faldas de Abantos
+Name = Faldas de Abantos
+Outdoor = true
+SnapEdges = true
+ShowArea = true
+BattleBack = field
+#-------------------------------
+[151]   # Mina de Abantos
+Name = Mina de Abantos
+Outdoor = false
+SnapEdges = true
+ShowArea = true
+BattleBack = cave1
+#-------------------------------
+[152]   # Huerto de la Jurisdicción
+Name = Huerto de la Jurisdicción
+Outdoor = true
+SnapEdges = true
+ShowArea = true
+BattleBack = field
+#-------------------------------
+[153]   # Cueva del Arroyo
+Name = Cueva del Arroyo
+Outdoor = false
+SnapEdges = true
+ShowArea = true
+BattleBack = cave1
+#-------------------------------
+[154]   # Poza escondida
+Name = Poza escondida
+Outdoor = false
+SnapEdges = true
+ShowArea = true
+BattleBack = cave1
+#-------------------------------
+[155]   # Prados de Abantos
+Name = Prados de Abantos
+Outdoor = true
+SnapEdges = true
+ShowArea = true
+BattleBack = field
+#-------------------------------
+[156]   # Collado de Abantos
+Name = Collado de Abantos
+Outdoor = true
+SnapEdges = true
+ShowArea = true
+BattleBack = field
+#-------------------------------
+[157]   # Galería Lóbrega
+Name = Galería Lóbrega
+Outdoor = false
+SnapEdges = true
+ShowArea = true
+BattleBack = cave1
+#-------------------------------
+[158]   # Cueva del Granito
+Name = Cueva del Granito
+Outdoor = false
+SnapEdges = true
+ShowArea = true
+BattleBack = cave1
+#-------------------------------
+[159]   # Lago Subterráneo
+Name = Lago Subterráneo
+Outdoor = false
+SnapEdges = true
+ShowArea = true
+BattleBack = cave1
+#-------------------------------
+[160]   # Sima de Abantos
+Name = Sima de Abantos
+Outdoor = false
+SnapEdges = true
+ShowArea = true
+BattleBack = cave1
+#-------------------------------
+[161]   # Grieta escondida
+Name = Grieta escondida
+Outdoor = false
+SnapEdges = true
+ShowArea = true
+BattleBack = cave1
+#-------------------------------
+[162]   # Bosque de La Herrería
+Name = Bosque de La Herrería
+Outdoor = true
+SnapEdges = true
+ShowArea = true
+BattleBack = forest
+#-------------------------------
+[163]   # Camino de la Ermita
+Name = Camino de la Ermita
+Outdoor = true
+SnapEdges = true
+ShowArea = true
+BattleBack = field
+#-------------------------------
+[164]   # Ermita de la Virgen de Gracia
+Name = Ermita de la Virgen de Gracia
+Outdoor = true
+SnapEdges = true
+ShowArea = true
+BattleBack = field
+#-------------------------------
+[165]   # Calle Juan de Toledo
+Name = Calle Juan de Toledo
+Outdoor = true
+SnapEdges = true
+ShowArea = true
+BattleBack = city
+#-------------------------------
+[166]   # Bajada de San Lorenzo
+Name = Bajada de San Lorenzo
+Outdoor = true
+SnapEdges = true
+ShowArea = true
+BattleBack = city
+#-------------------------------
+[167]   # Plaza de Toros
+Name = Plaza de Toros
+Outdoor = true
+SnapEdges = true
+ShowArea = true
+BattleBack = city
+#-------------------------------
+[168]   # Barrio de las Pozas
+Name = Barrio de las Pozas
+Outdoor = true
+SnapEdges = true
+ShowArea = true
+BattleBack = city
+#-------------------------------
+[169]   # El Corte Inglés
+Name = El Corte Inglés
+Outdoor = true
+SnapEdges = true
+ShowArea = true
+BattleBack = city
+#-------------------------------
+[170]   # Centro Pokémon Bajada
+Name = Centro Pokémon de las Pozas
+ShowArea = false
+#-------------------------------
+[171]   # Jardín de los Estufines
+Name = Jardín de los Estufines
+Outdoor = true
+SnapEdges = true
+ShowArea = true
+BattleBack = field
+#-------------------------------
+[172]   # Casa del vendedor
+Name = Casa del vendedor
+ShowArea = false
+#-------------------------------
+[173]   # Túnel del Team Magreb
+Name = Túnel del Team Magreb
+Outdoor = false
+ShowArea = true
+BattleBack = cave1
+#-------------------------------
+[174]   # Base del Team Magreb
+Name = Base del Team Magreb
+Outdoor = true
+ShowArea = true
+BattleBack = field
+#-------------------------------
+[175]   # Casa rosa de los Jardines
+Name = Casa rosa de los Jardines
+ShowArea = false
+#-------------------------------
+[176]   # Casa roja de los Jardines
+Name = Casa roja de los Jardines
+ShowArea = false
+#-------------------------------
+[177]   # Casa de Moshin
+Name = Casa de Moshin
+ShowArea = false
+#-------------------------------
+[178]   # Casa de la vecina
+Name = Casa de la vecina
+ShowArea = false
+#-------------------------------
+[179]   # Plaza del Ayuntamiento
+Name = Plaza del Ayuntamiento
+Outdoor = true
+SnapEdges = true
+ShowArea = true
+BattleBack = city
+#-------------------------------
+[180]   # Casa marrón de la plaza
+Name = Casa marrón de la plaza
+ShowArea = false
+#-------------------------------
+[181]   # Piso del bloque verde
+Name = Piso del bloque verde
+ShowArea = false
+#-------------------------------
+[182]   # Casa rosa de la plaza
+Name = Casa rosa de la plaza
+ShowArea = false
+#-------------------------------
+[183]   # Casa de madera de la plaza
+Name = Casa de madera de la plaza
+ShowArea = false
+#-------------------------------
+[184]   # Casa verde de la plaza
+Name = Casa verde de la plaza
+ShowArea = false
+#-------------------------------
+[185]   # Casa roja de la plaza
+Name = Casa roja de la plaza
+ShowArea = false
+#-------------------------------
+[186]   # Sendero de Abantos
+Name = Sendero de Abantos
+Outdoor = true
+SnapEdges = true
+ShowArea = true
+BattleBack = field
+#-------------------------------
+[187]   # Calle de las Afueras
+Name = Calle de las Afueras
+Outdoor = true
+SnapEdges = true
+ShowArea = true
+BattleBack = city
+#-------------------------------
+[188]   # Calle del Huerto
+Name = Calle del Huerto
+Outdoor = true
+SnapEdges = true
+ShowArea = true
+BattleBack = city
+#-------------------------------
+[189]   # Cementerio de El Escorial
+Name = Cementerio de El Escorial
+Outdoor = true
+SnapEdges = true
+ShowArea = true
+BattleBack = city
+#-------------------------------
+[190]   # Casa de madera de las Afueras
+Name = Casa de madera de las Afueras
+ShowArea = false
+#-------------------------------
+[191]   # Casa verde de las Afueras
+Name = Casa verde de las Afueras
+ShowArea = false
+#-------------------------------
+[192]   # Casa verde baja de las Afueras
+Name = Casa verde baja de las Afueras
+ShowArea = false
+#-------------------------------
+[193]   # Casa de madera baja de las Afueras
+Name = Casa de madera baja de las Afueras
+ShowArea = false
+#-------------------------------
+[201]   # Casa roja de las Afueras - Planta de arriba
+Name = Casa roja de las Afueras
+ShowArea = false
+#-------------------------------
+[194]   # Casa roja de las Afueras
+Name = Casa roja de las Afueras
+ShowArea = false
+#-------------------------------
+[202]   # Casa rosa del Huerto - Planta de arriba
+Name = Casa rosa del Huerto
+ShowArea = false
+#-------------------------------
+[195]   # Casa rosa del Huerto
+Name = Casa rosa del Huerto
+ShowArea = false
+#-------------------------------
+[203]   # Casa marrón del Huerto - Planta de arriba
+Name = Casa marrón del Huerto
+ShowArea = false
+#-------------------------------
+[196]   # Casa marrón del Huerto
+Name = Casa marrón del Huerto
+ShowArea = false
+#-------------------------------
+[197]   # Casa de madera del Huerto
+Name = Casa de madera del Huerto
+ShowArea = false
+#-------------------------------
+[204]   # Casa rosa de entramado del Huerto - Planta de arriba
+Name = Casa rosa de entramado del Huerto
+ShowArea = false
+#-------------------------------
+[198]   # Casa rosa de entramado del Huerto
+Name = Casa rosa de entramado del Huerto
+ShowArea = false
+#-------------------------------
+[199]   # Casa verde del Huerto
+Name = Casa verde del Huerto
+ShowArea = false
+#-------------------------------
+[205]   # Casa roja del Huerto - Planta de arriba
+Name = Casa roja del Huerto
+ShowArea = false
+#-------------------------------
+[200]   # Casa roja del Huerto
+Name = Casa roja del Huerto
+ShowArea = false
