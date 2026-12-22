@@ -2014,3 +2014,43 @@ Land,21
     10,SKITTY,23,26
     10,MINCCINO,23,26
     5,BUNEARY,24,26
+#-------------------------------
+[207] # Herrería - Cuesta de los Pastores
+Land,21
+    20,SEEDOT,21,24
+    18,PIKIPEK,21,24
+    15,SKWOVET,21,24
+    12,VENIPEDE,21,24
+    10,CHERUBI,21,24
+    8,COMBEE,21,24
+    7,FOONGUS,22,24
+    5,DEERLING,22,25
+    3,NUZLEAF,23,25
+    2,TEDDIURSA,23,25
+#-------------------------------
+[208] # Herrería - Fresnos y golf
+Land,21
+    20,SEEDOT,21,24
+    18,PIKIPEK,21,24
+    15,SKWOVET,21,24
+    12,VENIPEDE,21,24
+    10,CHERUBI,21,24
+    8,COMBEE,21,24
+    7,FOONGUS,22,24
+    5,DEERLING,22,25
+    3,NUZLEAF,23,25
+    2,TEDDIURSA,23,25
+#-------------------------------
+[209] # Herrería - Cruz de los Romeros
+Land,21
+    20,SEEDOT,21,24
+    18,PIKIPEK,21,24
+    15,SKWOVET,21,24
+    12,VENIPEDE,21,24
+    10,CHERUBI,21,24
+    8,COMBEE,21,24
+    7,FOONGUS,22,24
+    5,DEERLING,22,25
+    3,NUZLEAF,23,25
+    2,TEDDIURSA,23,25
+#-------------------------------

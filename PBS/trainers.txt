@@ -962,3 +962,28 @@ LoseText = Ay premoh, qué fuerte vienes.
 Pokemon = ZIGZAGOON,21
 Pokemon = SCRAGGY,22
 Pokemon = SANDILE,22
+#-------------------------------
+[ALAA,Alaa]
+LoseText = ...
+Pokemon = LIEPARD,31
+Pokemon = SNEASEL,31
+Pokemon = BANETTE,31
+Pokemon = ZOROARK,32
+#-------------------------------
+# Mohsin como compañero en el combate doble contra Alaa (Map149)
+[MILFLOVER,Mohsin]
+LoseText = ...
+Pokemon = DURALUDON,32
+    Item = EVIOLITE
+    IV = 0,0,0,0,0,0
+    EV = 0,0,0,0,0,0
+#-------------------------------
+# Wael en su casa (Map148), combate individual. Equipo provisional
+[SEGARRO,Wael,1]
+LoseText = HAS HECHO TRAMPAS, LOS AKIBO DE RIBAR
+Pokemon = RATICATE,31
+Pokemon = PRIMEAPE,32
+Pokemon = POLIWRATH,32
+Pokemon = MACHOKE,32
+Pokemon = HITMONCHAN,33
+Pokemon = GRAVELER,33

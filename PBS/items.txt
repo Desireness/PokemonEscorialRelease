@@ -7244,6 +7244,14 @@ Pocket = 1
 Price = 0
 Description = Garantiza un premio raro o mejor en la maquina gacha.
 #-------------------------------
+[TARJETAMAGREB]
+Name = Tarjeta Magreb
+NamePlural = Tarjetas Magreb
+Pocket = 8
+Price = 0
+Flags = KeyItem
+Description = Abre la puerta que lleva al despacho del jefe del Team Magreb.
+#-------------------------------
 [KEBAB]
 Name = Kebab
 NamePlural = Kebabs

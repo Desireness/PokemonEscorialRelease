@@ -560,3 +560,8 @@ BaseMoney = 100
 SkillLevel = 100
 Flags = ReserveLastPokemon
 BattleBGM = TemaJavi
+#-------------------------------
+[ALAA]
+Name = Morazo
+Gender = Male
+BaseMoney = 60

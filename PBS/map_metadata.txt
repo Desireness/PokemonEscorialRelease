@@ -902,7 +902,8 @@ BattleBack = cave1
 #-------------------------------
 [174]   # Base del Team Magreb
 Name = Base del Team Magreb
-Outdoor = true
+Outdoor = false
+SnapEdges = true
 ShowArea = true
 BattleBack = field
 #-------------------------------
@@ -1044,3 +1045,164 @@ ShowArea = false
 [200]   # Casa roja del Huerto
 Name = Casa roja del Huerto
 ShowArea = false
+#-------------------------------
+[206]   # Paseo de Carlos III
+Name = Paseo de Carlos III
+Outdoor = true
+SnapEdges = true
+ShowArea = true
+BattleBack = city
+#-------------------------------
+[207]   # Herrería - Cuesta de los Pastores
+Name = La Herrería
+Outdoor = true
+SnapEdges = true
+ShowArea = true
+BattleBack = forest
+#-------------------------------
+[208]   # Herrería - Fresnos y golf
+Name = La Herrería
+Outdoor = true
+SnapEdges = true
+ShowArea = true
+BattleBack = forest
+#-------------------------------
+[209]   # Herrería - Cruz de los Romeros
+Name = La Herrería
+Outdoor = true
+SnapEdges = true
+ShowArea = true
+BattleBack = forest
+#-------------------------------
+[210]   # La Plaza (partido) - copia de La Plaza para la escena del partido
+Outdoor = true
+SnapEdges = true
+ShowArea = false
+BattleBack = city
+#-------------------------------
+[211]   # El Corte Inglés - Planta baja
+Name = El Corte Inglés
+Outdoor = false
+SnapEdges = true
+ShowArea = true
+BattleBack = indoor1
+#-------------------------------
+[212]   # El Corte Inglés - Planta 1
+Name = El Corte Inglés
+Outdoor = false
+SnapEdges = true
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[213]   # El Corte Inglés - Planta 2
+Name = El Corte Inglés
+Outdoor = false
+SnapEdges = true
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[214]   # El Corte Inglés - Planta 3
+Name = El Corte Inglés
+Outdoor = false
+SnapEdges = true
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[215]   # El Corte Inglés - Ascensor
+Name = El Corte Inglés
+Outdoor = false
+SnapEdges = true
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[216]   # Cámara frigorífica - Muelle de carga
+Name = Cámara frigorífica
+Outdoor = false
+SnapEdges = true
+ShowArea = true
+BattleBack = cave1
+#-------------------------------
+[217]   # Cámara frigorífica - Pista de hielo
+Name = Cámara frigorífica
+Outdoor = false
+SnapEdges = true
+ShowArea = false
+BattleBack = cave1
+#-------------------------------
+[218]   # Cámara frigorífica - Gimnasio de Mohsin
+Name = Cámara frigorífica
+Outdoor = false
+SnapEdges = true
+ShowArea = false
+BattleBack = cave1
+#-------------------------------
+[219]   # Base del Team Magreb - Planta baja
+Name = Base del Team Magreb
+Outdoor = false
+SnapEdges = true
+ShowArea = true
+BattleBack = indoor1
+#-------------------------------
+[220]   # Base del Team Magreb - Planta 1
+Name = Base del Team Magreb
+Outdoor = false
+SnapEdges = true
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[221]   # Base del Team Magreb - Planta 2 (laboratorio)
+Name = Base del Team Magreb
+Outdoor = false
+SnapEdges = true
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[222]   # Base del Team Magreb - Planta 3 (jefe)
+Name = Base del Team Magreb
+Outdoor = false
+SnapEdges = true
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[223]   # El Ensanche - Entrada
+Name = El Ensanche
+Outdoor = true
+SnapEdges = true
+ShowArea = true
+BattleBack = field
+#-------------------------------
+[224]   # El Ensanche - Obras
+Name = El Ensanche
+Outdoor = true
+SnapEdges = true
+ShowArea = false
+BattleBack = field
+#-------------------------------
+[225]   # El Ensanche - Campo
+Name = El Ensanche
+Outdoor = true
+SnapEdges = true
+ShowArea = false
+BattleBack = field
+#-------------------------------
+[226]   # Nave friki - Planta baja
+Name = Guarida del Team Friki
+Outdoor = false
+SnapEdges = true
+ShowArea = true
+BattleBack = indoor1
+#-------------------------------
+[227]   # Nave friki - Habitaciones
+Name = Guarida del Team Friki
+Outdoor = false
+SnapEdges = true
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[228]   # Nave friki - Jefe
+Name = Guarida del Team Friki
+Outdoor = false
+SnapEdges = true
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
