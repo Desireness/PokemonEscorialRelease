@@ -3608,6 +3608,7 @@
 2e6efee45f5a8530d035d65e4c75d1303a01009c|2836|Graphics/Pokemon/Back/ALAKAZAM_female.png
 2e6f3abcc01d78ea8bdbf904402d37340e56b096|230|Graphics/Battlebacks/indoor2_message.png
 2e7223a19861a342abd6715097366169b6168dae|4831|Graphics/Characters/Followers shiny/RELICANTH.png
+2e731bf8082626a3b1cdde92aa2688cd831da905|20152|Data/Map085.rxdata
 2e7462086187035777351c6b425e48d42a8801d8|3537|Graphics/Pokemon/Front shiny/DRACOVISH.png
 2e764f1db8c09b02fce840a9d695fd6d59372d3c|316|Graphics/Pokemon/Footprints/LICKILICKY.png
 2e83b8d186d8f599322abdef6b457b10128a6736|1729|Graphics/Pokemon/Back shiny/ARCTOVISH.png
@@ -16950,7 +16951,6 @@ d81d61852651f677c98ef22493a19cd95dfce49f|15645|Audio/SE/Cries/AERODACTYL.ogg
 d825341db73959b66fabf1ee7e5ec0b8bc141c88|10757|Audio/SE/Cries/WEEDLE.ogg
 d826c78d5e1a3a0f936fe2b74b380739ba76fcf1|12668|Audio/SE/Cries/HOOH.ogg
 d8271d0d425c2efc61ad63bec096929e1c815567|329|Graphics/Pokemon/Footprints/TANGELA.png
-d82d233fe0ed2e05b88d8d45f3be2053fbd20e93|17880|Data/Map085.rxdata
 d82dd58b62428da1c6cf00c72fbbabbb44a60dee|4243|Graphics/Characters/Followers/ALCREMIE_37.png
 d82f9d8dcbc9d38a2489e13c6d0952485b595eec|2539|Graphics/Characters/berrytree_JABOCABERRY.png
 d830aa1250f000aa7cb57d95ff6959402b97cc16|376|Graphics/Pokemon/Footprints/GROUDON.png
