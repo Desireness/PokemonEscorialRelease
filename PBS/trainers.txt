@@ -530,7 +530,7 @@ LoseText = Se me ha rayado el vinilo.
 Pokemon = NOIBAT,27
 Pokemon = LOUDRED,28
 #-------------------------------
-[CICLISTA,Jorge]
+[BIKER,Chema]
 LoseText = Me he dejado los frenos en casa.
 Pokemon = DODUO,27
 Pokemon = ELECTRIKE,28
@@ -664,135 +664,135 @@ Pokemon = SMOOCHUM,15
 #-------------------------------
 [HIKER,Paco]
 LoseText = Desde aquí arriba se ve todo el Monasterio.
-Pokemon = GRAVELER,25
-Pokemon = SKIDDO,25
+Pokemon = GOLEM,47
+Pokemon = GOGOAT,47
 #-------------------------------
 [CAMPER,Dani]
 LoseText = Vale, vale... puedes quedarte.
-Pokemon = GROWLITHE,25
-Pokemon = SEWADDLE,24
-Pokemon = NUZLEAF,25
+Pokemon = ARCANINE,47
+Pokemon = LEAVANNY,47
+Pokemon = SHIFTRY,48
 #-------------------------------
 [PICNICKER,Marina]
 LoseText = Me vuelvo a mi bocadillo.
-Pokemon = MARILL,25
-Pokemon = PONYTA,26
+Pokemon = AZUMARILL,47
+Pokemon = RAPIDASH,48
 #-------------------------------
 [BUGCATCHER,Iván]
 LoseText = Voy a buscar un Pineco más fuerte.
-Pokemon = PINECO,25
-Pokemon = SWADLOON,26
-Pokemon = BEEDRILL,26
+Pokemon = FORRETRESS,47
+Pokemon = LEAVANNY,47
+Pokemon = BEEDRILL,48
 #-------------------------------
 [HIKER,Manolo]
 LoseText = Bueno, el puente no es mío... pero casi.
-Pokemon = BOLDORE,27
-Pokemon = NIDORINO,26
+Pokemon = GIGALITH,48
+Pokemon = NIDOKING,48
 #-------------------------------
 [RUINMANIAC,Rufino]
 LoseText = Esta roca no se mueve ni a la de tres...
-Pokemon = NOSEPASS,26
-Pokemon = DRILBUR,26
-Pokemon = SANDSLASH,27
+Pokemon = PROBOPASS,47
+Pokemon = EXCADRILL,48
+Pokemon = SANDSLASH,48
 #-------------------------------
 [HIKER,Benito]
 LoseText = Me vuelvo a la superficie, que me agobio.
-Pokemon = CARKOL,27
-Pokemon = GRAVELER,28
+Pokemon = COALOSSAL,48
+Pokemon = GOLEM,48
 #-------------------------------
 [AROMALADY,Flor]
 LoseText = Me llevo unas ramitas de romero y me voy.
-Pokemon = GLOOM,26
-Pokemon = SUNKERN,25
-Pokemon = SKIPLOOM,27
+Pokemon = VILEPLUME,47
+Pokemon = SUNFLORA,47
+Pokemon = JUMPLUFF,48
 #-------------------------------
 [BUGCATCHER,Toni]
 LoseText = Mañana vengo con la red más grande.
-Pokemon = SWADLOON,26
-Pokemon = KRICKETUNE,26
-Pokemon = PARASECT,27
+Pokemon = LEAVANNY,47
+Pokemon = KRICKETUNE,47
+Pokemon = PARASECT,48
 #-------------------------------
 [HIKER,Fermín]
 LoseText = Me voy al huerto a por un caldito.
-Pokemon = GRAVELER,27
-Pokemon = BOLDORE,27
+Pokemon = GOLEM,47
+Pokemon = GIGALITH,48
 #-------------------------------
 [POKEMANIAC,Ángel]
 LoseText = Pues no, no era él...
-Pokemon = SLOWPOKE,26
-Pokemon = CUBONE,27
-Pokemon = WOOPER,26
+Pokemon = SLOWBRO,47
+Pokemon = MAROWAK,47
+Pokemon = QUAGSIRE,48
 #-------------------------------
 [BIRDKEEPER,Lola]
 LoseText = Se han ido volando... vuelven seguro.
-Pokemon = PIDGEOTTO,27
-Pokemon = TRANQUILL,27
-Pokemon = NOCTOWL,28
+Pokemon = PIDGEOT,47
+Pokemon = UNFEZANT,47
+Pokemon = NOCTOWL,48
 #-------------------------------
 [CAMPER,Rober]
 LoseText = Bueno, la segunda mejor.
-Pokemon = NIDORINO,28
-Pokemon = PONYTA,28
+Pokemon = NIDOKING,47
+Pokemon = RAPIDASH,47
 #-------------------------------
 [PICNICKER,Sara]
 LoseText = Toma, coge un trozo, que te lo has ganado.
-Pokemon = NIDORINA,28
-Pokemon = DEERLING,27
-Pokemon = MARILL,28
+Pokemon = NIDOQUEEN,47
+Pokemon = SAWSBUCK,47
+Pokemon = AZUMARILL,47
 #-------------------------------
 [BIRDKEEPER,Pablo]
 LoseText = Mis pájaros necesitan un descanso.
-Pokemon = STARAVIA,29
-Pokemon = SWELLOW,30
+Pokemon = STARAPTOR,46
+Pokemon = SWELLOW,47
 #-------------------------------
 [HIKER,Ramón]
 LoseText = Hazme caso: a la cumbre, ni de broma.
-Pokemon = RHYHORN,29
-Pokemon = GRAVELER,30
-Pokemon = SKIDDO,29
+Pokemon = RHYDON,47
+Pokemon = GOLEM,47
+Pokemon = GOGOAT,46
 #-------------------------------
 [HIKER,Gregorio]
 LoseText = Treinta años... y nunca me había ganado nadie así.
-Pokemon = BOLDORE,30
-Pokemon = GRAVELER,30
-Pokemon = ONIX,31
+Pokemon = GIGALITH,48
+Pokemon = GOLEM,48
+Pokemon = STEELIX,49
 #-------------------------------
 [RUINMANIAC,Lucas]
 LoseText = Pues sí que eran viejas, sí...
-Pokemon = SANDSLASH,30
-Pokemon = CUBONE,30
-Pokemon = LUNATONE,31
+Pokemon = SANDSLASH,48
+Pokemon = MAROWAK,48
+Pokemon = LUNATONE,49
 #-------------------------------
 [HIKER,Sebas]
 LoseText = Vale, mis Pokémon no eran tan duros.
-Pokemon = CARKOL,31
-Pokemon = LAIRON,31
+Pokemon = COALOSSAL,49
+Pokemon = AGGRON,49
 #-------------------------------
 [BLACKBELT,Kike]
 LoseText = Me duelen los nudillos...
-Pokemon = MACHOKE,31
-Pokemon = GURDURR,32
+Pokemon = MACHAMP,49
+Pokemon = CONKELDURR,50
 #-------------------------------
 [HIKER,Tino]
 LoseText = Me iba a dar un chapuzón, pero está helada.
-Pokemon = PALPITOAD,31
-Pokemon = BOLDORE,32
+Pokemon = SEISMITOAD,49
+Pokemon = GIGALITH,50
 #-------------------------------
 [POKEMANIAC,Raúl]
 LoseText = Bueno, en algún libro sí salen.
-Pokemon = SLOWBRO,32
-Pokemon = AZUMARILL,32
+Pokemon = SLOWBRO,50
+Pokemon = AZUMARILL,50
 #-------------------------------
 [BLACKBELT,Jacinto]
 LoseText = Lo mereces. Coge lo que encuentres por aquí.
-Pokemon = HARIYAMA,34
-Pokemon = EXCADRILL,34
-Pokemon = MACHOKE,33
+Pokemon = HARIYAMA,51
+Pokemon = EXCADRILL,51
+Pokemon = MACHAMP,50
 #-------------------------------
 [HIKER,Evaristo]
 LoseText = Ahora sí que me he perdido.
-Pokemon = STEELIX,33
-Pokemon = GIGALITH,33
+Pokemon = STEELIX,51
+Pokemon = GIGALITH,51
 #-------------------------------
 [BUGCATCHER,Mario]
 LoseText = Vuelvo a mi roble favorito.
@@ -987,3 +987,712 @@ Pokemon = POLIWRATH,32
 Pokemon = MACHOKE,32
 Pokemon = HITMONCHAN,33
 Pokemon = GRAVELER,33
+#-------------------------------
+# Feria medieval
+#-------------------------------
+[GENTLEMAN,Rodrigo]
+LoseText = ¡Mi armadura!
+Pokemon = HONEDGE,31
+Pokemon = PAWNIARD,31
+Pokemon = PONYTA,32
+#-------------------------------
+[TAMER,Ramiro]
+LoseText = Se acabó la función.
+Pokemon = LITLEO,31
+Pokemon = PERSIAN,31
+Pokemon = URSARING,32
+#-------------------------------
+# Estudio de tatuajes (gimnasio de Duna, 4a medalla)
+#-------------------------------
+[CUEBALL,Fausto]
+LoseText = Me has dejado sin una gota de tinta.
+Pokemon = SCRAGGY,34
+Pokemon = MIGHTYENA,34
+#-------------------------------
+[ROCKER,Vicen]
+LoseText = Esto me lo tatúo para no olvidarlo.
+Pokemon = KROKOROK,34
+Pokemon = MORPEKO,35
+#-------------------------------
+[BIKER,Goyo]
+LoseText = Y encima el camino no era por aquí.
+Pokemon = SNEASEL,35
+Pokemon = HOUNDOOM,35
+#-------------------------------
+[LEADER_DUNA,Duna]
+LoseText = NO ME JODAS.
+Pokemon = GRIMMSNARL,36
+	Ability = PRANKSTER
+	Item = LIGHTCLAY
+	Nature = IMPISH
+	IV = 31,31,31,31,31,31
+	EV = 252,4,252,0,0,0
+	Moves = REFLECT,LIGHTSCREEN,THUNDERWAVE,SPIRITBREAK
+Pokemon = SPIRITOMB,36
+	Ability = INFILTRATOR
+	Item = SITRUSBERRY
+	Nature = MODEST
+	IV = 31,0,31,31,31,31
+	EV = 252,0,4,0,252,0
+	Moves = WILLOWISP,HEX,DARKPULSE,NASTYPLOT
+Pokemon = MEOWSCARADA,37
+	Ability = PROTEAN
+	Item = EXPERTBELT
+	Nature = JOLLY
+	IV = 31,31,31,31,31,31
+	EV = 4,252,0,252,0,0
+	Moves = FLOWERTRICK,KNOCKOFF,TRIPLEAXEL,UTURN
+Pokemon = UMBREON,36
+	Ability = SYNCHRONIZE
+	Item = LEFTOVERS
+	Nature = CALM
+	IV = 31,31,31,31,31,31
+	EV = 252,0,4,0,0,252
+	Moves = FOULPLAY,CONFUSERAY,MOONLIGHT,PROTECT
+Pokemon = INCINEROAR,37
+	Ability = INTIMIDATE
+	Item = CHARCOAL
+	Nature = ADAMANT
+	IV = 31,31,31,31,31,31
+	EV = 252,252,4,0,0,0
+	Moves = FAKEOUT,FIREPUNCH,DARKESTLARIAT,DRAINPUNCH
+Pokemon = LIEPARD,38
+	Ability = PRANKSTER
+	Item = LIFEORB
+	Nature = JOLLY
+	IV = 31,31,31,31,31,31
+	EV = 4,252,0,252,0,0
+	Moves = FAKEOUT,SUCKERPUNCH,KNOCKOFF,PLAYROUGH
+#-------------------------------
+# Team Friki en la Casita del Principe (171). Equipos provisionales
+[ESBIRROFRIKI,1]
+LoseText = ¡¡IMPOSIBLE!!
+Pokemon = BRONZONG,37
+Pokemon = MAGNETON,37
+Pokemon = FALINKS,38
+[ESBIRROFRIKI2,2]
+LoseText = ¡¡SE SUPONE QUE EL PODER DEL GUION LO TENÍAMOS NOSOTROS!!
+Pokemon = KADABRA,37
+Pokemon = ROTOM,37
+Pokemon = PORYGON2,38
+[ESBIRROFRIKI,3]
+LoseText = Pero...
+Pokemon = KLANG,38
+Pokemon = MIMIKYU,38
+Pokemon = GARBODOR,39
+[HITA,Hita]
+LoseText = Pero... pero...
+Pokemon = CLEFABLE,39
+Pokemon = GALLADE,40
+Pokemon = DECIDUEYE,40
+Pokemon = DELPHOX,40
+Pokemon = AEGISLASH,41
+#-------------------------------
+# Toma de la biblioteca (246, 143, 144 y 145). Equipos provisionales
+[RECLUTAMAGREB,Anouar]
+LoseText = Vale, vale. Pues la abro.
+Pokemon = LIEPARD,37
+Pokemon = SKUNTANK,38
+[RECLUTAMAGREB2,Ilyas]
+LoseText = Sois muy pesados, te lo juro.
+Pokemon = ARBOK,37
+Pokemon = GOLBAT,37
+Pokemon = SCRAFTY,38
+[RECLUTAMAGREB,Soufiane]
+LoseText = Pasa, pasa. Total, no he leído un libro en mi vida.
+Pokemon = MIGHTYENA,38
+Pokemon = KROOKODILE,39
+[RECLUTAMAGREB,Adil]
+LoseText = Bueno... tú sí me has movido.
+Pokemon = TOXICROAK,38
+Pokemon = HOUNDOOM,38
+Pokemon = GRIMMSNARL,39
+[RECLUTAMAGREB,Jamal]
+LoseText = Me callo ya.
+Pokemon = PERSIAN,38
+Pokemon = WEEZING,38
+[RECLUTAMAGREBF,Salma]
+LoseText = Vale, llévate el que quieras.
+Pokemon = LIEPARD,38
+Pokemon = MISMAGIUS,38
+[RECLUTAMAGREB2,Tarik]
+LoseText = Sube, sube, que ya te pararán arriba.
+Pokemon = SKUNTANK,38
+Pokemon = DRAPION,39
+[RECLUTAMAGREB2,Reda]
+LoseText = Pues tampoco era por aquí.
+Pokemon = SNEASEL,38
+Pokemon = MANDIBUZZ,39
+[RECLUTAMAGREBF,Nadia]
+LoseText = No grites, que ya me voy.
+Pokemon = HONCHKROW,38
+Pokemon = CACTURNE,39
+[RECLUTAMAGREB,Mounir]
+LoseText = No me pagan para esto.
+Pokemon = MUK,39
+Pokemon = SCRAFTY,39
+Pokemon = KROOKODILE,39
+[RECLUTAMAGREB,Zakaria]
+LoseText = Me vuelvo al cómic.
+Pokemon = THIEVUL,39
+Pokemon = CROBAT,39
+[RECLUTAMAGREBF,Yasmin]
+LoseText = Pues ya no me divierto.
+Pokemon = SPIRITOMB,39
+Pokemon = WEAVILE,40
+[RECLUTAMAGREB2,Ayoub]
+LoseText = Pues por lo visto no eres cualquiera.
+Pokemon = TOXICROAK,39
+Pokemon = HOUNDOOM,40
+Pokemon = GRIMMSNARL,40
+#-------------------------------
+# Final de la biblioteca (146). Equipos provisionales; Edu va de companero
+[OSAMA,Osama]
+LoseText = Tfuuuu... ¡mis trampas!
+Pokemon = SCOLIPEDE,41
+Pokemon = TOXICROAK,41
+Pokemon = DRAPION,42
+Pokemon = KROOKODILE,43
+[SEGARRO,Wael,2]
+LoseText = ¡JODEEEEEER!
+Pokemon = RATICATE,41
+Pokemon = POLIWRATH,41
+Pokemon = ANNIHILAPE,42
+Pokemon = MACHAMP,42
+Pokemon = GOLEM,43
+[GYMLEADEREDU,Eduardo,1]
+LoseText = Terrible, pero estas cosas a veces pasan.
+Pokemon = MEDICHAM,41
+	Gender = Male
+	Ability = PUREPOWER
+Pokemon = SCRAFTY,41
+	Gender = Male
+	Ability = MOXIE
+Pokemon = HAWLUCHA,42
+	Gender = Male
+Pokemon = CONKELDURR,43
+	Gender = Male
+	Ability = GUTS
+#-------------------------------
+# Policias del rodaje (238, 237 y 169) y Jorge. Pokemon de Jorge elegidos por Raul; el resto, provisional
+[POLICIA,Ramírez]
+LoseText = Resistencia a la autoridad... y vaya resistencia.
+Pokemon = ARCANINE,41
+Pokemon = NOCTOWL,41
+[POLICIA,Soto]
+LoseText = Esto no lo pongo en el informe.
+Pokemon = MIGHTYENA,41
+Pokemon = PIDGEOT,42
+[POLICIA,Vega]
+LoseText = ¡Pido refuerzos! Ah, que los refuerzos éramos nosotros.
+Pokemon = BOLTUND,42
+Pokemon = WATCHOG,42
+[POLICIA,Cano]
+LoseText = Se me ha acabado el turno.
+Pokemon = STOUTLAND,42
+Pokemon = GRANBULL,43
+[POLICIA,Pardo]
+LoseText = Corre, corre. Total, yo ya no puedo.
+Pokemon = STARAPTOR,42
+Pokemon = LYCANROC,42
+[POLICIA,Rubio]
+LoseText = Central, el sospechoso pega muy fuerte.
+Pokemon = STOUTLAND,42
+Pokemon = BRAVIARY,42
+[POLICIA,Lozano]
+LoseText = Y todo esto por un corto...
+Pokemon = ARCANINE,43
+Pokemon = MACHAMP,43
+# Jorge normal
+[LEADER_JORGE,Jorge]
+Items = MEGARING
+LoseText = ¡QUÉ DICES!
+Pokemon = ROTOM,43
+	Form = 2
+	Ability = LEVITATE
+	Nature = BOLD
+	IV = 31,31,31,31,31,31
+	EV = 252,0,252,0,4,0
+	Moves = HYDROPUMP,VOLTSWITCH,WILLOWISP,THUNDERWAVE
+Pokemon = GALVANTULA,43
+	Ability = COMPOUNDEYES
+	Nature = TIMID
+	IV = 31,31,31,31,31,31
+	EV = 4,0,0,252,252,0
+	Moves = STICKYWEB,THUNDER,BUGBUZZ,ENERGYBALL
+Pokemon = TOXTRICITY,44
+	Ability = PUNKROCK
+	Item = BLACKSLUDGE
+	Nature = MODEST
+	IV = 31,31,31,31,31,31
+	EV = 4,0,0,252,252,0
+	Moves = OVERDRIVE,SLUDGEBOMB,HYPERVOICE,ACIDSPRAY
+Pokemon = IRONHANDS,44
+	Ability = QUARKDRIVE
+	Item = SITRUSBERRY
+	Nature = ADAMANT
+	IV = 31,31,31,31,31,31
+	EV = 252,252,4,0,0,0
+	Moves = FAKEOUT,THUNDERPUNCH,DRAINPUNCH,ICEPUNCH
+Pokemon = MAGNEZONE,44
+	Ability = STURDY
+	Item = MAGNET
+	Nature = MODEST
+	IV = 31,31,31,31,31,31
+	EV = 252,0,4,0,252,0
+	Moves = THUNDERBOLT,FLASHCANNON,TRIATTACK,THUNDERWAVE
+Pokemon = MANECTRIC,45
+	Ability = LIGHTNINGROD
+	Item = MANECTITE
+	Nature = TIMID
+	IV = 31,31,31,31,31,31
+	EV = 4,0,0,252,252,0
+	Moves = THUNDERBOLT,FLAMETHROWER,ICEFANG,VOLTSWITCH
+# Jorge si le cuentas la verdad a la policia: todo su equipo al 45 (el level cap) y mejores objetos
+[LEADER_JORGE,Jorge,1]
+Items = MEGARING
+LoseText = ¡QUÉ DICES!
+Pokemon = ROTOM,45
+	Form = 2
+	Ability = LEVITATE
+	Item = LEFTOVERS
+	Nature = BOLD
+	IV = 31,31,31,31,31,31
+	EV = 252,0,252,0,4,0
+	Moves = HYDROPUMP,VOLTSWITCH,WILLOWISP,THUNDERWAVE
+Pokemon = GALVANTULA,45
+	Ability = COMPOUNDEYES
+	Item = FOCUSSASH
+	Nature = TIMID
+	IV = 31,31,31,31,31,31
+	EV = 4,0,0,252,252,0
+	Moves = STICKYWEB,THUNDER,BUGBUZZ,ENERGYBALL
+Pokemon = TOXTRICITY,45
+	Ability = PUNKROCK
+	Item = THROATSPRAY
+	Nature = MODEST
+	IV = 31,31,31,31,31,31
+	EV = 4,0,0,252,252,0
+	Moves = OVERDRIVE,SLUDGEBOMB,HYPERVOICE,ACIDSPRAY
+Pokemon = IRONHANDS,45
+	Ability = QUARKDRIVE
+	Item = BOOSTERENERGY
+	Nature = ADAMANT
+	IV = 31,31,31,31,31,31
+	EV = 252,252,4,0,0,0
+	Moves = FAKEOUT,THUNDERPUNCH,DRAINPUNCH,ICEPUNCH
+Pokemon = MAGNEZONE,45
+	Ability = STURDY
+	Item = AIRBALLOON
+	Nature = MODEST
+	IV = 31,31,31,31,31,31
+	EV = 252,0,4,0,252,0
+	Moves = THUNDERBOLT,FLASHCANNON,TRIATTACK,THUNDERWAVE
+Pokemon = MANECTRIC,45
+	Ability = LIGHTNINGROD
+	Item = MANECTITE
+	Nature = TIMID
+	IV = 31,31,31,31,31,31
+	EV = 4,0,0,252,252,0
+	Moves = THUNDERBOLT,FLAMETHROWER,ICEFANG,VOLTSWITCH
+#-------------------------------
+# Plato de Jorge (248). Equipos provisionales
+[DJ,Reser,2]
+LoseText = Te lo has ganado.
+Pokemon = CHATOT,42
+Pokemon = EXPLOUD,42
+Pokemon = TOXTRICITY,43
+[GYMLEADEREDU,Eduardo,2]
+LoseText = Terrible, pero estas cosas a veces pasan.
+Pokemon = HAWLUCHA,42
+	Gender = Male
+Pokemon = SCRAFTY,42
+	Gender = Male
+	Ability = MOXIE
+Pokemon = CONKELDURR,43
+	Gender = Male
+	Ability = GUTS
+[CAMARA,Nacho]
+LoseText = ¡Corten!
+Pokemon = SMEARGLE,42
+Pokemon = ZOROARK,43
+#-------------------------------
+# Mister, revancha en La Plaza (48). Los niveles se igualan a los del jugador (Plugins/Escorial_Mister)
+[DISCORDLEGEND,Mister,1]
+LoseText = ¡JODER!
+Pokemon = WIGGLYTUFF,45
+	Item = LEFTOVERS
+	Nature = MODEST
+	IV = 31,31,31,31,31,31
+	Moves = SING,HYPERVOICE,DAZZLINGGLEAM,PSYCHIC
+Pokemon = SLOWBRO,45
+	Item = SITRUSBERRY
+	Nature = BOLD
+	IV = 31,31,31,31,31,31
+	Moves = SCALD,PSYCHIC,SLACKOFF,THUNDERWAVE
+Pokemon = DODUO,45
+	Item = SHARPBEAK
+	Nature = ADAMANT
+	IV = 31,31,31,31,31,31
+	Moves = DRILLPECK,BRAVEBIRD,KNOCKOFF,QUICKATTACK
+Pokemon = EMOLGA,45
+	Nature = JOLLY
+	IV = 31,31,31,31,31,31
+	Moves = THUNDERBOLT,ACROBATICS,NUZZLE,VOLTSWITCH
+Pokemon = CATERPIE,45
+	Nature = HARDY
+	IV = 31,31,31,31,31,31
+	Moves = TACKLE,BUGBITE,STRINGSHOT,ELECTROWEB
+Pokemon = DUGTRIO,45
+	Ability = ESTADOPERNICIOSO
+	Item = FOCUSSASH
+	Nature = JOLLY
+	IV = 31,31,31,31,31,31
+	Moves = EARTHQUAKE,STONEEDGE,SUCKERPUNCH,NIGHTSLASH
+#-------------------------------
+# Anfiteatro de La Manguilla (249). Combates seguidos, sin curar. Equipos de Claude. Level cap: 52
+[DISCORDLEGEND,Mister,2]
+LoseText = ¡COJONES!
+Pokemon = WIGGLYTUFF,46
+	Nature = MODEST
+	IV = 25,25,25,25,25,25
+	Moves = HYPERVOICE,DAZZLINGGLEAM,PSYCHIC,THUNDERWAVE
+Pokemon = DODUO,46
+	Item = SHARPBEAK
+	Nature = ADAMANT
+	IV = 25,25,25,25,25,25
+	Moves = DRILLPECK,BRAVEBIRD,KNOCKOFF,QUICKATTACK
+Pokemon = EMOLGA,47
+	Nature = JOLLY
+	IV = 25,25,25,25,25,25
+	Moves = THUNDERBOLT,ACROBATICS,NUZZLE,VOLTSWITCH
+Pokemon = CATERPIE,46
+	Nature = HARDY
+	IV = 25,25,25,25,25,25
+	Moves = TACKLE,BUGBITE,STRINGSHOT,ELECTROWEB
+Pokemon = DUGTRIO,48
+	Ability = ESTADOPERNICIOSO
+	Item = FOCUSSASH
+	Nature = JOLLY
+	IV = 25,25,25,25,25,25
+	Moves = EARTHQUAKE,STONEEDGE,SUCKERPUNCH,NIGHTSLASH
+[HITA,Hita,1]
+LoseText = Pero... si éramos dos...
+Pokemon = CLEFABLE,46
+	Nature = MODEST
+	IV = 25,25,25,25,25,25
+	Moves = MOONBLAST,FLAMETHROWER,PSYCHIC,THUNDERWAVE
+Pokemon = GALLADE,47
+	Nature = ADAMANT
+	IV = 25,25,25,25,25,25
+	Moves = PSYCHOCUT,CLOSECOMBAT,NIGHTSLASH,SWORDSDANCE
+Pokemon = AEGISLASH,48
+	Item = LEFTOVERS
+	Nature = QUIET
+	IV = 25,25,25,25,25,25
+	Moves = SHADOWBALL,FLASHCANNON,SHADOWSNEAK,KINGSSHIELD
+[SEGARRO,Wael,3]
+LoseText = TFUUU... ¿CÓMO SIGUES DE PIE?
+Pokemon = RATICATE,47
+	Nature = ADAMANT
+	IV = 25,25,25,25,25,25
+	Moves = DOUBLEEDGE,CRUNCH,SUCKERPUNCH,UTURN
+Pokemon = POLIWRATH,48
+	Nature = ADAMANT
+	IV = 25,25,25,25,25,25
+	Moves = WATERFALL,CLOSECOMBAT,ICEPUNCH,BULKUP
+Pokemon = GOLEM,48
+	Nature = ADAMANT
+	IV = 25,25,25,25,25,25
+	Moves = EARTHQUAKE,STONEEDGE,SUCKERPUNCH,STEALTHROCK
+Pokemon = MACHAMP,49
+	Nature = ADAMANT
+	IV = 25,25,25,25,25,25
+	Moves = CLOSECOMBAT,KNOCKOFF,ICEPUNCH,BULLETPUNCH
+Pokemon = ANNIHILAPE,50
+	Item = SITRUSBERRY
+	Nature = ADAMANT
+	IV = 25,25,25,25,25,25
+	Moves = RAGEFIST,CLOSECOMBAT,GUNKSHOT,BULKUP
+#-------------------------------
+# El Corte Inglés, primer día y gimnasio de Mohsin (6a medalla). Level cap: 52
+[BEAUTY,Maite]
+LoseText = Pues me he quedado igual de aburrida.
+Pokemon = AROMATISSE,46
+	Nature = MODEST
+	IV = 25,25,25,25,25,25
+	Moves = MOONBLAST,PSYCHIC,CALMMIND,THUNDERBOLT
+Pokemon = VILEPLUME,46
+	Nature = MODEST
+	IV = 25,25,25,25,25,25
+	Moves = GIGADRAIN,SLUDGEBOMB,MOONBLAST,SLEEPPOWDER
+Pokemon = ROSERADE,47
+	Nature = TIMID
+	IV = 25,25,25,25,25,25
+	Moves = ENERGYBALL,SLUDGEBOMB,DAZZLINGGLEAM,SHADOWBALL
+[LADY,Begoña]
+LoseText = Hala, se me han vuelto a arrugar los jerséis.
+Pokemon = LEAVANNY,46
+	Nature = JOLLY
+	IV = 25,25,25,25,25,25
+	Moves = LEAFBLADE,XSCISSOR,POISONJAB,SWORDSDANCE
+Pokemon = FURFROU,47
+	Nature = JOLLY
+	IV = 25,25,25,25,25,25
+	Moves = RETURN,SUCKERPUNCH,WILDCHARGE,THUNDERWAVE
+Pokemon = URSARING,47
+	Nature = ADAMANT
+	IV = 25,25,25,25,25,25
+	Moves = FACADE,CLOSECOMBAT,CRUNCH,EARTHQUAKE
+[AROMALADY,Lourdes]
+LoseText = Ay, qué dolor de cabeza.
+Pokemon = AUDINO,47
+	Nature = MODEST
+	IV = 25,25,25,25,25,25
+	Moves = HYPERVOICE,FLAMETHROWER,DAZZLINGGLEAM,THUNDERWAVE
+Pokemon = COMFEY,47
+	Nature = CALM
+	IV = 25,25,25,25,25,25
+	Moves = DRAININGKISS,GIGADRAIN,CALMMIND,SYNTHESIS
+Pokemon = SLOWBRO,48
+	Nature = BOLD
+	IV = 25,25,25,25,25,25
+	Moves = SURF,PSYCHIC,FLAMETHROWER,SLACKOFF
+[PIJA,Rocío]
+LoseText = Vale, vale. Te la has ganado.
+Pokemon = KLEFKI,47
+	Nature = CALM
+	IV = 25,25,25,25,25,25
+	Moves = DAZZLINGGLEAM,FLASHCANNON,THUNDERWAVE,SPIKES
+Pokemon = SABLEYE,47
+	Nature = IMPISH
+	IV = 25,25,25,25,25,25
+	Moves = FOULPLAY,WILLOWISP,RECOVER,SHADOWSNEAK
+Pokemon = STARMIE,48
+	Nature = TIMID
+	IV = 25,25,25,25,25,25
+	Moves = SURF,PSYCHIC,THUNDERBOLT,ICEBEAM
+[HIKER,Eusebio]
+LoseText = Ni así entro en calor.
+Pokemon = RHYPERIOR,47
+	Nature = ADAMANT
+	IV = 25,25,25,25,25,25
+	Moves = EARTHQUAKE,ROCKSLIDE,ICEPUNCH,MEGAHORN
+Pokemon = BEARTIC,48
+	Nature = ADAMANT
+	IV = 25,25,25,25,25,25
+	Moves = ICICLECRASH,SUPERPOWER,AQUAJET,THROATCHOP
+[COOLTRAINER_F,Vanesa]
+LoseText = Me has dejado de piedra. O de hielo.
+Pokemon = JYNX,47
+	Nature = TIMID
+	IV = 25,25,25,25,25,25
+	Moves = ICEBEAM,PSYCHIC,LOVELYKISS,ENERGYBALL
+Pokemon = FROSLASS,48
+	Nature = TIMID
+	IV = 25,25,25,25,25,25
+	Moves = SHADOWBALL,ICEBEAM,THUNDERBOLT,WILLOWISP
+[SCIENTIST,Julián]
+LoseText = Error de cálculo.
+Pokemon = ROTOM,48
+	Form = 3
+	Nature = MODEST
+	IV = 25,25,25,25,25,25
+	Moves = BLIZZARD,THUNDERBOLT,WILLOWISP,VOLTSWITCH
+Pokemon = GLACEON,49
+	Nature = MODEST
+	IV = 25,25,25,25,25,25
+	Moves = ICEBEAM,SHADOWBALL,FREEZEDRY,CALMMIND
+# Mohsin: equipo de Raúl. Falta el Staraptor custom (de momento, el normal)
+[MILFLOVER,Mohsin,1]
+Items = MEGARING
+LoseText = ¡ME CAGO EN TU PUTÍSIMA RAZA!
+Pokemon = NINETALES,50
+	Form = 1
+	Ability = SNOWWARNING
+	Item = LIGHTCLAY
+	Nature = TIMID
+	IV = 31,31,31,31,31,31
+	EV = 4,0,0,252,252,0
+	Moves = AURORAVEIL,BLIZZARD,MOONBLAST,FREEZEDRY
+Pokemon = CLOYSTER,50
+	Ability = SKILLLINK
+	Item = FOCUSSASH
+	Nature = JOLLY
+	IV = 31,31,31,31,31,31
+	EV = 4,252,0,252,0,0
+	Moves = SHELLSMASH,ICICLESPEAR,ROCKBLAST,LIQUIDATION
+Pokemon = WEAVILE,50
+	Ability = PRESSURE
+	Item = LIFEORB
+	Nature = JOLLY
+	IV = 31,31,31,31,31,31
+	EV = 4,252,0,252,0,0
+	Moves = ICICLECRASH,KNOCKOFF,LOWKICK,ICESHARD
+Pokemon = STARAPTOR,51
+	Ability = INTIMIDATE
+	Item = CHOICESCARF
+	Nature = JOLLY
+	IV = 31,31,31,31,31,31
+	EV = 4,252,0,252,0,0
+	Moves = BRAVEBIRD,CLOSECOMBAT,DOUBLEEDGE,UTURN
+Pokemon = MAMOSWINE,51
+	Ability = THICKFAT
+	Item = ASSAULTVEST
+	Nature = ADAMANT
+	IV = 31,31,31,31,31,31
+	EV = 252,252,4,0,0,0
+	Moves = EARTHQUAKE,ICICLECRASH,ICESHARD,KNOCKOFF
+Pokemon = BAXCALIBUR,52
+	Ability = THERMALEXCHANGE
+	Item = BAXCALIBRITE
+	Nature = ADAMANT
+	IV = 31,31,31,31,31,31
+	EV = 4,252,0,252,0,0
+	Moves = GLAIVERUSH,ICICLECRASH,EARTHQUAKE,DRAGONDANCE
+#-------------------------------
+[COOLTRAINER_F,Nieves]
+LoseText = Me he quedado helada.
+Pokemon = FROSMOTH,46
+Pokemon = WEAVILE,47
+#-------------------------------
+[HIKER,Eloy]
+LoseText = Pues sí que he entrado en calor.
+Pokemon = MAMOSWINE,47
+Pokemon = STEELIX,47
+#-------------------------------
+[BLACKBELT,Aitor]
+LoseText = Vale, lo admito. No siento los brazos.
+Pokemon = HITMONTOP,47
+Pokemon = MIENSHAO,48
+#-------------------------------
+[BIRDKEEPER,Bernabé]
+LoseText = Hoy el viento no estaba de mi parte.
+Pokemon = MANDIBUZZ,47
+Pokemon = TALONFLAME,48
+Pokemon = BRAVIARY,48
+#-------------------------------
+# Rober (7a medalla): equipo de Raúl. Falta la variante de Aggron (de momento, el normal)
+[LEADER_ROBER,Rober]
+Items = MEGARING
+LoseText = ¡Me has abollado entero!
+Pokemon = SKARMORY,58
+	Ability = STURDY
+	Item = ROCKYHELMET
+	Nature = IMPISH
+	IV = 31,31,31,31,31,31
+	EV = 252,4,252,0,0,0
+	Moves = STEALTHROCK,SPIKES,BRAVEBIRD,ROOST
+Pokemon = ORTHWORM,58
+	Ability = EARTHEATER
+	Item = LEFTOVERS
+	Nature = IMPISH
+	IV = 31,31,31,31,31,31
+	EV = 252,4,252,0,0,0
+	Moves = BODYPRESS,IRONDEFENSE,EARTHQUAKE,HEAVYSLAM
+Pokemon = GHOLDENGO,59
+	Ability = GOODASGOLD
+	Item = LIFEORB
+	Nature = MODEST
+	IV = 31,31,31,31,31,31
+	EV = 4,0,0,252,252,0
+	Moves = MAKEITRAIN,SHADOWBALL,NASTYPLOT,RECOVER
+Pokemon = AGGRON,59
+	Ability = ROCKHEAD
+	Item = ASSAULTVEST
+	Nature = ADAMANT
+	IV = 31,31,31,31,31,31
+	EV = 252,252,4,0,0,0
+	Moves = HEADSMASH,HEAVYSLAM,EARTHQUAKE,ICEPUNCH
+Pokemon = KINGAMBIT,59
+	Ability = SUPREMEOVERLORD
+	Item = BLACKGLASSES
+	Nature = ADAMANT
+	IV = 31,31,31,31,31,31
+	EV = 252,252,0,0,0,4
+	Moves = KOWTOWCLEAVE,IRONHEAD,SUCKERPUNCH,SWORDSDANCE
+Pokemon = GOLISOPOD,60
+	Ability = EMERGENCYEXIT
+	Item = GOLISOPITE
+	Nature = ADAMANT
+	IV = 31,31,31,31,31,31
+	EV = 252,252,4,0,0,0
+	Moves = FIRSTIMPRESSION,LIQUIDATION,IRONHEAD,SWORDSDANCE
+#-------------------------------
+[CHANNELER,Remedios]
+LoseText = Descansad en paz, mis Pokémon.
+Pokemon = BRONZONG,57
+Pokemon = AEGISLASH,58
+#-------------------------------
+[RUINMANIAC,Anselmo]
+LoseText = Me has dejado seco.
+Pokemon = EXCADRILL,57
+Pokemon = FORRETRESS,57
+#-------------------------------
+[GENTLEMAN,Fernán]
+LoseText = Un combate digno de este lugar.
+Pokemon = CORVIKNIGHT,58
+Pokemon = EMPOLEON,58
+#-------------------------------
+[GENTLEMAN,Baltasar]
+LoseText = No va más.
+Pokemon = HITMONTOP,64
+Pokemon = CLAYDOL,65
+Pokemon = STARMIE,65
+#-------------------------------
+[GAMBLER,Evaristo]
+LoseText = Se me ha caído el quinto as.
+Pokemon = PERSIAN,64
+Pokemon = GENGAR,65
+Pokemon = HONCHKROW,66
+#-------------------------------
+[BEAUTY,Carlota]
+LoseText = Se acabó la racha.
+Pokemon = MAGNEZONE,65
+Pokemon = PORYGONZ,66
+#-------------------------------
+# Cachundra (casino): Pokémon aprobados por Raúl; niveles, objetos y movimientos, de Claude
+[LEADER_CACHUNDRA,Cachundra]
+LoseText = ¡Pero si lo tenía todo calculado!
+Pokemon = SLAKING,62
+	Ability = TRUANT
+	Item = CHOICEBAND
+	Nature = ADAMANT
+	IV = 31,31,31,31,31,31
+	EV = 4,252,0,252,0,0
+	Moves = GIGAIMPACT,EARTHQUAKE,THROATCHOP,PLAYROUGH
+Pokemon = ARCHEOPS,63
+	Ability = DEFEATIST
+	Item = FLYINGGEM
+	Nature = JOLLY
+	IV = 31,31,31,31,31,31
+	EV = 0,252,4,252,0,0
+	Moves = ACROBATICS,STONEEDGE,EARTHQUAKE,DRAGONCLAW
+Pokemon = MINIOR,63
+	Ability = SHIELDSDOWN
+	Item = WHITEHERB
+	Nature = JOLLY
+	IV = 31,31,31,31,31,31
+	EV = 0,252,4,252,0,0
+	Moves = SHELLSMASH,ACROBATICS,STONEEDGE,EARTHQUAKE
+Pokemon = EISCUE,64
+	Ability = ICEFACE
+	Item = SITRUSBERRY
+	Nature = ADAMANT
+	IV = 31,31,31,31,31,31
+	EV = 252,252,4,0,0,0
+	Moves = BELLYDRUM,ICICLECRASH,LIQUIDATION,ZENHEADBUTT
+Pokemon = CRUSTLE,64
+	Ability = WEAKARMOR
+	Item = FOCUSSASH
+	Nature = ADAMANT
+	IV = 31,31,31,31,31,31
+	EV = 4,252,0,252,0,0
+	Moves = SHELLSMASH,STONEEDGE,XSCISSOR,EARTHQUAKE
+Pokemon = LUCARIO,65
+	Ability = JUSTIFIED
+	Item = LIFEORB
+	Nature = JOLLY
+	IV = 31,31,31,31,31,31
+	EV = 0,252,4,252,0,0
+	Moves = CLOSECOMBAT,METEORMASH,EXTREMESPEED,SWORDSDANCE

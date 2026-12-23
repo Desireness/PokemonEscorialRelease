@@ -1287,3 +1287,7 @@ Description = Si hay un Totodile en el campo, sube el Ataque, el Ataque Especial
 [MENTORIAMINIMA]
 Name = Mentoría Mínima
 Description = Al enfrentarse a un Pokémon evolucionado, sube mucho su Ataque.
+#-------------------------------
+[ESTADOPERNICIOSO]
+Name = Estado Pernicioso
+Description = Levanta una tormenta de arena que envenena o paraliza a los demás Pokémon.

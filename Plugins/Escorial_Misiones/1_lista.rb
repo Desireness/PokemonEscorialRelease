@@ -1,0 +1,328 @@
+#===============================================================================
+# Pokémon Escorial - Misiones: la lista
+#
+# Aquí solo hay textos y condiciones. La pantalla está en 2_pantalla.rb.
+#
+# HISTORIA: pasos en orden. Se enseña el primero que no esté hecho.
+#   :donde  sitio            :que    objetivo (sale en la pantalla)
+#   :pista  cómo se hace (no sale: la dice Omanyte, ver 3_omanyte.rb)
+#   :hecho  condición para pasar al siguiente
+#
+# SECUNDARIAS: cada una por su cuenta.
+#   :sale     cuándo aparece                  :medallas  si faltan, sale "???"
+#   :empezada / :hecha   condiciones          :paso      qué toca ahora
+#
+# Atajos: sw(4) interruptor, auto(mapa, evento, "A") interruptor local,
+#         medallas, objeto?(:KEBAB), en_equipo?(:BUDEW)
+#===============================================================================
+module EscorialMisiones
+  module_function
+
+  def sw(n);                   return $game_switches[n] == true; end
+  def auto(mapa, ev, letra);   return $game_self_switches[[mapa, ev, letra]] == true; end
+  def medallas;                return $player.badge_count; end
+  def objeto?(id);             return $bag.has?(id); end
+  def en_equipo?(especie);     return $player.party.any? { |p| !p.egg? && p.isSpecies?(especie) }; end
+
+  HISTORIA = [
+    { :donde => "La Plaza",
+      :que   => "Escucha lo que dice Rober en la reunión.",
+      :pista => "Habla con Charlie, que está en La Plaza.",
+      :hecho => proc { sw(83) } },
+    { :donde => "Casa de Charlie",
+      :que   => "Averigua dónde está el primer gimnasio.",
+      :pista => "Reser lo sabe. Está en casa de Charlie, pero antes tendrás que ganarle.",
+      :hecho => proc { sw(85) || sw(4) } },
+    { :donde => "VivaGym, detrás de la Renfe",
+      :que   => "Gana a Edu y consigue la 1ª medalla.",
+      :pista => "Edu usa Pokémon de tipo Lucha. Los de tipo Volador, Psíquico y Hada le hacen daño.",
+      :hecho => proc { sw(4) } },
+    { :donde => "Casa de Charlie",
+      :que   => "Cuéntale a la gente lo de la medalla.",
+      :pista => "Están todos en el salón. Habla con Rober.",
+      :hecho => proc { sw(89) } },
+    { :donde => "La Manguilla",
+      :que   => "Busca a la banda que atacó a una señora.",
+      :pista => "Sal de casa de Charlie. Se los ha visto por La Manguilla.",
+      :hecho => proc { sw(90) } },
+    { :donde => "Extensión Manguilla",
+      :que   => "Derrota a Bilal, del Team Magreb.",
+      :pista => "Baja por el camino de abajo a la derecha de La Manguilla. Bilal está al fondo.",
+      :hecho => proc { sw(91) } },
+    { :donde => "Casa de Charlie",
+      :que   => "Gana a Reser, que guarda la sala de entrenamiento.",
+      :pista => "Está pasadas las máquinas del casino. Si no le ganas, no te dejan ir al segundo gimnasio.",
+      :hecho => proc { sw(93) } },
+    { :donde => "Gimnasio Dual",
+      :que   => "Gana a Javi y Geral y consigue la 2ª medalla.",
+      :pista => "Se va por la derecha de la calle entre La Plaza y Los Jardines. Es un combate doble: uno usa Agua y el otro, Fuego.",
+      :hecho => proc { sw(97) } },
+    { :donde => "Bosque de la Manguilla",
+      :que   => "Encuentra a Hita antes de que le pase algo.",
+      :pista => "Entra por el túnel de la Extensión Manguilla y sube hasta el claro.",
+      :hecho => proc { sw(102) } },
+    { :donde => "La Plaza",
+      :que   => "Habla con Javi y Geral.",
+      :pista => "Están en la parte de abajo de La Plaza.",
+      :hecho => proc { sw(103) } },
+    { :donde => "Lonja del Monasterio",
+      :que   => "Sube a San Lorenzo y busca a Hernán.",
+      :pista => "Ve detrás de la Renfe y sigue hacia arriba. Pasa la Casita del Príncipe y sube toda la cuesta.",
+      :hecho => proc { sw(104) } },
+    { :donde => "Lonja del Monasterio",
+      :que   => "Gana a los cuatro del botellón de Hernán.",
+      :pista => "Están al fondo a la derecha de la Lonja. Habla primero con Hernán. El olor a alcohol confunde a tus Pokémon.",
+      :hecho => proc { sw(106) } },
+    { :donde => "Calle del Gimnasio, San Lorenzo",
+      :que   => "Gana a Hernán y consigue la 3ª medalla.",
+      :pista => "Sube por Floridablanca, la Plaza de la Constitución y la Calle del Rey. Hernán usa Pokémon de tipo Volador.",
+      :hecho => proc { sw(6) } },
+    { :donde => "La Plaza",
+      :que   => "Vuelve con el grupo.",
+      :pista => "Están todos en La Plaza, en El Escorial.",
+      :hecho => proc { sw(125) } },
+    { :donde => "Callejón del BM",
+      :que   => "Recupera el balón en casa de Wael.",
+      :pista => "El callejón sale de la calle que hay junto a la Renfe. Mohsin te espera al lado de la escalera.",
+      :hecho => proc { sw(127) } },
+    { :donde => "Casa de Wael",
+      :que   => "Sal de ahí con el balón.",
+      :pista => "Baja al garaje y ve hacia la puerta. Cúrate antes, por si acaso.",
+      :hecho => proc { sw(131) } },
+    { :donde => "La Plaza",
+      :que   => "Vuelve a La Plaza con el balón.",
+      :pista => "Charlie te está esperando.",
+      :hecho => proc { sw(139) } },
+    { :donde => "Feria medieval",
+      :que   => "Pásalo bien: prueba 3 actividades de la feria.",
+      :pista => "Hay puestos en La Plaza, en Los Jardines y en la calle que los une.",
+      :progreso => proc { [EscorialMisiones.juegos_feria, 3] },
+      :hecho => proc { sw(141) || sw(142) } },
+    { :donde => "La Plaza",
+      :que   => "Vuelve a La Plaza, que hay gente nueva.",
+      :pista => "Jorge y Duna están por allí.",
+      :hecho => proc { sw(142) } },
+    { :donde => "Estudio de tatuajes, Calle del Rey",
+      :que   => "Gana a Duna y consigue la 4ª medalla.",
+      :pista => "Vacía los canales con los depósitos de tinta. El orden es morado, rosa, morado y azul. Duna usa Pokémon de tipo Siniestro.",
+      :hecho => proc { sw(7) } },
+    { :donde => "Calle del Rey",
+      :que   => "Sal del estudio de tatuajes.",
+      :pista => "El profesor Pedro quiere contarte algo.",
+      :hecho => proc { sw(148) } },
+    { :donde => "Casita del Príncipe",
+      :que   => "Investiga al Pokémon alfa que ha visto Pedro.",
+      :pista => "Está bajando la Cuesta de San Lorenzo. Mira en la entrada de la Casita.",
+      :hecho => proc { sw(149) } },
+    { :donde => "Jardín de los Estufines",
+      :que   => "Sigue a los del Team Friki y encuentra al alfa.",
+      :pista => "Cruza la Casita por dentro y sal por la puerta de atrás. Son varios combates seguidos: cúrate antes.",
+      :hecho => proc { sw(152) } },
+    { :donde => "Biblioteca de La Plaza",
+      :que   => "Libera la biblioteca del Team Magreb.",
+      :pista => "Gana a Adil, que tapa la puerta. Dentro hay tres combates por planta. Lleva antídotos para la última.",
+      :progreso => proc { [[166, 167, 168].count { |n| EscorialMisiones.sw(n) }, 3] },
+      :hecho => proc { sw(163) } },
+    { :donde => "Biblioteca de La Plaza",
+      :que   => "Descubre qué buscaba el Team Magreb.",
+      :pista => "Habla con las bibliotecarias en la planta baja.",
+      :hecho => proc { sw(174) } },
+    { :donde => "Casa de Jorge",
+      :que   => "Busca al líder del 5º gimnasio.",
+      :pista => "Sal por la izquierda de la Plaza del Ayuntamiento y sigue recto. Es la casa grande de tejado naranja.",
+      :hecho => proc { sw(175) } },
+    { :donde => "El Corte Inglés y Pueblo del Canal",
+      :que   => "Ve con Edu al rodaje de Jorge.",
+      :pista => "Baja desde San Lorenzo a El Corte Inglés. Luego cruza el puente del canal.",
+      :hecho => proc { sw(177) } },
+    { :donde => "Pueblo en ruinas",
+      :que   => "Vigila mientras graban el corto.",
+      :pista => "Si dices la verdad a la policía, no hay combates. Pero entonces Jorge será más difícil.",
+      :hecho => proc { sw(179) } },
+    { :donde => "Casa de Jorge",
+      :que   => "Vuelve a casa de Jorge.",
+      :pista => "Te espera en la puerta. Puede que haya policías por el camino.",
+      :hecho => proc { sw(182) } },
+    { :donde => "Casa de Jorge",
+      :que   => "Gana a Jorge y consigue la 5ª medalla.",
+      :pista => "Baja al sótano y gana a los tres del plató para apagar las barreras. Jorge usa Eléctrico: el Tierra va de lujo.",
+      :progreso => proc { [[183, 184, 185].count { |n| EscorialMisiones.sw(n) }, 3] },
+      :hecho => proc { sw(8) } },
+    { :donde => "Casa de Charlie",
+      :que   => "Ve a ver a Rober, que tiene algo para ti.",
+      :pista => "Está en el salón de casa de Charlie.",
+      :hecho => proc { sw(187) } },
+    { :donde => "La Plaza",
+      :que   => "Gana a Mister.",
+      :pista => "Ojo con su Dugtrio, que sale el último. Su tormenta de arena envenena y paraliza.",
+      :hecho => proc { sw(188) } },
+    { :donde => "Anfiteatro de La Manguilla",
+      :que   => "Encuentra al segundo Pokémon alfa.",
+      :pista => "Se va por el Camino Entrevías, abajo a la derecha de La Manguilla. Son tres combates seguidos sin curarte.",
+      :hecho => proc { sw(193) } },
+    { :donde => "Cima de Abantos",
+      :que   => "Averigua cómo bajar al pueblo.",
+      :pista => "Habla con el anciano y sal de la caseta.",
+      :hecho => proc { sw(196) } },
+    { :donde => "El Corte Inglés",
+      :que   => "Es tu primer día de curro. No llegues tarde.",
+      :pista => "Baja por el Sendero, el Collado y los Prados. Entra en la Cueva del Arroyo y sube por la cuerda. Cruza el Huerto y las Faldas y ve a El Corte Inglés.",
+      :hecho => proc { sw(197) } },
+    { :donde => "El Corte Inglés",
+      :que   => "Averigua dónde se mete Mohsin.",
+      :pista => "Pregunta a las dependientas planta por planta, empezando por la baja.",
+      :progreso => proc { [[198, 199, 200, 130].count { |n| EscorialMisiones.sw(n) }, 4] },
+      :hecho => proc { sw(130) } },
+    { :donde => "Sótano de El Corte Inglés",
+      :que   => "Gana a Mohsin y consigue la 6ª medalla.",
+      :pista => "Baja en el ascensor. Mohsin usa Hielo: Fuego, Lucha, Roca y Acero le hacen daño.",
+      :hecho => proc { sw(9) } },
+    { :donde => "El Corte Inglés",
+      :que   => "Termina tu jornada.",
+      :pista => "La encargada te espera en la planta baja.",
+      :hecho => proc { sw(202) } },
+    { :donde => "Catacumbas del Monasterio",
+      :que   => "Gana a Rober y consigue la 7ª medalla.",
+      :pista => "Entra por la puerta de la Lonja y habla con el guía. Abajo, enciende los dos candelabros. Rober usa Acero.",
+      :progreso => proc { [[203, 204].count { |n| EscorialMisiones.sw(n) }, 2] },
+      :hecho => proc { sw(10) } },
+    { :donde => "Bajada de San Lorenzo",
+      :que   => "Gana las tres fichas del reto.",
+      :pista => "El casino es el edificio negro y rojo de la Bajada de San Lorenzo. Habla con Cachundra y gana en la ruleta, en las cartas y en las tragaperras.",
+      :progreso => proc { [[205, 206, 207].count { |n| EscorialMisiones.sw(n) }, 3] },
+      :hecho => proc { sw(209) } },
+    { :donde => "Sala VIP del casino",
+      :que   => "Gana a Cachundra.",
+      :pista => "Está detrás de la puerta de las tres fichas. Sus Pokémon son muy fuertes, pero todos tienen algún fallo.",
+      :hecho => proc { sw(210) } }
+  ]
+
+  SECUNDARIAS = [
+    { :nombre => "El reto de Raúl",
+      :donde  => "Extensión Manguilla",
+      :premio => "Una carga más del Curaportátil",
+      :sale   => proc { sw(91) },
+      :paso   => proc { "Gana a Raúl. Lleva el equipo al nivel 30." },
+      :hecha  => proc { auto(86, 16, "A") } },
+    { :nombre => "El ladrón de la despensa",
+      :donde  => "Colindante Jardines",
+      :premio => "10 Veloz Ball",
+      :sale   => proc { sw(83) },
+      :empezada => proc { sw(111) },
+      :paso   => proc {
+        next "Cuéntale al señor lo que has visto." if sw(112)
+        next "Sube al desván, a ver quién roba." if sw(111)
+        next "Habla con el señor de la despensa."
+      },
+      :hecha  => proc { sw(113) } },
+    { :nombre => "Billete de revisor perdido",
+      :donde  => "RENFE",
+      :premio => "2 Superpociones y 3 Super Ball",
+      :sale   => proc { sw(83) },
+      :empezada => proc { objeto?(:BILLETE) },
+      :paso   => proc {
+        next "Devuélvele el billete al revisor." if objeto?(:BILLETE)
+        next "Busca el billete por detrás de la estación."
+      },
+      :hecha  => proc { auto(84, 9, "A") } },
+    { :nombre => "Un kebab para un caballero",
+      :donde  => "La Manguilla",
+      :premio => "MT21 Brillo Mágico",
+      :sale   => proc { sw(83) },
+      :empezada => proc { auto(32, 1, "B") || objeto?(:KEBAB) },
+      :paso   => proc {
+        next "Mister pasa de ti. Insiste hasta que quiera combatir." if !auto(32, 1, "B")
+        next "Llévale el kebab a Mister." if objeto?(:KEBAB)
+        next "Compra un kebab en La Plaza."
+      },
+      :hecha  => proc { auto(32, 1, "C") } },
+    { :nombre => "El concurso del payaso",
+      :donde  => "Calle Plaza - Jardines",
+      :premio => "Una piedra evolutiva a elegir",
+      :sale   => proc { sw(83) },
+      :paso   => proc { "Acierta sus tres preguntas. Vive en la casa rosa." },
+      :hecha  => proc { sw(114) } },
+    { :nombre => "Paqui busca un Budew",
+      :donde  => "La Plaza",
+      :premio => "Un Farfetch'd llamado Puerro",
+      :sale   => proc { sw(83) },
+      :empezada => proc { en_equipo?(:BUDEW) },
+      :paso   => proc {
+        next "Enséñale tu Budew a Paqui." if en_equipo?(:BUDEW)
+        next "Hay Budew en la hierba de Los Jardines." if medallas < 2
+        next "Ya no quedan en Los Jardines. Prueba en el Pantano del Safari (4ª generación, Común)."
+      },
+      :hecha  => proc { auto(48, 53, "A") } },
+    { :nombre => "El Sentret fugado",
+      :donde  => "Los Jardines, en la feria",
+      :premio => "Cascabel Alivio",
+      :sale   => proc { auto(230, 231, "A") || (sw(139) && !sw(7)) },
+      :empezada => proc { sw(144) },
+      :paso   => proc {
+        next "Llévaselo a su dueña." if sw(145)
+        next "Arrincónalo cerca del pozo de piedra." if sw(144)
+        next "Habla con la chica que ha perdido a su Sentret."
+      },
+      :hecha  => proc { auto(230, 231, "A") } }
+  ]
+
+  #-----------------------------------------------------------------------------
+  # Consultas
+  #-----------------------------------------------------------------------------
+  def juegos_feria
+    return 0 if !defined?(EscorialFeria) || !EscorialFeria.respond_to?(:hechas)
+    return [EscorialFeria.hechas.count { |c| !c.start_with?("premio_") }, 3].min
+  end
+
+  def cumple?(condicion)
+    return (condicion) ? module_eval_proc(condicion) == true : false
+  end
+
+  # Las condiciones se leen desde este módulo para poder usar los atajos
+  def module_eval_proc(p)
+    return EscorialMisiones.instance_exec(&p)
+  end
+
+  # Paso actual de la historia (nil si ya no queda nada hecho)
+  def paso_historia
+    return HISTORIA.find { |h| !cumple?(h[:hecho]) }
+  end
+
+  # [estado, misión]: :en_curso, :nueva, :hecha o :bloqueada, en ese orden
+  def secundarias
+    ret = []
+    SECUNDARIAS.each do |m|
+      if cumple?(m[:hecha])
+        ret.push([:hecha, m])
+      elsif m[:medallas] && medallas < m[:medallas]
+        ret.push([:bloqueada, m])
+      elsif m[:sale].nil? || cumple?(m[:sale])
+        ret.push([cumple?(m[:empezada]) ? :en_curso : :nueva, m])
+      end
+    end
+    orden = [:en_curso, :nueva, :bloqueada, :hecha]
+    return ret.each_with_index.sort_by { |e, i| [orden.index(e[0]), i] }.map { |e, _i| e }
+  end
+
+  # Pista del paso actual, en trozos de dos líneas como mucho
+  def trozos_pista
+    h = paso_historia
+    texto = (h) ? h[:pista] : "Por ahora no sé qué más decirte. Ya lo has hecho todo."
+    ret = []
+    _INTL(texto).split(/(?<=[.!?]) /).each do |frase|
+      if ret.last && ret.last.length + frase.length < 70
+        ret[-1] += " " + frase
+      else
+        ret.push(frase)
+      end
+    end
+    return ret
+  end
+
+  # Para que la diga cualquier personaje: EscorialMisiones.pista("Nombre")
+  def pista(nombre = nil)
+    NameBox.load(nombre) if nombre
+    trozos_pista.each { |t| pbMessage(t) }
+    NameBox.dispose if nombre
+  end
+end

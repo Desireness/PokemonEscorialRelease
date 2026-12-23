@@ -411,6 +411,7 @@ Name = Amante Vtubers
 Gender = Male
 BaseMoney = 100
 BattleBGM = TemaMister
+Flags = ReserveLastPokemon
 #-------------------
 #-------------------------------
 [SEGARRO]
@@ -431,6 +432,8 @@ BattleBGM = TemaChar
 Name = Esquizofrénico
 BaseMoney = 100
 BattleBGM = TemaMoshin
+SkillLevel = 100
+Flags = ReserveLastPokemon
 #-------------------
 #-------------------------------
 [HACKER]
@@ -565,3 +568,81 @@ BattleBGM = TemaJavi
 Name = Morazo
 Gender = Male
 BaseMoney = 60
+BattleBGM = TemaAlaa
+#-------------------------------
+[LEADER_DUNA]
+Name = Líder
+Gender = Female
+BaseMoney = 100
+BattleBGM = TemaDuna
+SkillLevel = 100
+Flags = ReserveLastPokemon
+#-------------------------------
+[ESBIRROFRIKI]
+Name = Esbirro Friki
+Gender = Male
+BaseMoney = 48
+#-------------------------------
+[ESBIRROFRIKI2]
+Name = Esbirro Friki
+Gender = Male
+BaseMoney = 48
+#-------------------------------
+[HITA]
+Name = Recluta Friki
+Gender = Male
+BaseMoney = 70
+SkillLevel = 80
+#-------------------------------
+[RECLUTAMAGREB2]
+Name = Recluta Magrebí
+Gender = Male
+BaseMoney = 32
+BattleBGM = TemaTeamMagreb
+#-------------------------------
+[RECLUTAMAGREBF]
+Name = Recluta Magrebí
+Gender = Female
+BaseMoney = 32
+BattleBGM = TemaTeamMagreb
+#-------------------------------
+[OSAMA]
+Name = Admin
+Gender = Male
+BaseMoney = 100
+SkillLevel = 80
+BattleBGM = TemaTeamMagreb
+#-------------------------------
+[POLICIA]
+Name = Policía
+Gender = Male
+BaseMoney = 40
+SkillLevel = 60
+#-------------------------------
+[LEADER_JORGE]
+Name = Líder
+Gender = Male
+BaseMoney = 100
+BattleBGM = TemaJorge
+SkillLevel = 100
+Flags = ReserveLastPokemon
+#-------------------------------
+[CAMARA]
+Name = Cámara
+Gender = Male
+BaseMoney = 50
+SkillLevel = 60
+#-------------------------------
+[LEADER_ROBER]
+Name = Líder
+Gender = Male
+BaseMoney = 100
+SkillLevel = 100
+Flags = ReserveLastPokemon
+#-------------------------------
+[LEADER_CACHUNDRA]
+Name = Líder
+Gender = Male
+BaseMoney = 100
+SkillLevel = 100
+Flags = ReserveLastPokemon

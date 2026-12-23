@@ -2,7 +2,7 @@
 # Gacha (plugin propio para Essentials v21.1)
 #
 # Uso desde un evento (comando Script):
-#   Gacha.pull                -> tirada con ficha normal
+#   Gacha.pull                -> tirada con fichas normales (cuesta COSTE)
 #   Gacha.pull(true)          -> tirada con ficha dorada (rara o epica seguro)
 #   Gacha.pull(true, true)    -> tirada dorada GRATIS (regalo de un personaje).
 #                                Devuelve true si el premio se entrego.
@@ -16,6 +16,8 @@ end
 module Gacha
   TOKEN      = :FICHA
   TOKEN_ORO  = :FICHA_ORO
+  COSTE      = 10   # fichas normales que cuesta cada tirada
+  COSTE_ORO  = 1    # fichas doradas que cuesta cada tirada
   PITY_LIMIT = 30   # a la tirada 30 sin premio raro o epico, la siguiente es epica
 
   # Probabilidades de cada rareza (son pesos, no hace falta que sumen 100)
@@ -126,12 +128,17 @@ module Gacha
   # gratis = true  -> no gasta ficha (regalo de un personaje)
   def self.pull(oro = false, gratis = false)
     ficha = oro ? TOKEN_ORO : TOKEN
+    coste = oro ? COSTE_ORO : COSTE
     if !gratis
-      if !$bag.has?(ficha)
-        pbMessage(_INTL("No tienes esa ficha."))
+      if !$bag.has?(ficha, coste)
+        if oro
+          pbMessage(_INTL("No tienes ninguna ficha dorada."))
+        else
+          pbMessage(_INTL("Cada tirada cuesta {1} fichas. Tienes {2}.", coste, $bag.quantity(ficha)))
+        end
         return false
       end
-      $bag.remove(ficha)
+      $bag.remove(ficha, coste)
     end
     $PokemonGlobal.gacha_pity = ($PokemonGlobal.gacha_pity || 0) + 1
     if $PokemonGlobal.gacha_pity >= PITY_LIMIT
@@ -148,8 +155,8 @@ module Gacha
       $PokemonGlobal.gacha_pity = 0 if tier != :comun
       return true
     end
-    # Si el premio no cabia (mochila o PC llenos): se devuelve la ficha
-    $bag.add(ficha) if !gratis
+    # Si el premio no cabia (mochila o PC llenos): se devuelven las fichas
+    $bag.add(ficha, coste) if !gratis
     $PokemonGlobal.gacha_pity -= 1
     return false
   end

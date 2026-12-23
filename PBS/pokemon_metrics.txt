@@ -7475,3 +7475,9 @@ BackSprite = 0,0
 FrontSprite = 0,26
 ShadowX = 0
 ShadowSize = 3
+#-------------------------------
+[ARCAHELL]
+BackSprite = 0,0
+FrontSprite = 0,25
+ShadowX = 0
+ShadowSize = 3

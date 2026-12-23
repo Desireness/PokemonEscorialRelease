@@ -26443,3 +26443,27 @@ Category = Peluda
 Pokedex = Vive escondido en los bosques que rodean El Escorial. Su pelaje desprende una escoria tan pegajosa que nadie se atreve a acercarse.
 Generation = 9
 #-------------------------------
+[ARCAHELL]
+Name = Arcahell
+Types = FIRE,DARK
+BaseStats = 100,120,85,95,100,85
+GenderRatio = Genderless
+GrowthRate = Slow
+BaseExp = 220
+EVs = ATTACK,3
+CatchRate = 3
+Happiness = 0
+Abilities = INTIMIDATE
+HiddenAbilities = INTIMIDATE
+Moves = 1,EMBER,1,LEER,1,HOWL,1,BITE,10,ROAR,16,FIREFANG,22,SCARYFACE,28,FLAMEWHEEL,33,FLAMETHROWER,36,SUCKERPUNCH,39,CRUNCH,42,EXTREMESPEED,50,FOULPLAY,56,FLAREBLITZ
+TutorMoves = BODYSLAM,CRUNCH,DARKPULSE,FACADE,FIREBLAST,FLAMETHROWER,FLAREBLITZ,FOULPLAY,HEATWAVE,PROTECT,REST,SLEEPTALK,SNARL,SUBSTITUTE,SUNNYDAY,THUNDERFANG,WILLOWISP
+EggGroups = Undiscovered
+HatchSteps = 10240
+Height = 3.2
+Weight = 255.0
+Color = Black
+Shape = Quadruped
+Category = Alfa
+Pokedex = Un ejemplar enorme y violento visto en los jardines de la Casita del Príncipe. Su olfato es tan fino que huye de los malos olores.
+Generation = 9
+#-------------------------------

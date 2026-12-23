@@ -1206,3 +1206,238 @@ SnapEdges = true
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
+[229]   # La Plaza (feria medieval)
+Name = La Plaza
+Outdoor = true
+SnapEdges = true
+ShowArea = true
+LocationSign = Pt town
+BattleBack = city
+#-------------------------------
+[230]   # Los Jardines (feria medieval)
+Name = Los Jardines
+Outdoor = true
+SnapEdges = true
+ShowArea = true
+LocationSign = Pt park
+BattleBack = field
+#-------------------------------
+[231]   # Calle Plaza - Jardines (feria medieval)
+Name = Calle Plaza - Jardines
+Outdoor = true
+SnapEdges = true
+ShowArea = true
+LocationSign = Pt town
+BattleBack = city
+#-------------------------------
+[232]   # Estudio de tatuajes - Tienda
+Name = Estudio de tatuajes
+Outdoor = false
+SnapEdges = true
+ShowArea = true
+BattleBack = indoor3
+#-------------------------------
+[233]   # Estudio de tatuajes - Sala de la tinta (azul vacío)
+Name = Estudio de tatuajes
+Outdoor = false
+SnapEdges = true
+ShowArea = false
+BattleBack = indoor3
+#-------------------------------
+[234]   # Estudio de tatuajes - Sala de la tinta (rosa vacío)
+Name = Estudio de tatuajes
+Outdoor = false
+SnapEdges = true
+ShowArea = false
+BattleBack = indoor3
+#-------------------------------
+[235]   # Estudio de tatuajes - Sala de la tinta (morado vacío)
+Name = Estudio de tatuajes
+Outdoor = false
+SnapEdges = true
+ShowArea = false
+BattleBack = indoor3
+#-------------------------------
+[236]   # Estudio de tatuajes - Sala de Duna
+Name = Estudio de tatuajes
+Outdoor = false
+SnapEdges = true
+ShowArea = false
+BattleBack = indoor3
+#-------------------------------
+[237]   # Pueblo del Canal
+Name = Pueblo del Canal
+Outdoor = true
+SnapEdges = true
+ShowArea = true
+BattleBack = city
+#-------------------------------
+[238]   # Pueblo en ruinas
+Name = Pueblo en ruinas
+Outdoor = true
+SnapEdges = true
+ShowArea = true
+BattleBack = field
+#-------------------------------
+[239]   # Calle del Olmo
+Name = Calle del Olmo
+Outdoor = true
+SnapEdges = true
+ShowArea = true
+BattleBack = city
+#-------------------------------
+[240]   # Barrio del Olmo
+Name = Barrio del Olmo
+Outdoor = true
+SnapEdges = true
+ShowArea = true
+BattleBack = city
+#-------------------------------
+[241]   # Centro Pokémon San Lorenzo
+Name = Centro Pokémon de San Lorenzo
+ShowArea = false
+#-------------------------------
+[242]   # Safari: Nieve
+Name = Safari: Nieve
+Outdoor = true
+SnapEdges = true
+ShowArea = true
+BattleBack = snow
+#-------------------------------
+[243]   # Safari: Ruinas
+Name = Safari: Ruinas
+Outdoor = true
+SnapEdges = true
+ShowArea = true
+BattleBack = sand
+#-------------------------------
+[244]   # Safari: Pantano
+Name = Safari: Pantano
+Outdoor = true
+SnapEdges = true
+ShowArea = true
+BattleBack = forest
+#-------------------------------
+[245]   # Safari: Volcán
+Name = Safari: Volcán
+Outdoor = true
+SnapEdges = true
+ShowArea = true
+BattleBack = rocky
+#-------------------------------
+[246]   # La Plaza (tomada) - copia de La Plaza con el Team Magreb
+Name = La Plaza
+Outdoor = true
+SnapEdges = true
+ShowArea = true
+LocationSign = Pt town
+BattleBack = city
+#-------------------------------
+[247]   # Casa de Jorge
+Name = Casa de Jorge
+Outdoor = false
+SnapEdges = true
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[248]   # Plató de Jorge
+Name = Casa de Jorge
+Outdoor = false
+SnapEdges = true
+ShowArea = false
+BattleBack = indoor3
+#-------------------------------
+[249]   # Anfiteatro de La Manguilla
+Name = Anfiteatro de La Manguilla
+Outdoor = true
+SnapEdges = true
+ShowArea = true
+LocationSign = Pt park
+BattleBack = field
+#-------------------------------
+[250]   # Cima de Abantos
+Name = Cima de Abantos
+Outdoor = true
+SnapEdges = true
+ShowArea = true
+Weather = Snow,60
+BattleBack = snow
+#-------------------------------
+[251]   # Caseta del anciano
+Name = Caseta del anciano
+Outdoor = false
+SnapEdges = true
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[252]   # Safari - Iniciales
+Name = Safari - Iniciales
+Outdoor = true
+SnapEdges = true
+ShowArea = true
+BattleBack = field
+#-------------------------------
+[253]   # Ladera de Abantos
+Name = Ladera de Abantos
+Outdoor = true
+SnapEdges = true
+ShowArea = true
+Weather = Snow,100
+BattleBack = snow
+#-------------------------------
+[254]   # Cueva de la Ladera
+Name = Cueva de la Ladera
+Outdoor = false
+SnapEdges = true
+ShowArea = true
+BattleBack = cave1
+#-------------------------------
+[255]   # Entrada del Monasterio
+Name = Monasterio
+Outdoor = false
+SnapEdges = true
+ShowArea = true
+BattleBack = indoor1
+#-------------------------------
+[256]   # Patio de los Reyes
+Name = Patio de los Reyes
+Outdoor = true
+SnapEdges = true
+ShowArea = true
+BattleBack = city
+#-------------------------------
+[257]   # Catacumbas del Monasterio
+Name = Catacumbas
+Outdoor = false
+SnapEdges = true
+ShowArea = true
+BattleBack = indoor3
+#-------------------------------
+[258]   # Gimnasio de Rober
+Name = Panteón de Reyes
+Outdoor = false
+SnapEdges = true
+ShowArea = false
+BattleBack = indoor3
+#-------------------------------
+[259]   # Casino
+Name = Casino
+Outdoor = false
+SnapEdges = true
+ShowArea = true
+BattleBack = indoor1
+#-------------------------------
+[260]   # Gimnasio del casino
+Name = Casino: el reto
+Outdoor = false
+SnapEdges = true
+ShowArea = true
+BattleBack = indoor1
+#-------------------------------
+[261]   # Casino: sala VIP
+Name = Sala VIP
+Outdoor = false
+SnapEdges = true
+ShowArea = true
+BattleBack = indoor1
+#-------------------------------
