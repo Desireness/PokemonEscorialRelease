@@ -6,13 +6,17 @@
 #===============================================================================
 module EscorialAlfaAnfiteatro
   ESPECIE     = :RAPIDASH   # provisional, hasta tener el definitivo
+  FORMA       = 2           # Rapidash alfa (Fuego/Fantasma); sprite provisional
+  HABILIDAD   = :ALZAMIENTOESPECTRAL
   NIVEL       = 49
   BARRAS_VIDA = 2           # multiplica sus PS (1 = PS normales)
-  ATAQUES     = [:FLAREBLITZ, :HIGHHORSEPOWER, :MEGAHORN, :WILDCHARGE]
+  ATAQUES     = [:ESTAMPIDAFUNESTA, :FLAREBLITZ, :HIGHHORSEPOWER, :MEGAHORN]
 end
 
 def pbCombateAlfaAnfiteatro
   pkmn = Pokemon.new(EscorialAlfaAnfiteatro::ESPECIE, EscorialAlfaAnfiteatro::NIVEL)
+  pkmn.form_simple = EscorialAlfaAnfiteatro::FORMA
+  pkmn.ability = EscorialAlfaAnfiteatro::HABILIDAD
   GameData::Stat.each_main { |s| pkmn.iv[s.id] = Pokemon::IV_STAT_LIMIT }
   pkmn.shiny = false
   pkmn.forget_all_moves

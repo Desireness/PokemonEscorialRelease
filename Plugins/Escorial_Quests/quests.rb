@@ -46,7 +46,7 @@ module EscorialQuests
   end
 
   def yes?(who, text)
-    ask(who, text, [_INTL("Sí"), _INTL("No")], 1) == 0
+    ask(who, text, [_INTL("Sí"), _INTL("No")], 2) == 0
   end
 
   def refresh
@@ -245,7 +245,7 @@ module EscorialQuests
     say(n, _INTL("¡Bienvenido al taller! Desde que despertamos a Magearna, esto no para."))
     loop do
       c = ask(n, _INTL("¿Qué te trae por aquí?"),
-              [_INTL("Habilidad oculta"), _INTL("Megapiedras"), _INTL("Nada")], 2)
+              [_INTL("Habilidad oculta"), _INTL("Megapiedras"), _INTL("Nada")], 3)
       case c
       when 0 then habilidad_oculta(n)
       when 1

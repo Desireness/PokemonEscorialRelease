@@ -7301,3 +7301,86 @@ Price = 0
 FieldUse = Direct
 Flags = KeyItem
 Description = Aparato que localiza a los entrenadores derrotados que quieren revancha. Se recarga andando 100 pasos.
+#-------------------------------
+[TM101]
+Name = MT101
+NamePlural = MT101s
+Pocket = 4
+Price = 3000
+BPPrice = 32
+FieldUse = TM
+Flags = Fling_90
+Move = WAKEUPSLAP
+Description =
+#-------------------------------
+[TM102]
+Name = MT102
+NamePlural = MT102s
+Pocket = 4
+Price = 3000
+BPPrice = 32
+FieldUse = TM
+Flags = Fling_90
+Move = LIQUIDATION
+Description =
+#-------------------------------
+[TM103]
+Name = MT103
+NamePlural = MT103s
+Pocket = 4
+Price = 3000
+BPPrice = 32
+FieldUse = TM
+Flags = Fling_90
+Move = FAKEOUT
+Description =
+#-------------------------------
+[TM104]
+Name = MT104
+NamePlural = MT104s
+Pocket = 4
+Price = 3000
+BPPrice = 32
+FieldUse = TM
+Flags = Fling_90
+Move = WATERPLEDGE
+Description =
+#-------------------------------
+[TM105]
+Name = MT105
+NamePlural = MT105s
+Pocket = 4
+Price = 3000
+BPPrice = 32
+FieldUse = TM
+Flags = Fling_90
+Move = FIREPLEDGE
+Description =
+#-------------------------------
+[TM106]
+Name = MT106
+NamePlural = MT106s
+Pocket = 4
+Price = 3000
+BPPrice = 32
+FieldUse = TM
+Flags = Fling_90
+Move = GRASSPLEDGE
+Description =
+#-------------------------------
+[HUEVORARO]
+Name = Huevo raro
+NamePlural = Huevos raros
+Pocket = 8
+Price = 0
+Flags = KeyItem
+Description = Huevo de un Pokémon desconocido. Hay que llevárselo al profesor Pedro para que lo investigue.
+#-------------------------------
+[PIEDRAESCORIAL]
+Name = Piedra Escorial
+NamePlural = Piedras Escorial
+PortionName = Piedra Escorial
+Pocket = 1
+Price = 0
+FieldUse = OnPokemon
+Description = Granito del Monasterio. Hace que Sceptile, Infernape o Inteleon adopten su Forma Escorial.

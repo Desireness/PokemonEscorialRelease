@@ -3718,3 +3718,184 @@ Abilities = IMPULSOTOTODILE
 HiddenAbilities = WATERABSORB
 Pokedex = Un Scovillain criado junto a un Totodile muy especial. Cuando lo tiene cerca, su picante arde más que nunca.
 #-------------------------------
+[CONKELDURR,1]
+FormName = Forma Escorial
+Types = FIGHTING,GRASS
+BaseStats = 110,140,105,45,55,70
+Abilities = CHUTEDETREMBO
+HiddenAbilities = GUTS
+Moves = 1,PUNOTESTOSTERONA,1,POUND,1,LEER,1,LOWKICK,1,ROCKTHROW,12,FOCUSENERGY,16,BULKUP,20,ROCKSLIDE,24,SLAM,30,SCARYFACE,36,DYNAMICPUNCH,42,HAMMERARM,48,STONEEDGE,54,SUPERPOWER,60,FOCUSPUNCH
+Pokedex = Cambió sus pilares por mancuernas en el VivaGym. Cuando está al límite, saca fuerzas de donde no las hay.
+#-------------------------------
+[TALONFLAME,1]
+FormName = Forma Escorial
+Types = FLYING,ELECTRIC
+BaseStats = 78,95,71,126,60,69
+Abilities = ULTIMAPARADA
+HiddenAbilities = GALEWINGS
+Moves = 1,ALASDEJAGGER,0,BRAVEBIRD,1,FLAMECHARGE,1,FLAREBLITZ,1,FEINT,1,PECK,1,GROWL,1,QUICKATTACK,1,EMBER,15,FLAIL,22,ACROBATICS,29,AGILITY,38,AERIALACE,47,TAILWIND,56,STEELWING,65,ROOST,74,FLY,83,BRAVEBIRD
+Pokedex = Surca el cielo de San Lorenzo cargado de electricidad. No para hasta la última parada.
+#-------------------------------
+[DUGTRIO,2]
+FormName = Forma Escorial
+Types = GROUND,POISON
+BaseStats = 60,100,60,115,50,75
+Abilities = ESTADOPERNICIOSO
+HiddenAbilities = SANDFORCE
+Moves = 1,TRIPLEDOPAMINA,0,SANDTOMB,1,NIGHTSLASH,1,TRIATTACK,1,SANDATTACK,1,SCRATCH,1,GROWL,1,ASTONISH,12,MUDSLAP,16,BULLDOZE,20,SUCKERPUNCH,24,SLASH,30,SANDSTORM,36,DIG,42,EARTHPOWER,48,EARTHQUAKE,54,FISSURE
+Pokedex = Lleva tantas noches de fiesta que deja el suelo pringoso. La arena que levanta sienta mal a cualquiera, a él el primero.
+#-------------------------------
+[AGGRON,2]
+FormName = Forma Escorial
+Types = STEEL,ROCK
+BaseStats = 80,110,180,40,50,70
+Abilities = ALZAMIENTOBASTION
+HiddenAbilities = STURDY
+Moves = 1,EMBESTIDAREAL,1,TACKLE,1,HARDEN,1,METALCLAW,1,ROCKTOMB,12,ROAR,16,HEADBUTT,20,PROTECT,24,ROCKSLIDE,28,IRONHEAD,35,METALSOUND,40,TAKEDOWN,48,AUTOTOMIZE,56,IRONTAIL,64,IRONDEFENSE,72,HEAVYSLAM,80,DOUBLEEDGE,88,METALBURST
+Pokedex = Carga con una torre del Monasterio a la espalda. Su sola presencia agota a quien tiene delante.
+#-------------------------------
+[BELLIBOLT,1]
+FormName = Forma Escorial
+Types = ELECTRIC,POISON
+BaseStats = 109,64,91,45,110,83
+Abilities = HORADELDJ
+HiddenAbilities = STATIC
+Moves = 1,OCHOCEROOCHO,1,TACKLE,1,MUDSLAP,1,SLACKOFF,7,THUNDERSHOCK,11,WATERGUN,17,CHARGE,21,SPARK,24,MUDSHOT,25,FLAIL,32,DISCHARGE,36,WEATHERBALL,40,ELECTRICTERRAIN,45,SUCKERPUNCH,50,ZAPCANNON
+Pokedex = Su barriga es un ecualizador. Cuanto más ruido hace, más se viene arriba.
+#-------------------------------
+[BLAZIKEN,2]
+FormName = Forma Escorial
+Types = FIRE,DARK
+BaseStats = 80,125,70,95,90,70
+Abilities = CADENADEOPIUM
+HiddenAbilities = SPEEDBOOST
+Moves = 1,VENDAJEOSCURO,0,BLAZEKICK,-1,FLAMETHROWER,-1,FEATHERDANCE,-1,EMBER,-1,BLAZEKICK,1,CLOSECOMBAT,1,DOUBLEKICK,1,SCRATCH,1,GROWL,1,QUICKATTACK,9,FLAMECHARGE,12,DETECT,15,SANDATTACK,20,AERIALACE,25,SLASH,30,BOUNCE,35,FOCUSENERGY,42,BULKUP,49,REVERSAL,56,FLAREBLITZ,63,BRAVEBIRD
+Pokedex = Encadena a su rival con la mirada y no lo deja marchar. Contra los de su mismo género se crece.
+#-------------------------------
+[GOLEM,2]
+FormName = Forma Escorial
+Types = ROCK,FIRE
+BaseStats = 85,125,130,45,45,65
+Abilities = STRONGJAW
+HiddenAbilities = STURDY
+Moves = 1,MORDIDADEMUSLO,1,HEAVYSLAM,1,TACKLE,1,DEFENSECURL,1,ROCKPOLISH,4,SANDSTORM,10,ROLLOUT,12,HARDEN,16,ROCKTHROW,18,SMACKDOWN,22,BULLDOZE,24,SELFDESTRUCT,30,STEALTHROCK,34,ROCKBLAST,40,EARTHQUAKE,44,EXPLOSION,50,DOUBLEEDGE,54,STONEEDGE
+Pokedex = Tiene la mecha corta y la mandíbula muy fuerte. Los tipo Hada procuran no enseñar el muslo.
+#-------------------------------
+[TYPHLOSION,2]
+FormName = Forma Escorial
+Types = FIRE,ICE
+BaseStats = 78,70,78,100,119,89
+Abilities = LOTOAZUL
+HiddenAbilities = BLAZE
+Moves = 1,ERUPCIONCELESTE,1,ERUPTION,1,GYROBALL,1,TACKLE,1,LEER,1,SMOKESCREEN,1,EMBER,13,QUICKATTACK,20,FLAMEWHEEL,24,DEFENSECURL,31,SWIFT,35,FLAMECHARGE,43,LAVAPLUME,48,FLAMETHROWER,56,INFERNO,61,ROLLOUT,69,DOUBLEEDGE,74,BURNUP,74,OVERHEAT
+Pokedex = El fuego celeste de su lomo quema y congela a la vez. Cuanto más débil está, más violenta es su erupción.
+#-------------------------------
+[LIEPARD,1]
+FormName = Forma Escorial
+Types = DARK,POISON
+BaseStats = 70,95,60,110,88,65
+Abilities = TINTAALOCADA
+HiddenAbilities = PRANKSTER
+Moves = 1,GARRAFURTIVA,1,SCRATCH,1,GROWL,1,SANDATTACK,1,FAKEOUT,12,FURYSWIPES,16,TORMENT,23,ASSURANCE,28,HONECLAWS,34,SUCKERPUNCH,40,NASTYPLOT,46,NIGHTSLASH,52,PLAYROUGH
+Pokedex = Su cola es un pincel que nunca deja de gotear. La tinta le pone en éxtasis durante un rato.
+#-------------------------------
+[STARAPTOR,2]
+FormName = Forma Escorial
+Types = ICE,FLYING
+BaseStats = 85,120,80,100,45,65
+Abilities = MIGRACIONBAJOCERO
+HiddenAbilities = RECKLESS
+Moves = 1,AULLIDODELMORO,0,CLOSECOMBAT,1,TACKLE,1,GROWL,1,QUICKATTACK,1,WINGATTACK,13,DOUBLETEAM,18,ENDEAVOR,23,WHIRLWIND,28,AERIALACE,33,TAKEDOWN,41,AGILITY,49,BRAVEBIRD,57,FINALGAMBIT
+Pokedex = Se crio en una cámara de congelados. Sus alas enfrían todo lo que tocan.
+#-------------------------------
+[TOXTRICITY,2]
+FormName = Forma Escorial
+Types = ELECTRIC,DARK
+BaseStats = 75,114,75,90,80,70
+Abilities = ENTRADAFULMINANTE
+HiddenAbilities = TECHNICIAN
+Moves = 1,GUITARRAZOGUIONISTA,0,SPARK,1,EERIEIMPULSE,1,BELCH,1,TEARFULLOOK,1,NUZZLE,1,GROWL,1,FLAIL,1,ACID,1,THUNDERSHOCK,1,ACIDSPRAY,1,LEER,1,NOBLEROAR,4,CHARGE,8,SHOCKWAVE,12,SCARYFACE,16,TAUNT,20,VENOSHOCK,24,SCREECH,28,SWAGGER,32,TOXIC,36,DISCHARGE,40,POISONJAB,44,OVERDRIVE,48,BOOMBURST,52,SHIFTGEAR
+Pokedex = Una estrella que exige foco propio. Entra en escena con el escenario ya electrificado.
+#-------------------------------
+[MIMIKYU,2]
+FormName = Forma Escorial
+Types = GHOST,FAIRY
+BaseStats = 60,110,80,100,50,105
+Abilities = HILOSDELTITIRITERO
+HiddenAbilities = CURSEDBODY
+Moves = 1,HILOSDELAVERNO,1,WOODHAMMER,1,SPLASH,1,ASTONISH,1,SCRATCH,1,COPYCAT,6,SHADOWSNEAK,12,DOUBLETEAM,18,BABYDOLLEYES,24,MIMIC,30,HONECLAWS,36,SLASH,42,SHADOWCLAW,48,CHARM,54,PLAYROUGH,60,PAINSPLIT
+Pokedex = Ya no se molesta en disimular. Se mueve con unos hilos que le hacen tanto daño como a los demás.
+#-------------------------------
+[SPINDA,1]
+FormName = Forma Escorial
+Types = NORMAL,FIGHTING
+BaseStats = 75,95,65,70,60,65
+Abilities = ENTRADABORRACHO
+HiddenAbilities = TANGLEDFEET
+Moves = 1,PUNOLUDOPATA,1,TACKLE,5,COPYCAT,14,PSYBEAM,19,HYPNOSIS,23,BODYSLAM,28,SUCKERPUNCH,32,TEETERDANCE,37,UPROAR,41,PSYCHUP,46,DOUBLEEDGE,50,FLAIL,55,THRASH
+Pokedex = Lo sabe todo, pero nunca se tiene en pie. Nadie puede predecir la fuerza de sus puños, y él menos.
+#-------------------------------
+[URSARING,1]
+FormName = Forma Escorial
+Types = NORMAL,POISON
+BaseStats = 95,130,80,50,65,80
+Abilities = CONTACTOPELMAZO
+HiddenAbilities = GUTS
+Moves = 1,PUNOMALOLIENTE,1,FLING,1,BABYDOLLEYES,1,CHARM,1,COVET,1,SCRATCH,1,LEER,1,LICK,1,FAKETEARS,8,FURYSWIPES,13,PAYBACK,17,SWEETSCENT,22,SLASH,25,PLAYNICE,29,PLAYROUGH,35,SCARYFACE,41,REST,41,SNORE,48,HIGHHORSEPOWER,56,THRASH,64,HAMMERARM
+Pokedex = Va siempre de etiqueta, pero huele que tumba. Es tan pelmazo que duerme a quien se le acerca.
+#-------------------------------
+[SCEPTILE,2]
+FormName = Forma Escorial
+Types = GRASS,FIRE
+BaseStats = 70,85,65,120,105,85
+Abilities = CORTINADEHUMO
+HiddenAbilities = OVERGROW
+Moves = 1,CHUSTADECENIZA,0,LEAFBLADE,-1,FALSESWIPE,-1,ENERGYBALL,-1,LEAFBLADE,-1,SHEDTAIL,0,DUALCHOP,1,XSCISSOR,1,POUND,1,LEER,1,LEAFAGE,1,QUICKATTACK,5,MEGADRAIN,12,DETECT,15,QUICKGUARD,20,ASSURANCE,25,GIGADRAIN,30,SLAM,35,DOUBLETEAM,42,SCREECH,49,ENDEAVOR,56,LEAFSTORM
+Pokedex = La punta de su cola siempre está encendida. Vive rodeado de una nube de humo de la que nunca parece tener prisa por salir.
+Flags = cantMegaEvolve
+#-------------------------------
+[INFERNAPE,1]
+FormName = Forma Escorial
+Types = FIRE,STEEL
+BaseStats = 76,104,71,108,104,71
+Abilities = DERRAPEIGNEO
+HiddenAbilities = BLAZE
+Moves = 1,NAVAJAZOMAGREBI,0,CLOSECOMBAT,-1,SLACKOFF,-1,TAUNT,1,MACHPUNCH,1,NASTYPLOT,1,FACADE,1,FLAMETHROWER,1,SCRATCH,1,LEER,1,EMBER,12,POWERUPPUNCH,16,FURYSWIPES,19,FLAMEWHEEL,26,FEINT,29,TORMENT,29,UTURN,42,FIRESPIN,47,FLAREBLITZ,52,ACROBATICS,58,CALMMIND,65,RAGINGFURY
+Pokedex = Va en bici a todas partes y deja un rastro de fuego al derrapar. Conviene vigilar los bolsillos.
+#-------------------------------
+[INTELEON,1]
+FormName = Forma Escorial
+Types = WATER,FLYING
+BaseStats = 70,85,65,120,125,65
+Abilities = AVIADORPRECISO
+HiddenAbilities = TORRENT
+Moves = 1,ASCENSOGULFSTREAM,0,SNIPESHOT,1,ACROBATICS,1,POUND,1,GROWL,1,WATERGUN,1,BIND,12,WATERPULSE,19,TEARFULLOOK,24,SUCKERPUNCH,30,UTURN,38,LIQUIDATION,46,SOAK,54,RAINDANCE,62,HYDROPUMP
+Pokedex = Un aviador que nunca falla un aterrizaje. Calcula cada disparo antes de despegar.
+#-------------------------------
+[RAPIDASH,2]
+FormName = Alfa
+Types = FIRE,GHOST
+BaseStats = 75,115,80,110,85,95
+Abilities = ALZAMIENTOESPECTRAL
+HiddenAbilities = FLASHFIRE
+Moves = 1,ESTAMPIDAFUNESTA,1,SMARTSTRIKE,1,MEGAHORN,1,POISONJAB,1,TACKLE,1,QUICKATTACK,1,GROWL,1,TAILWHIP,1,EMBER,15,FLAMECHARGE,20,AGILITY,25,FLAMEWHEEL,30,STOMP,35,FIRESPIN,43,TAKEDOWN,49,INFERNO,56,FIREBLAST,63,FLAREBLITZ
+Pokedex = Un ejemplar enorme envuelto en niebla. Dicen que quien oye su galope de noche olvida cómo defenderse.
+#-------------------------------
+[FURRET,1]
+FormName = Alfa
+Types = NORMAL,DARK
+BaseStats = 100,105,80,115,60,75
+Abilities = HURTOESPECIALIZADO
+HiddenAbilities = FRISK
+Moves = 1,LATIGAZOSALVAJE,0,AGILITY,1,COIL,1,SCRATCH,1,GROWL,1,DEFENSECURL,1,QUICKATTACK,13,FURYSWIPES,17,HELPINGHAND,21,FOLLOWME,28,SLAM,32,REST,36,SUCKERPUNCH,42,AMNESIA,46,BATONPASS,50,REVERSAL,56,HYPERVOICE
+Pokedex = Un ejemplar enorme con las manos muy largas. Ninguna mochila está a salvo si anda cerca.
+#-------------------------------
+[CERULEDGE,1]
+FormName = Alfa
+Types = GHOST,STEEL
+BaseStats = 90,130,95,85,60,100
+Abilities = CAMINANTEDELOSARIO
+HiddenAbilities = WEAKARMOR
+Moves = 1,LANZADELOSARIO,0,NIGHTSLASH,-1,SOLARBLADE,-1,QUICKGUARD,-1,SHADOWSNEAK,-1,SHADOWCLAW,1,EMBER,1,LEER,1,ASTONISH,8,CLEARSMOG,12,FIRESPIN,16,WILLOWISP,20,NIGHTSHADE,24,FLAMECHARGE,28,INCINERATE,32,LAVAPLUME,37,SWORDSDANCE,42,ALLYSWITCH,48,BITTERBLADE,56,PSYCHOCUT,62,FLAREBLITZ
+Pokedex = Un ejemplar enorme que ronda los osarios cubierto de huesos. Solo suelta su lanza cuando ya no le queda nada más.
+#-------------------------------

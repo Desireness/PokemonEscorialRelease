@@ -9894,3 +9894,313 @@ Flags = Contact,CanProtect,CanMirrorMove
 EffectChance = 60
 Description = Embiste al objetivo cubierto de escoria peluda. Puede hacerlo retroceder.
 #-------------------------------
+#-------------------------------
+[PUNOTESTOSTERONA]
+Name = Puño Testosterona
+Type = FIGHTING
+Category = Physical
+Power = 40
+Accuracy = 100
+TotalPP = 20
+Target = NearOther
+FunctionCode = EscorialTestosterona
+Flags = Contact,CanProtect,CanMirrorMove,Punching
+EffectChance = 100
+Description = Puñetazo hasta arriba de hormonas. Sube el Ataque del usuario y baja el del rival.
+#-------------------------------
+[ALASDEJAGGER]
+Name = Alas de Jagger
+Type = FLYING
+Category = Physical
+Power = 20
+Accuracy = 90
+TotalPP = 10
+Target = NearOther
+FunctionCode = HitThreeTimesPowersUpWithEachHit
+Flags = Contact,CanProtect,CanMirrorMove
+Description = Tres aletazos seguidos, cada uno más fuerte que el anterior.
+#-------------------------------
+[MORDIDADEMUSLO]
+Name = Mordida de Muslo
+Type = ROCK
+Category = Physical
+Power = 100
+Accuracy = 100
+TotalPP = 10
+Target = NearOther
+FunctionCode = EscorialMordidaMuslo
+Flags = Contact,CanProtect,CanMirrorMove,Biting
+Description = Muerde el muslo del rival. Si es de tipo Hada, la potencia se duplica.
+#-------------------------------
+[TRIPLEDOPAMINA]
+Name = Triple Dopamina
+Type = NORMAL
+Category = Physical
+Power = 90
+Accuracy = 100
+TotalPP = 10
+Target = NearOther
+FunctionCode = EscorialTripleDopamina
+Flags = Contact,CanProtect,CanMirrorMove
+Description = Hace un 50% más de daño si el objetivo está quemado, paralizado o envenenado.
+#-------------------------------
+[GARRAFURTIVA]
+Name = Garra Furtiva
+Type = DARK
+Category = Physical
+Power = 70
+Accuracy = 100
+TotalPP = 15
+Target = NearOther
+FunctionCode = EscorialGarraFurtiva
+Flags = Contact,CanProtect,CanMirrorMove
+EffectChance = 100
+Description = Le roba el objeto al rival, si el usuario no lleva ninguno, y le baja la Velocidad.
+#-------------------------------
+[GUITARRAZOGUIONISTA]
+Name = Guitarrazo Guionista
+Type = ELECTRIC
+Category = Physical
+Power = 80
+Accuracy = 100
+TotalPP = 10
+Target = NearOther
+FunctionCode = EscorialGuitarrazo
+Flags = Contact,CanProtect,CanMirrorMove,HighCriticalHitRate
+Description = Suele asestar golpes críticos. Si debilita al objetivo, sube el Ataque del usuario.
+#-------------------------------
+[AULLIDODELMORO]
+Name = Aullido del moro
+Type = NORMAL
+Category = Status
+Accuracy = 0
+TotalPP = 10
+Target = User
+FunctionCode = EscorialAullido
+Flags = Sound
+Description = ¡Lalalalal! Sube mucho tres características al azar y baja las otras dos.
+#-------------------------------
+[EMBESTIDAREAL]
+Name = Embestida Real
+Type = STEEL
+Category = Physical
+Power = 60
+Accuracy = 100
+TotalPP = 15
+Target = NearOther
+FunctionCode = LowerTargetAttack1
+Flags = Contact,CanProtect,CanMirrorMove
+EffectChance = 100
+Description = Carga con toda la majestad del Monasterio. Baja el Ataque del objetivo.
+#-------------------------------
+[PUNOLUDOPATA]
+Name = Puño Ludópata
+Type = FIGHTING
+Category = Physical
+Power = 1
+Accuracy = 100
+TotalPP = 10
+Target = NearOther
+FunctionCode = EscorialLudopata
+Flags = Contact,CanProtect,CanMirrorMove,Punching
+Description = La potencia sale al azar, entre 10 y 250. ¡Hagan juego!
+#-------------------------------
+[HILOSDELAVERNO]
+Name = Hilos del Averno
+Type = GHOST
+Category = Physical
+Power = 110
+Accuracy = 100
+TotalPP = 5
+Target = NearOther
+FunctionCode = EscorialHilosAverno
+Flags = Contact,CanProtect,CanMirrorMove
+Description = Hilos infernales que también dañan al usuario. No se puede usar dos veces seguidas.
+#-------------------------------
+[PUNOMALOLIENTE]
+Name = Puño Maloliente
+Type = POISON
+Category = Physical
+Power = 60
+Accuracy = 100
+TotalPP = 15
+Target = NearOther
+FunctionCode = ConfuseTarget
+Flags = Contact,CanProtect,CanMirrorMove,Punching
+EffectChance = 60
+Description = Un puñetazo que huele tan mal que puede confundir al objetivo.
+#-------------------------------
+[GUANTAZO]
+Name = Guantazo
+Type = DARK
+Category = Physical
+Power = 80
+Accuracy = 100
+TotalPP = 15
+Target = NearOther
+FunctionCode = None
+Flags = Contact,CanProtect,CanMirrorMove,HighCriticalHitRate
+Description = Un guantazo a mano abierta. Suele asestar golpes críticos.
+#-------------------------------
+[PANTALLAZOAZUL]
+Name = Pantallazo Azul
+Type = WATER
+Category = Special
+Power = 90
+Accuracy = 100
+TotalPP = 10
+Target = NearOther
+FunctionCode = FlinchTarget
+Flags = CanProtect,CanMirrorMove
+EffectChance = 20
+Description = Una ola de error crítico que puede dejar colgado al objetivo.
+#-------------------------------
+[BAJOBRUTAL]
+Name = Bajo Brutal
+Type = ELECTRIC
+Category = Special
+Power = 80
+Accuracy = 100
+TotalPP = 10
+Target = AllNearFoes
+FunctionCode = None
+Flags = CanProtect,CanMirrorMove,Sound,CannotMetronome
+Description = Suelta un bajo que retumba en todos los rivales.
+#-------------------------------
+[CHUSTADECENIZA]
+Name = Chusta de Ceniza
+Type = FIRE
+Category = Special
+Power = 90
+Accuracy = 100
+TotalPP = 10
+Target = NearOther
+FunctionCode = LowerTargetAccuracy1
+Flags = CanProtect,CanMirrorMove
+EffectChance = 100
+Description = Lanza una chusta encendida. La ceniza baja la Precisión del objetivo.
+#-------------------------------
+[NAVAJAZOMAGREBI]
+Name = Navajazo magrebí
+Type = STEEL
+Category = Physical
+Power = 90
+Accuracy = 100
+TotalPP = 10
+Target = NearOther
+FunctionCode = EscorialNavajazo
+Flags = Contact,CanProtect,CanMirrorMove,Slicing
+Description = Cambia su objeto con el del objetivo. Si no lleva ninguno, se lo quita.
+#-------------------------------
+[ASCENSOGULFSTREAM]
+Name = Ascenso Gulfstream
+Type = FLYING
+Category = Special
+Power = 110
+Accuracy = 70
+TotalPP = 5
+Target = NearOther
+FunctionCode = AttackAndSkipNextTurn
+Flags = CanProtect,CanMirrorMove
+Description = Se eleva y se lanza en picado. El usuario descansa en el siguiente turno.
+#-------------------------------
+[OCHOCEROOCHO]
+Name = 808
+Type = ELECTRIC
+Category = Special
+Power = 30
+Accuracy = 100
+TotalPP = 15
+Target = NearOther
+FunctionCode = Escorial808
+Flags = CanProtect,CanMirrorMove,Sound
+EffectChance = 100
+Description = Un bajo que confunde al objetivo. Si ya tiene un problema de estado o está confuso, la potencia se duplica.
+#-------------------------------
+[VENDAJEOSCURO]
+Name = Vendaje Oscuro
+Type = DARK
+Category = Physical
+Power = 70
+Accuracy = 100
+TotalPP = 10
+Target = NearOther
+FunctionCode = ParalyzeTarget
+Flags = Contact,CanProtect,CanMirrorMove
+EffectChance = 100
+Description = Envuelve al objetivo en vendas negras y lo paraliza.
+#-------------------------------
+[ERUPCIONCELESTE]
+Name = Erupción Celeste
+Type = FIRE
+Category = Special
+Power = 150
+Accuracy = 100
+TotalPP = 5
+Target = AllNearFoes
+FunctionCode = EscorialErupcionCeleste
+Flags = CanProtect,CanMirrorMove
+Description = Una explosión de furia celeste. Cuantos menos PS tenga el usuario, mayor será la potencia.
+#-------------------------------
+[HILONEGRO]
+Name = Hilo Negro
+Type = DARK
+Category = Physical
+Power = 45
+Accuracy = 100
+TotalPP = 20
+Target = NearOther
+FunctionCode = PursueSwitchingFoe
+Flags = Contact,CanProtect,CanMirrorMove
+Description = Si el objetivo va a ser cambiado, lo atrapa antes con el hilo y le hace el doble de daño.
+#-------------------------------
+[DESTELLOOSCURO]
+Name = Destello Oscuro
+Type = DARK
+Category = Special
+Power = 95
+Accuracy = 100
+TotalPP = 5
+Target = NearOther
+Priority = 2
+FunctionCode = None
+Flags = CanProtect,CanMirrorMove
+Description = Un destello del inframundo que golpea casi siempre en primer lugar.
+#-------------------------------
+[ESTAMPIDAFUNESTA]
+Name = Estampida Funesta
+Type = GHOST
+Category = Physical
+Power = 55
+Accuracy = 100
+TotalPP = 10
+Target = NearOther
+FunctionCode = EscorialEstampida
+Flags = Contact,CanProtect,CanMirrorMove
+EffectChance = 100
+Description = Quema al objetivo y le quita 5 PP al último movimiento que ha usado.
+#-------------------------------
+[LATIGAZOSALVAJE]
+Name = Latigazo Salvaje
+Type = NORMAL
+Category = Physical
+Power = 65
+Accuracy = 100
+TotalPP = 15
+Target = NearOther
+FunctionCode = LowerTargetAttack2
+Flags = Contact,CanProtect,CanMirrorMove
+EffectChance = 100
+Description = Un latigazo con la cola que baja mucho el Ataque del objetivo.
+#-------------------------------
+[LANZADELOSARIO]
+Name = Lanza del Osario
+Type = STEEL
+Category = Physical
+Power = 90
+Accuracy = 100
+TotalPP = 5
+Target = NearOther
+FunctionCode = EscorialLanzaOsario
+Flags = CanProtect,CanMirrorMove
+Description = Arroja su arma como último recurso. Al perderla, el usuario deja de ser de tipo Acero.

@@ -1290,4 +1290,96 @@ Description = Al enfrentarse a un Pokémon evolucionado, sube mucho su Ataque.
 #-------------------------------
 [ESTADOPERNICIOSO]
 Name = Estado Pernicioso
-Description = Levanta una tormenta de arena que envenena o paraliza a los demás Pokémon.
+Description = Levanta una tormenta de arena que quema, envenena o paraliza a los demás. Mientras dura, aumenta un 50% todas sus características.
+#-------------------------------
+[CHUTEDETREMBO]
+Name = Chute de Trembo
+Description = Potencia el Ataque del Pokémon en un 50% cuando tenga 1/3 o menos de sus PS máximos.
+#-------------------------------
+[ULTIMAPARADA]
+Name = Última Parada
+Description = Aumenta el Ataque y la Velocidad del Pokémon al final de cada turno.
+#-------------------------------
+[TINTAALOCADA]
+Name = Tinta Alocada
+Description = Al entrar en combate cae en un éxtasis que le sube la Velocidad y la Precisión durante tres turnos. Luego se calma.
+#-------------------------------
+[ENTRADAFULMINANTE]
+Name = Entrada Fulminante
+Description = Crea un campo eléctrico al entrar en combate.
+#-------------------------------
+[MIGRACIONBAJOCERO]
+Name = Migración Bajo Cero
+Description = Los movimientos de tipo Volador son también de tipo Hielo.
+#-------------------------------
+[ALZAMIENTOBASTION]
+Name = Alzamiento del Bastión
+Description = Al entrar en combate esparce púas en el campo rival y ejerce presión, por lo que los rivales gastan más PP.
+#-------------------------------
+[ENTRADABORRACHO]
+Name = Entrada del Borracho
+Description = Los rivales no pueden usar movimientos de estado ni repetir el mismo movimiento dos veces seguidas.
+#-------------------------------
+[HILOSDELTITIRITERO]
+Name = Hilos del Titiritero
+Description = Puede repetir los movimientos que no se pueden usar dos veces seguidas, pero al hacerlo pierde vida.
+#-------------------------------
+[CONTACTOPELMAZO]
+Name = Contacto Pelmazo
+Description = Duerme a quien le toque con un movimiento de contacto.
+#-------------------------------
+[CALENTON]
+Name = Calentón
+Description = Aumenta su Ataque cada vez que recibe un golpe.
+#-------------------------------
+[COPIADESEGURIDAD]
+Name = Copia de Seguridad
+Description = Cuando le queda 1/4 de sus PS o menos, recupera 1/4 de sus PS máximos. Solo funciona una vez por combate.
+#-------------------------------
+[SUBIDON]
+Name = Subidón
+Description = Aumenta su Ataque Especial cada vez que usa un movimiento de sonido.
+#-------------------------------
+[CORTINADEHUMO]
+Name = Cortina de Humo
+Description = Sus movimientos especiales pueden quemar al objetivo.
+#-------------------------------
+[DERRAPEIGNEO]
+Name = Derrape Ígneo
+Description = Aumenta su Velocidad cada vez que ataca.
+#-------------------------------
+[AVIADORPRECISO]
+Name = Aviador Preciso
+Description = Sus movimientos aciertan siempre, aunque tengan poca precisión.
+#-------------------------------
+[HORADELDJ]
+Name = Hora del DJ
+Description = Potencia un 30% los movimientos especiales y los de sonido.
+#-------------------------------
+[CADENADEOPIUM]
+Name = Cadena de Opium
+Description = Impide que el rival huya o sea cambiado. Si es de su mismo género, además aumenta su Ataque.
+#-------------------------------
+[LOTOAZUL]
+Name = Loto Azul
+Description = Sus ataques pueden quemar o congelar al objetivo.
+#-------------------------------
+[PELOTRAMPA]
+Name = Pelo Trampa
+Description = Sus pelos detienen el primer movimiento supereficaz que recibe en el combate.
+#-------------------------------
+[MIRADAINFRAMUNDO]
+Name = Mirada del Inframundo
+Description = Al entrar en combate, amilana al rival y reduce su Ataque.
+#-------------------------------
+[ALZAMIENTOESPECTRAL]
+Name = Alzamiento Espectral
+Description = Una niebla espectral evita sus problemas de estado, potencia sus movimientos de tipo Fantasma y debilita los de tipo Siniestro que recibe.
+#-------------------------------
+[HURTOESPECIALIZADO]
+Name = Hurto Especializado
+Description = Roba el objeto del rival al atacar. Si necesita curarse, roba una medicina de la mochila del Entrenador.
+#-------------------------------
+[CAMINANTEDELOSARIO]
+Name = Caminante del Osario
+Description = Durante los dos primeros turnos tiene mucha más defensa.

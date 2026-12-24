@@ -1,9 +1,12 @@
 #===============================================================================
 # Pokémon Escorial - Revancha de Mister (al salir de casa de Charlie)
 #
-#   Estado Pernicioso: al salir levanta una tormenta de arena. Al salir, y al
-#   final de cada turno mientras dure la tormenta, envenena o paraliza a los
-#   demás Pokémon del campo que no tengan ya un problema de estado.
+#   Estado Pernicioso: al salir levanta una tormenta de arena que quema, envenena
+#   o paraliza a los demás Pokémon del campo. A los que salgan después, mientras
+#   dure la tormenta, les llega al final del turno. A cada Pokémon solo le afecta
+#   UNA vez por combate: si se cura, no se le vuelve a poner. Dugtrio es inmune.
+#   Mientras dure la tormenta, todas las características de Dugtrio se
+#   multiplican por TORMENTA_MULT.
 #
 #   El equipo de Mister va al nivel del equipo del jugador, con tope NIVEL_MAX.
 #===============================================================================
@@ -11,6 +14,7 @@ module EscorialMister
   TIPO    = :DISCORDLEGEND
   NOMBRE  = "Mister"
   VERSION = 1
+  TORMENTA_MULT = 1.5   # características de Dugtrio durante la tormenta
   NIVEL_MAX = 52   # level cap con 5 medallas: nunca pasa de aquí
 
   module_function
@@ -18,22 +22,32 @@ module EscorialMister
   def estado_pernicioso(battle, battler)
     victimas = battle.allBattlers.select do |b|
       b.index != battler.index && !b.fainted? && b.status == :NONE &&
-        (b.pbCanPoison?(battler, false) || b.pbCanParalyze?(battler, false))
+        !battle.escorial_arenados.include?(b.pokemon) && !estados_posibles(b, battler).empty?
     end
     return if victimas.empty?
     battle.pbShowAbilitySplash(battler)
     victimas.each do |b|
-      opciones = []
-      opciones.push(:veneno) if b.pbCanPoison?(battler, false)
-      opciones.push(:paralisis) if b.pbCanParalyze?(battler, false)
+      opciones = estados_posibles(b, battler)
       next if opciones.empty?
-      if opciones[battle.pbRandom(opciones.length)] == :veneno
+      battle.escorial_arenados.push(b.pokemon)
+      case opciones[battle.pbRandom(opciones.length)]
+      when :quemadura
+        b.pbBurn(battler, _INTL("¡La arena ha quemado a {1}!", b.pbThis(true)))
+      when :veneno
         b.pbPoison(battler, _INTL("¡La arena ha envenenado a {1}!", b.pbThis(true)))
       else
         b.pbParalyze(battler, _INTL("¡La arena ha paralizado a {1}!", b.pbThis(true)))
       end
     end
     battle.pbHideAbilitySplash(battler)
+  end
+
+  def estados_posibles(b, battler)
+    ret = []
+    ret.push(:quemadura) if b.pbCanBurn?(battler, false)
+    ret.push(:veneno)    if b.pbCanPoison?(battler, false)
+    ret.push(:paralisis) if b.pbCanParalyze?(battler, false)
+    return ret
   end
 
   # Reparte los niveles del jugador, de menor a mayor; el último lleva el más alto
@@ -51,6 +65,14 @@ module EscorialMister
   end
 end
 
+class Battle
+  # Pokémon a los que Estado Pernicioso ya ha afectado en este combate
+  def escorial_arenados
+    @escorial_arenados ||= []
+    return @escorial_arenados
+  end
+end
+
 Battle::AbilityEffects::OnSwitchIn.add(:ESTADOPERNICIOSO,
   proc { |ability, battler, battle, switch_in|
     battle.pbStartWeatherAbility(:Sandstorm, battler)
@@ -62,6 +84,25 @@ Battle::AbilityEffects::EndOfRoundEffect.add(:ESTADOPERNICIOSO,
   proc { |ability, battler, battle|
     next if battle.pbWeather != :Sandstorm
     EscorialMister.estado_pernicioso(battle, battler)
+  }
+)
+
+# Mientras dure la tormenta, sube todas sus características
+Battle::AbilityEffects::SpeedCalc.add(:ESTADOPERNICIOSO,
+  proc { |ability, battler, mult|
+    next mult * EscorialMister::TORMENTA_MULT if battler.effectiveWeather == :Sandstorm
+  }
+)
+
+Battle::AbilityEffects::DamageCalcFromUser.add(:ESTADOPERNICIOSO,
+  proc { |ability, user, target, move, mults, power, type|
+    mults[:attack_multiplier] *= EscorialMister::TORMENTA_MULT if user.effectiveWeather == :Sandstorm
+  }
+)
+
+Battle::AbilityEffects::DamageCalcFromTarget.add(:ESTADOPERNICIOSO,
+  proc { |ability, user, target, move, mults, power, type|
+    mults[:defense_multiplier] *= EscorialMister::TORMENTA_MULT if target.effectiveWeather == :Sandstorm
   }
 )
 

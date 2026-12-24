@@ -263,7 +263,45 @@ module EscorialMisiones
         next "Arrincónalo cerca del pozo de piedra." if sw(144)
         next "Habla con la chica que ha perdido a su Sentret."
       },
-      :hecha  => proc { auto(230, 231, "A") } }
+      :hecha  => proc { auto(230, 231, "A") } },
+    { :nombre => "Un huevo para Pedro",
+      :donde  => "Cuesta de San Lorenzo",
+      :premio => "Por descubrir",
+      :sale   => proc { sw(215) },
+      :empezada => proc { sw(215) },
+      :paso   => proc {
+        next "Llévale el huevo al profesor Pedro."
+      },
+      :hecha  => proc { sw(216) } },
+    { :nombre => "El hijo vago",
+      :donde  => "Cuesta de San Lorenzo",
+      :premio => "MT101 Espabila",
+      :sale   => proc { sw(246) },
+      :empezada => proc { sw(246) },
+      :paso   => proc {
+        next "Cuéntale a la madre que se ha ido." if sw(219)
+        next "Gánale un combate al hijo."
+      },
+      :hecha  => proc { sw(220) } },
+    { :nombre => "Un Arboliva mustio",
+      :donde  => "Calle Floridablanca",
+      :premio => "Vidasfera",
+      :sale   => proc { sw(224) },
+      :empezada => proc { sw(224) },
+      :paso   => proc {
+        next "Trae 5 Bayas Aranja, 3 Meloc, 3 Zreza y 1 Zidra. Las venden en la Renfe."
+      },
+      :hecha  => proc { sw(225) } },
+    { :nombre => "Las llaves perdidas",
+      :donde  => "Calle Floridablanca",
+      :premio => "Gafas Elección",
+      :sale   => proc { sw(227) },
+      :empezada => proc { sw(227) },
+      :paso   => proc {
+        next "Devuélvele las llaves a su dueño." if sw(228)
+        next "Busca al Pokémon llavero en la Casita del Príncipe."
+      },
+      :hecha  => proc { sw(229) } }
   ]
 
   #-----------------------------------------------------------------------------

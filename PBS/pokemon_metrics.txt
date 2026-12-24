@@ -7481,3 +7481,27 @@ BackSprite = 0,0
 FrontSprite = 0,25
 ShadowX = 0
 ShadowSize = 3
+#-------------------------------
+[TALONFLAME,1]
+BackSprite = 0,0
+FrontSprite = 5,15
+ShadowX = 0
+ShadowSize = 2
+#-------------------------------
+[AGGRON,2]
+BackSprite = 0,0
+FrontSprite = 0,15
+ShadowX = 0
+ShadowSize = 3
+#-------------------------------
+[BLAZIKEN,2]
+BackSprite = 0,0
+FrontSprite = -5,9
+ShadowX = 0
+ShadowSize = 3
+#-------------------------------
+[TOXTRICITY,2]
+BackSprite = 0,0
+FrontSprite = 0,10
+ShadowX = 0
+ShadowSize = 2

@@ -1441,3 +1441,493 @@ SnapEdges = true
 ShowArea = true
 BattleBack = indoor1
 #-------------------------------
+[262]   # Casa de los ad-libs
+Name = Casa de los ad-libs
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[263]   # Casa del anciano
+Name = Casa del anciano
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[264]   # Casa del chaval
+Name = Casa del chaval
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[265]   # Casa del corral
+Name = Casa del corral
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[266]   # Casa del reloj
+Name = Casa del reloj
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[267]   # Casa del amigo de Pedro
+Name = Casa del amigo de Pedro
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[268]   # Taberna
+Name = Taberna
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[269]   # Casa de la madre y el vago
+Name = Casa de la madre y el vago
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[270]   # Casa de los Filipinos
+Name = Casa de los Filipinos
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[271]   # Casa de los vídeos
+Name = Casa de los vídeos
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[272]   # Casa de la niña
+Name = Casa de la niña
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[273]   # Casa del pokémaniaco
+Name = Casa del pokémaniaco
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[274]   # Frutería
+Name = Frutería
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[275]   # Casa de los iniciales
+Name = Casa de los iniciales
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[276]   # Casa de las llaves
+Name = Casa de las llaves
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[277]   # Cafetería
+Name = Cafetería
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[278]   # Casa del piano
+Name = Casa del piano
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[279]   # Portal de Floridablanca
+Name = Portal de Floridablanca
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[280]   # Portal de Floridablanca: 1.º
+Name = Portal de Floridablanca: 1.º
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[281]   # Casa de la chimenea
+Name = Casa de la chimenea
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[282]   # Casa de los mosquitos
+Name = Casa de los mosquitos
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[283]   # Bar de la plaza
+Name = Bar de la plaza
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[284]   # Portal de la plaza
+Name = Portal de la plaza
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[285]   # Portal de la plaza: 1.º
+Name = Portal de la plaza: 1.º
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[286]   # Tienda de la plaza
+Name = Tienda de la plaza
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[287]   # Casa del vecino
+Name = Casa del vecino
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[288]   # Casa del matrimonio
+Name = Casa del matrimonio
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[289]   # Casa del fiestero
+Name = Casa del fiestero
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[290]   # Casa de la joven promesa
+Name = Casa de la joven promesa
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[291]   # Casa de las rocas
+Name = Casa de las rocas
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[292]   # Casa de los chavales
+Name = Casa de los chavales
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[293]   # Casa de la abuela
+Name = Casa de la abuela
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[294]   # Casa ocupada
+Name = Casa ocupada
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[295]   # Calle Juan de Toledo: casa 1
+Name = Calle Juan de Toledo: casa 1
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[296]   # Calle Juan de Toledo: casa 2
+Name = Calle Juan de Toledo: casa 2
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[297]   # Calle Juan de Toledo: casa 3
+Name = Calle Juan de Toledo: casa 3
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[298]   # Restaurante con terraza
+Name = Restaurante con terraza
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[299]   # Calle Juan de Toledo: casa 4
+Name = Calle Juan de Toledo: casa 4
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[300]   # Calle Juan de Toledo: casa 5
+Name = Calle Juan de Toledo: casa 5
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[301]   # Calle Juan de Toledo: casa 6
+Name = Calle Juan de Toledo: casa 6
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[302]   # Calle Juan de Toledo: casa 7
+Name = Calle Juan de Toledo: casa 7
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[303]   # Calle Juan de Toledo: casa 8
+Name = Calle Juan de Toledo: casa 8
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[304]   # Calle Juan de Toledo: casa 9
+Name = Calle Juan de Toledo: casa 9
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[305]   # Calle Juan de Toledo: casa 10
+Name = Calle Juan de Toledo: casa 10
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[306]   # La carpa de la vidente
+Name = La carpa de la vidente
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[307]   # Comisaría
+Name = Comisaría
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[308]   # Floristería
+Name = Floristería
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[309]   # Recreativos
+Name = Recreativos
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[310]   # Tienda de móviles (bajo el puente)
+Name = Tienda de móviles (bajo el puente)
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[311]   # Tienda de horóscopos
+Name = Tienda de horóscopos
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[312]   # Plaza de toros: patio y museo
+Name = Plaza de toros: patio y museo
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[313]   # Galería de arte
+Name = Galería de arte
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[314]   # Ultramarinos
+Name = Ultramarinos
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[315]   # Plaza de Toros: casa 1
+Name = Plaza de Toros: casa 1
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[316]   # Plaza de Toros: casa 2
+Name = Plaza de Toros: casa 2
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[317]   # Plaza de Toros: casa 3
+Name = Plaza de Toros: casa 3
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[318]   # Plaza de Toros: casa 4
+Name = Plaza de Toros: casa 4
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[319]   # Plaza de Toros: casa 5
+Name = Plaza de Toros: casa 5
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[320]   # Plaza de Toros: casa 6
+Name = Plaza de Toros: casa 6
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[321]   # Ahorramas
+Name = Ahorramas
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[322]   # Barrio de las Pozas: casa 1
+Name = Barrio de las Pozas: casa 1
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[323]   # Barrio de las Pozas: casa 2
+Name = Barrio de las Pozas: casa 2
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[324]   # Barrio de las Pozas: casa 3
+Name = Barrio de las Pozas: casa 3
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[325]   # Barrio de las Pozas: casa 4
+Name = Barrio de las Pozas: casa 4
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[326]   # Barrio de las Pozas: casa 5
+Name = Barrio de las Pozas: casa 5
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[327]   # Centro cultural
+Name = Centro cultural
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[328]   # Ensanche: casa 1
+Name = Ensanche: casa 1
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[329]   # Ensanche: casa 2
+Name = Ensanche: casa 2
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[330]   # Ensanche: casa 3
+Name = Ensanche: casa 3
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[331]   # Ensanche - Obras: casa 1
+Name = Ensanche - Obras: casa 1
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[332]   # Ensanche - Campo: casa 1
+Name = Ensanche - Campo: casa 1
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[333]   # Granero
+Name = Granero
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[334]   # Pueblo del Canal: casa 1
+Name = Pueblo del Canal: casa 1
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[335]   # Pueblo del Canal: casa 2
+Name = Pueblo del Canal: casa 2
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[336]   # Pueblo del Canal: casa 3
+Name = Pueblo del Canal: casa 3
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[337]   # Pueblo del Canal: casa 4
+Name = Pueblo del Canal: casa 4
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[338]   # Pueblo del Canal: casa 5
+Name = Pueblo del Canal: casa 5
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[339]   # Pueblo del Canal: casa 6
+Name = Pueblo del Canal: casa 6
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[340]   # Casa atrancada
+Name = Casa atrancada
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[341]   # Casa atrancada
+Name = Casa atrancada
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[342]   # Calle de en medio: casa 1
+Name = Calle de en medio: casa 1
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[343]   # Calle de en medio: casa 2
+Name = Calle de en medio: casa 2
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[344]   # Calle de en medio: casa 3
+Name = Calle de en medio: casa 3
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[345]   # Calle de en medio: casa 4
+Name = Calle de en medio: casa 4
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[346]   # Calle de en medio: casa 5
+Name = Calle de en medio: casa 5
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[347]   # Las dos calles: casa 1
+Name = Las dos calles: casa 1
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[348]   # Las dos calles: casa 2
+Name = Las dos calles: casa 2
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[349]   # Las dos calles: casa 3
+Name = Las dos calles: casa 3
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[350]   # Las dos calles: casa 4
+Name = Las dos calles: casa 4
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[351]   # Las dos calles: casa 5
+Name = Las dos calles: casa 5
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[352]   # Las dos calles: casa 6
+Name = Las dos calles: casa 6
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[353]   # Las dos calles: casa 7
+Name = Las dos calles: casa 7
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[354]   # Las dos calles: casa 8
+Name = Las dos calles: casa 8
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[355]   # Las dos calles: casa 9
+Name = Las dos calles: casa 9
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[356]   # Las dos calles: casa 10
+Name = Las dos calles: casa 10
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[357]   # Las dos calles: casa 11
+Name = Las dos calles: casa 11
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[358]   # Casa de Raúl
+Name = Casa de Raúl
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
+[359]   # Casa de Raúl: el búnker
+Name = Casa de Raúl: el búnker
+ShowArea = false
+BattleBack = indoor1
+#-------------------------------
