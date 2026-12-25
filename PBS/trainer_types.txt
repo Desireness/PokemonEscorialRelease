@@ -419,6 +419,7 @@ Name = Morazo
 Gender = Male
 BaseMoney = 100
 BattleBGM = TemaWael
+Flags = ReserveLastPokemon
 #-------------------
 #-------------------------------
 [HITBOY]
@@ -465,6 +466,7 @@ Name = Dj
 Gender = Male
 BaseMoney = 100
 BattleBGM = TemaDJ
+Flags = ReserveLastPokemon
 #------------------------
 #-------------------------------
 [FEMBOY]
@@ -486,6 +488,8 @@ Name = Lider del Gimnasio
 Gender = Male
 BaseMoney = 100
 BattleBGM = TemaEdu
+Flags = ReserveLastPokemon
+VictoryBGM = Battle victory leader
 #-----------------------
 #-------------------------------
 [GYMBRO]
@@ -546,6 +550,8 @@ Name = Líder
 Gender = Male
 BaseMoney = 100
 BattleBGM = TemaHernan
+Flags = ReserveLastPokemon
+VictoryBGM = Battle victory leader
 #-------------------------------
 #-------------------------------
 [LEADER_JAVI]
@@ -555,6 +561,7 @@ BaseMoney = 100
 SkillLevel = 100
 Flags = ReserveLastPokemon
 BattleBGM = TemaJavi
+VictoryBGM = Battle victory leader
 #-------------------------------
 [LEADER_GERAL]
 Name = Líder
@@ -563,12 +570,14 @@ BaseMoney = 100
 SkillLevel = 100
 Flags = ReserveLastPokemon
 BattleBGM = TemaJavi
+VictoryBGM = Battle victory leader
 #-------------------------------
 [ALAA]
 Name = Morazo
 Gender = Male
 BaseMoney = 60
 BattleBGM = TemaAlaa
+Flags = ReserveLastPokemon
 #-------------------------------
 [LEADER_DUNA]
 Name = Líder
@@ -577,22 +586,26 @@ BaseMoney = 100
 BattleBGM = TemaDuna
 SkillLevel = 100
 Flags = ReserveLastPokemon
+VictoryBGM = Battle victory leader
 #-------------------------------
 [ESBIRROFRIKI]
 Name = Esbirro Friki
 Gender = Male
 BaseMoney = 48
+BattleBGM = Battle Frontier
 #-------------------------------
 [ESBIRROFRIKI2]
 Name = Esbirro Friki
 Gender = Male
 BaseMoney = 48
+BattleBGM = Battle Frontier
 #-------------------------------
 [HITA]
 Name = Recluta Friki
 Gender = Male
 BaseMoney = 70
 SkillLevel = 80
+Flags = ReserveLastPokemon
 #-------------------------------
 [RECLUTAMAGREB2]
 Name = Recluta Magrebí
@@ -612,6 +625,7 @@ Gender = Male
 BaseMoney = 100
 SkillLevel = 80
 BattleBGM = TemaTeamMagreb
+Flags = ReserveLastPokemon
 #-------------------------------
 [POLICIA]
 Name = Policía
@@ -626,6 +640,7 @@ BaseMoney = 100
 BattleBGM = TemaJorge
 SkillLevel = 100
 Flags = ReserveLastPokemon
+VictoryBGM = Battle victory leader
 #-------------------------------
 [CAMARA]
 Name = Cámara
@@ -640,6 +655,7 @@ BaseMoney = 100
 SkillLevel = 100
 BattleBGM = TemaRob
 Flags = ReserveLastPokemon
+VictoryBGM = Battle victory leader
 #-------------------------------
 [LEADER_CACHUNDRA]
 Name = Líder
@@ -647,6 +663,7 @@ Gender = Male
 BaseMoney = 100
 SkillLevel = 100
 Flags = ReserveLastPokemon
+BattleBGM = Battle Gym Leader
 #-------------------------------
 [PEDROSANCHEZ]
 Name = Jefe Magrebí
@@ -654,7 +671,7 @@ Gender = Male
 BaseMoney = 100
 SkillLevel = 100
 BattleBGM = TemaPedroSanchez
-
+Flags = ReserveLastPokemon
 #-------------------------------
 [YUSEF]
 Name = Admin
@@ -662,14 +679,15 @@ Gender = Male
 BaseMoney = 100
 SkillLevel = 100
 BattleBGM = TemaYuseff
-
+Flags = ReserveLastPokemon
 #-------------------------------
 [LEADER_ARON]
 Name = Líder
 Gender = Male
 BaseMoney = 100
 SkillLevel = 100
-
+Flags = ReserveLastPokemon
+BattleBGM = TemaAaron
 #-------------------------------
 [LEADER_LORENA]
 Name = Líder
@@ -678,3 +696,29 @@ BaseMoney = 100
 SkillLevel = 100
 BattleBGM = TemaLorena
 Flags = ReserveLastPokemon
+VictoryBGM = Battle victory leader
+#-------------------------------
+[ADMIN_ANTONIO]
+Name = Admin Friki
+Gender = Male
+BaseMoney = 100
+SkillLevel = 100
+Flags = ReserveLastPokemon
+BattleBGM = TemaAntonio
+#-------------------------------
+[ADMIN_GABRIEL]
+Name = Admin Friki
+Gender = Male
+BaseMoney = 100
+SkillLevel = 100
+Flags = ReserveLastPokemon
+BattleBGM = TemaGabi
+#-------------------------------
+[ADMIN_OLMO]
+Name = Admin Friki
+Gender = Male
+BaseMoney = 100
+SkillLevel = 100
+Flags = ReserveLastPokemon
+BattleBGM = TemaOlmo
+#-------------------------------

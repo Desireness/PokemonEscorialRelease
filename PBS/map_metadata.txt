@@ -1271,6 +1271,7 @@ Outdoor = false
 SnapEdges = true
 ShowArea = false
 BattleBack = cave1
+TrainerVictoryBGM = Battle victory leader
 #-------------------------------
 [219]   # Base del Team Magreb - Planta baja
 MapPosition = 0,12,14

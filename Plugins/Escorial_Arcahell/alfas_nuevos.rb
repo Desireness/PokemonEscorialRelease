@@ -10,7 +10,7 @@
 module EscorialAlfas
   DATOS = {
     :UNFEZANT => {
-      :forma => 0, :nivel => 66, :barras => 2, :habilidad => :SUPERLUCK,
+      :forma => 2, :nivel => 66, :barras => 2, :habilidad => :SUPERLUCK,
       :ataques => [:BRAVEBIRD, :NIGHTSLASH, :UTURN, :ROOST]
     },
     :FURRET => {
@@ -46,5 +46,6 @@ def pbCombateAlfa(especie, nivel = nil)
   pkmn = EscorialAlfas.crear(especie, nivel)
   setBattleRule("disablePokeBalls")
   setBattleRule("cannotRun")
+  setBattleRule("battleBGM", "Battle roaming")
   return WildBattle.start_core(pkmn) == Battle::Outcome::WIN
 end

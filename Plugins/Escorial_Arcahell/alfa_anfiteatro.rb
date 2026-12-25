@@ -26,5 +26,6 @@ def pbCombateAlfaAnfiteatro
   pkmn.hp = pkmn.totalhp
   setBattleRule("disablePokeBalls")
   setBattleRule("cannotRun")
+  setBattleRule("battleBGM", "Battle roaming")
   return WildBattle.start_core(pkmn) == Battle::Outcome::WIN
 end

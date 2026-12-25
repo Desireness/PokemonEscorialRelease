@@ -3899,3 +3899,6 @@ HiddenAbilities = WEAKARMOR
 Moves = 1,LANZADELOSARIO,0,NIGHTSLASH,-1,SOLARBLADE,-1,QUICKGUARD,-1,SHADOWSNEAK,-1,SHADOWCLAW,1,EMBER,1,LEER,1,ASTONISH,8,CLEARSMOG,12,FIRESPIN,16,WILLOWISP,20,NIGHTSHADE,24,FLAMECHARGE,28,INCINERATE,32,LAVAPLUME,37,SWORDSDANCE,42,ALLYSWITCH,48,BITTERBLADE,56,PSYCHOCUT,62,FLAREBLITZ
 Pokedex = Un ejemplar enorme que ronda los osarios cubierto de huesos. Solo suelta su lanza cuando ya no le queda nada más.
 #-------------------------------
+[UNFEZANT,2]
+FormName = Alfa
+#-------------------------------
