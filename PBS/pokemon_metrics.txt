@@ -7505,3 +7505,9 @@ BackSprite = 0,0
 FrontSprite = 0,10
 ShadowX = 0
 ShadowSize = 2
+#-------------------------------
+[LEOLAPIDEUS]
+BackSprite = 0,0
+FrontSprite = 0,8
+ShadowX = 0
+ShadowSize = 4

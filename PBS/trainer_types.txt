@@ -638,6 +638,7 @@ Name = Líder
 Gender = Male
 BaseMoney = 100
 SkillLevel = 100
+BattleBGM = TemaRob
 Flags = ReserveLastPokemon
 #-------------------------------
 [LEADER_CACHUNDRA]
@@ -645,4 +646,35 @@ Name = Líder
 Gender = Male
 BaseMoney = 100
 SkillLevel = 100
+Flags = ReserveLastPokemon
+#-------------------------------
+[PEDROSANCHEZ]
+Name = Jefe Magrebí
+Gender = Male
+BaseMoney = 100
+SkillLevel = 100
+BattleBGM = TemaPedroSanchez
+
+#-------------------------------
+[YUSEF]
+Name = Admin
+Gender = Male
+BaseMoney = 100
+SkillLevel = 100
+BattleBGM = TemaYuseff
+
+#-------------------------------
+[LEADER_ARON]
+Name = Líder
+Gender = Male
+BaseMoney = 100
+SkillLevel = 100
+
+#-------------------------------
+[LEADER_LORENA]
+Name = Líder
+Gender = Female
+BaseMoney = 100
+SkillLevel = 100
+BattleBGM = TemaLorena
 Flags = ReserveLastPokemon

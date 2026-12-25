@@ -333,6 +333,7 @@ MapPosition = 1,13,16
 BattleBack = city
 #-------------------------------
 [032]   # La Manguilla
+MapPosition = 0,3,16
 Outdoor = true
 SnapEdges = true
 ShowArea = true
@@ -340,6 +341,7 @@ LocationSign = Pt park
 BattleBack = field
 #-------------------------------
 [048]   # La Plaza
+MapPosition = 0,12,14
 Outdoor = true
 SnapEdges = true
 ShowArea = true
@@ -347,16 +349,19 @@ LocationSign = Pt town
 BattleBack = city
 #-------------------------------
 [077]   # Casa Char
+MapPosition = 0,12,14
 Outdoor = false
 SnapEdges = true
 BattleBack = indoor1
 #-------------------------------
 [078]   # Centro pkmn Plaza
+MapPosition = 0,12,14
 Outdoor = false
 SnapEdges = true
 BattleBack = indoor1
 #-------------------------------
 [079]   # Los Jardines
+MapPosition = 0,14,14
 Outdoor = true
 SnapEdges = true
 ShowArea = true
@@ -364,11 +369,13 @@ LocationSign = Pt park
 BattleBack = field
 #-------------------------------
 [080]   # Gym Edu
+MapPosition = 0,6,12
 Outdoor = false
 SnapEdges = true
 BattleBack = indoor3
 #-------------------------------
 [081]   # Calle Plaza - Jardines
+MapPosition = 0,11,14
 Outdoor = true
 SnapEdges = true
 ShowArea = true
@@ -376,6 +383,7 @@ LocationSign = Pt town
 BattleBack = city
 #-------------------------------
 [082]   # Colindante Jardines
+MapPosition = 0,10,14
 Outdoor = true
 SnapEdges = true
 ShowArea = true
@@ -383,6 +391,7 @@ LocationSign = Pt town
 BattleBack = city
 #-------------------------------
 [083]   # Colindante renfe
+MapPosition = 0,8,14
 Outdoor = true
 SnapEdges = true
 ShowArea = true
@@ -390,6 +399,7 @@ LocationSign = Pt town
 BattleBack = city
 #-------------------------------
 [084]   # RENFE
+MapPosition = 0,6,14
 Outdoor = true
 SnapEdges = true
 ShowArea = true
@@ -397,6 +407,7 @@ LocationSign = Pt city
 BattleBack = city
 #-------------------------------
 [085]   # Detrás Renfe
+MapPosition = 0,6,12
 Outdoor = true
 SnapEdges = true
 ShowArea = true
@@ -404,6 +415,7 @@ LocationSign = Pt route
 BattleBack = field
 #-------------------------------
 [086]   # Extensión Manguilla
+MapPosition = 0,7,16
 Outdoor = true
 SnapEdges = true
 ShowArea = true
@@ -411,11 +423,13 @@ LocationSign = Pt forest
 BattleBack = forest
 #-------------------------------
 [087]   # Sala de entrenamiento
+MapPosition = 0,12,14
 Outdoor = false
 SnapEdges = true
 BattleBack = indoor1
 #-------------------------------
 [088]   # Afueras Gym Javi
+MapPosition = 0,11,16
 Outdoor = true
 SnapEdges = true
 ShowArea = true
@@ -423,11 +437,13 @@ LocationSign = Pt town
 BattleBack = city
 #-------------------------------
 [089]   # Gimnasio Dual
+MapPosition = 0,11,16
 Outdoor = false
 SnapEdges = true
 BattleBack = indoor3
 #-------------------------------
 [090]   # Camino Entrevías
+MapPosition = 0,1,16
 Outdoor = true
 SnapEdges = true
 ShowArea = true
@@ -435,6 +451,7 @@ LocationSign = Pt route
 BattleBack = field
 #-------------------------------
 [091]   # Afueras Safari
+MapPosition = 0,7,18
 Outdoor = true
 SnapEdges = true
 ShowArea = true
@@ -442,118 +459,147 @@ LocationSign = Pt route
 BattleBack = field
 #-------------------------------
 [092]   # Safari
+MapPosition = 0,7,18
 Outdoor = false
 SnapEdges = true
 #-------------------------------
 [093]   # Safari 1
+MapPosition = 0,7,18
 Outdoor = true
 SnapEdges = true
 #-------------------------------
 [094]   # Safari 1
+MapPosition = 0,7,18
 Outdoor = true
 SnapEdges = true
 #-------------------------------
 [095]   # Safari 1
+MapPosition = 0,7,18
 Outdoor = true
 SnapEdges = true
 #-------------------------------
 [096]   # Safari 1
+MapPosition = 0,7,18
 Outdoor = true
 SnapEdges = true
 #-------------------------------
 [097]   # Safari 1
+MapPosition = 0,7,18
 Outdoor = true
 SnapEdges = true
 #-------------------------------
 [098]   # Safari 1
+MapPosition = 0,7,18
 Outdoor = true
 SnapEdges = true
 #-------------------------------
 [099]   # Safari 1
+MapPosition = 0,7,18
 Outdoor = true
 SnapEdges = true
 #-------------------------------
 [100]   # Safari 1
+MapPosition = 0,7,18
 Outdoor = true
 SnapEdges = true
 #-------------------------------
 [101]   # Safari 1
+MapPosition = 0,7,18
 Outdoor = true
 SnapEdges = true
 #-------------------------------
 [102]   # Safari 1
+MapPosition = 0,7,18
 Outdoor = true
 SnapEdges = true
 #-------------------------------
 [103]   # Safari 1
+MapPosition = 0,7,18
 Outdoor = true
 SnapEdges = true
 #-------------------------------
 [104]   # Safari 1
+MapPosition = 0,7,18
 Outdoor = true
 SnapEdges = true
 #-------------------------------
 [105]   # Safari 1
+MapPosition = 0,7,18
 Outdoor = true
 SnapEdges = true
 #-------------------------------
 [106]   # Safari 1
+MapPosition = 0,7,18
 Outdoor = true
 SnapEdges = true
 #-------------------------------
 [107]   # Safari 1
+MapPosition = 0,7,18
 Outdoor = true
 SnapEdges = true
 #-------------------------------
 [108]   # Safari 1
+MapPosition = 0,7,18
 Outdoor = true
 SnapEdges = true
 #-------------------------------
 [109]   # Safari 1
+MapPosition = 0,7,18
 Outdoor = true
 SnapEdges = true
 #-------------------------------
 [110]   # Safari 1
+MapPosition = 0,7,18
 Outdoor = true
 SnapEdges = true
 #-------------------------------
 [111]   # Safari 1
+MapPosition = 0,7,18
 Outdoor = true
 SnapEdges = true
 #-------------------------------
 [112]   # Safari 1
+MapPosition = 0,7,18
 Outdoor = true
 SnapEdges = true
 #-------------------------------
 [113]   # Safari 1
+MapPosition = 0,7,18
 Outdoor = true
 SnapEdges = true
 #-------------------------------
 [114]   # Safari 1
+MapPosition = 0,7,18
 Outdoor = true
 SnapEdges = true
 #-------------------------------
 [115]   # Safari 1
+MapPosition = 0,7,18
 Outdoor = true
 SnapEdges = true
 #-------------------------------
 [116]   # Safari 1
+MapPosition = 0,7,18
 Outdoor = true
 SnapEdges = true
 #-------------------------------
 [117]   # Safari 1
+MapPosition = 0,7,18
 Outdoor = true
 SnapEdges = true
 #-------------------------------
 [118]   # Safari 1
+MapPosition = 0,7,18
 Outdoor = true
 SnapEdges = true
 #-------------------------------
 [119]   # Safari 1
+MapPosition = 0,7,18
 Outdoor = true
 SnapEdges = true
 #-------------------------------
 [120]   # Av. Reyes Católicos
+MapPosition = 0,6,11
 SnapEdges = true
 Outdoor = true
 ShowArea = true
@@ -561,6 +607,7 @@ LocationSign = Pt route
 BattleBack = forest
 #-------------------------------
 [121]   # Jardines de la Casita
+MapPosition = 0,6,10
 SnapEdges = true
 Outdoor = true
 ShowArea = true
@@ -568,12 +615,14 @@ LocationSign = Pt park
 BattleBack = field
 #-------------------------------
 [122]   # Casita del Príncipe
+MapPosition = 0,6,10
 SnapEdges = true
 ShowArea = true
 LocationSign = Pt city
 BattleBack = indoor1
 #-------------------------------
 [123]   # Cuesta de San Lorenzo
+MapPosition = 0,8,8
 SnapEdges = true
 Outdoor = true
 ShowArea = true
@@ -581,6 +630,7 @@ LocationSign = Pt town
 BattleBack = city
 #-------------------------------
 [124]   # Bosque de la Manguilla
+MapPosition = 0,7,16
 SnapEdges = true
 Outdoor = false
 ShowArea = true
@@ -588,11 +638,13 @@ LocationSign = Pt forest
 BattleBack = forest
 #-------------------------------
 [125]   # Casa del profesor Pedro
+MapPosition = 0,12,14
 Outdoor = false
 SnapEdges = true
 BattleBack = indoor1
 #-------------------------------
 [126]   # Lonja del Monasterio
+MapPosition = 0,11,6
 SnapEdges = true
 Outdoor = true
 ShowArea = true
@@ -600,6 +652,7 @@ LocationSign = Pt town
 BattleBack = city
 #-------------------------------
 [127]   # Calle Floridablanca
+MapPosition = 0,11,7
 SnapEdges = true
 Outdoor = true
 ShowArea = true
@@ -607,6 +660,7 @@ LocationSign = Pt town
 BattleBack = city
 #-------------------------------
 [128]   # Plaza de la Constitución
+MapPosition = 0,11,9
 SnapEdges = true
 Outdoor = true
 ShowArea = true
@@ -614,6 +668,7 @@ LocationSign = Pt town
 BattleBack = city
 #-------------------------------
 [129]   # Calle del Rey
+MapPosition = 0,13,9
 SnapEdges = true
 Outdoor = true
 ShowArea = true
@@ -621,6 +676,7 @@ LocationSign = Pt town
 BattleBack = city
 #-------------------------------
 [130]   # Calle del Gimnasio
+MapPosition = 0,15,9
 SnapEdges = true
 Outdoor = true
 ShowArea = true
@@ -628,47 +684,56 @@ LocationSign = Pt town
 BattleBack = city
 #-------------------------------
 [131]   # Gimnasio de Hernán
+MapPosition = 0,15,9
 SnapEdges = true
 Outdoor = false
 ShowArea = true
 BattleBack = indoor1
 #-------------------------------
 [132]   # Casa del pescador retirado
+MapPosition = 0,7,16
 SnapEdges = true
 Outdoor = false
 ShowArea = false
 #-------------------------------
 [133]   # Tienda del mercader de especias
+MapPosition = 0,11,14
 SnapEdges = true
 Outdoor = false
 ShowArea = false
 #-------------------------------
 [134]   # Casa del payaso
+MapPosition = 0,11,14
 SnapEdges = true
 Outdoor = false
 ShowArea = false
 #-------------------------------
 [135]   # Casa de la señora de luto
+MapPosition = 0,10,14
 SnapEdges = true
 Outdoor = false
 ShowArea = false
 #-------------------------------
 [136]   # Casa del señor de la despensa
+MapPosition = 0,10,14
 SnapEdges = true
 Outdoor = false
 ShowArea = false
 #-------------------------------
 [137]   # Desván de la despensa
+MapPosition = 0,10,14
 SnapEdges = true
 Outdoor = false
 ShowArea = false
 #-------------------------------
 [138]   # Taller del ingeniero de Renfe
+MapPosition = 0,6,12
 SnapEdges = true
 Outdoor = false
 ShowArea = false
 #-------------------------------
 [139]   # Calle de los Jardines
+MapPosition = 0,15,14
 Outdoor = true
 SnapEdges = true
 ShowArea = true
@@ -676,6 +741,7 @@ LocationSign = Pt town
 BattleBack = city
 #-------------------------------
 [140]   # Calle de la Iglesia
+MapPosition = 0,15,16
 Outdoor = true
 SnapEdges = true
 ShowArea = true
@@ -683,42 +749,49 @@ LocationSign = Pt town
 BattleBack = city
 #-------------------------------
 [141]   # Casa del abuelo
+MapPosition = 0,15,14
 Outdoor = false
 SnapEdges = true
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [142]   # Casa de la estudiante
+MapPosition = 0,15,14
 Outdoor = false
 SnapEdges = true
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [143]   # Biblioteca - Planta baja
+MapPosition = 0,12,14
 Outdoor = false
 SnapEdges = true
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [144]   # Biblioteca - 1ª planta
+MapPosition = 0,12,14
 Outdoor = false
 SnapEdges = true
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [145]   # Biblioteca - 2ª planta
+MapPosition = 0,12,14
 Outdoor = false
 SnapEdges = true
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [146]   # Biblioteca - 3ª planta
+MapPosition = 0,12,14
 Outdoor = false
 SnapEdges = true
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [147]   # Callejón del BM
+MapPosition = 0,8,14
 Name = Callejón del BM
 Outdoor = true
 SnapEdges = true
@@ -726,6 +799,7 @@ ShowArea = true
 BattleBack = city
 #-------------------------------
 [148]   # Casa de Wael - Garaje
+MapPosition = 0,8,14
 Name = Casa de Wael
 Outdoor = false
 SnapEdges = true
@@ -733,6 +807,7 @@ ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [149]   # Casa de Wael - Piso de arriba
+MapPosition = 0,8,14
 Name = Casa de Wael
 Outdoor = false
 SnapEdges = true
@@ -740,6 +815,7 @@ ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [150]   # Faldas de Abantos
+MapPosition = 0,16,6
 Name = Faldas de Abantos
 Outdoor = true
 SnapEdges = true
@@ -747,6 +823,7 @@ ShowArea = true
 BattleBack = field
 #-------------------------------
 [151]   # Mina de Abantos
+MapPosition = 0,16,6
 Name = Mina de Abantos
 Outdoor = false
 SnapEdges = true
@@ -754,6 +831,7 @@ ShowArea = true
 BattleBack = cave1
 #-------------------------------
 [152]   # Huerto de la Jurisdicción
+MapPosition = 0,18,6
 Name = Huerto de la Jurisdicción
 Outdoor = true
 SnapEdges = true
@@ -761,6 +839,7 @@ ShowArea = true
 BattleBack = field
 #-------------------------------
 [153]   # Cueva del Arroyo
+MapPosition = 0,20,6
 Name = Cueva del Arroyo
 Outdoor = false
 SnapEdges = true
@@ -768,6 +847,7 @@ ShowArea = true
 BattleBack = cave1
 #-------------------------------
 [154]   # Poza escondida
+MapPosition = 0,20,6
 Name = Poza escondida
 Outdoor = false
 SnapEdges = true
@@ -775,6 +855,7 @@ ShowArea = true
 BattleBack = cave1
 #-------------------------------
 [155]   # Prados de Abantos
+MapPosition = 0,20,4
 Name = Prados de Abantos
 Outdoor = true
 SnapEdges = true
@@ -782,6 +863,7 @@ ShowArea = true
 BattleBack = field
 #-------------------------------
 [156]   # Collado de Abantos
+MapPosition = 0,22,4
 Name = Collado de Abantos
 Outdoor = true
 SnapEdges = true
@@ -789,6 +871,7 @@ ShowArea = true
 BattleBack = field
 #-------------------------------
 [157]   # Galería Lóbrega
+MapPosition = 0,21,4
 Name = Galería Lóbrega
 Outdoor = false
 SnapEdges = true
@@ -796,6 +879,7 @@ ShowArea = true
 BattleBack = cave1
 #-------------------------------
 [158]   # Cueva del Granito
+MapPosition = 0,21,4
 Name = Cueva del Granito
 Outdoor = false
 SnapEdges = true
@@ -803,6 +887,7 @@ ShowArea = true
 BattleBack = cave1
 #-------------------------------
 [159]   # Lago Subterráneo
+MapPosition = 0,21,4
 Name = Lago Subterráneo
 Outdoor = false
 SnapEdges = true
@@ -810,6 +895,7 @@ ShowArea = true
 BattleBack = cave1
 #-------------------------------
 [160]   # Sima de Abantos
+MapPosition = 0,21,4
 Name = Sima de Abantos
 Outdoor = false
 SnapEdges = true
@@ -817,6 +903,7 @@ ShowArea = true
 BattleBack = cave1
 #-------------------------------
 [161]   # Grieta escondida
+MapPosition = 0,21,4
 Name = Grieta escondida
 Outdoor = false
 SnapEdges = true
@@ -824,6 +911,7 @@ ShowArea = true
 BattleBack = cave1
 #-------------------------------
 [162]   # Bosque de La Herrería
+MapPosition = 0,4,10
 Name = Bosque de La Herrería
 Outdoor = true
 SnapEdges = true
@@ -831,6 +919,7 @@ ShowArea = true
 BattleBack = forest
 #-------------------------------
 [163]   # Camino de la Ermita
+MapPosition = 0,4,7
 Name = Camino de la Ermita
 Outdoor = true
 SnapEdges = true
@@ -838,6 +927,7 @@ ShowArea = true
 BattleBack = field
 #-------------------------------
 [164]   # Ermita de la Virgen de Gracia
+MapPosition = 0,4,4
 Name = Ermita de la Virgen de Gracia
 Outdoor = true
 SnapEdges = true
@@ -845,6 +935,7 @@ ShowArea = true
 BattleBack = field
 #-------------------------------
 [165]   # Calle Juan de Toledo
+MapPosition = 0,17,10
 Name = Calle Juan de Toledo
 Outdoor = true
 SnapEdges = true
@@ -852,6 +943,7 @@ ShowArea = true
 BattleBack = city
 #-------------------------------
 [166]   # Bajada de San Lorenzo
+MapPosition = 0,19,10
 Name = Bajada de San Lorenzo
 Outdoor = true
 SnapEdges = true
@@ -859,6 +951,7 @@ ShowArea = true
 BattleBack = city
 #-------------------------------
 [167]   # Plaza de Toros
+MapPosition = 0,21,10
 Name = Plaza de Toros
 Outdoor = true
 SnapEdges = true
@@ -866,6 +959,7 @@ ShowArea = true
 BattleBack = city
 #-------------------------------
 [168]   # Barrio de las Pozas
+MapPosition = 0,22,14
 Name = Barrio de las Pozas
 Outdoor = true
 SnapEdges = true
@@ -873,6 +967,7 @@ ShowArea = true
 BattleBack = city
 #-------------------------------
 [169]   # El Corte Inglés
+MapPosition = 0,23,16
 Name = El Corte Inglés
 Outdoor = true
 SnapEdges = true
@@ -880,10 +975,12 @@ ShowArea = true
 BattleBack = city
 #-------------------------------
 [170]   # Centro Pokémon Bajada
+MapPosition = 0,22,14
 Name = Centro Pokémon de las Pozas
 ShowArea = false
 #-------------------------------
 [171]   # Jardín de los Estufines
+MapPosition = 0,6,10
 Name = Jardín de los Estufines
 Outdoor = true
 SnapEdges = true
@@ -891,16 +988,19 @@ ShowArea = true
 BattleBack = field
 #-------------------------------
 [172]   # Casa del vendedor
+MapPosition = 0,10,14
 Name = Casa del vendedor
 ShowArea = false
 #-------------------------------
 [173]   # Túnel del Team Magreb
+MapPosition = 0,10,14
 Name = Túnel del Team Magreb
 Outdoor = false
 ShowArea = true
 BattleBack = cave1
 #-------------------------------
 [174]   # Base del Team Magreb
+MapPosition = 0,12,14
 Name = Base del Team Magreb
 Outdoor = false
 SnapEdges = true
@@ -908,22 +1008,27 @@ ShowArea = true
 BattleBack = field
 #-------------------------------
 [175]   # Casa rosa de los Jardines
+MapPosition = 0,15,14
 Name = Casa rosa de los Jardines
 ShowArea = false
 #-------------------------------
 [176]   # Casa roja de los Jardines
+MapPosition = 0,15,14
 Name = Casa roja de los Jardines
 ShowArea = false
 #-------------------------------
 [177]   # Casa de Moshin
+MapPosition = 0,8,14
 Name = Casa de Moshin
 ShowArea = false
 #-------------------------------
 [178]   # Casa de la vecina
+MapPosition = 0,8,14
 Name = Casa de la vecina
 ShowArea = false
 #-------------------------------
 [179]   # Plaza del Ayuntamiento
+MapPosition = 0,10,12
 Name = Plaza del Ayuntamiento
 Outdoor = true
 SnapEdges = true
@@ -931,30 +1036,37 @@ ShowArea = true
 BattleBack = city
 #-------------------------------
 [180]   # Casa marrón de la plaza
+MapPosition = 0,10,12
 Name = Casa marrón de la plaza
 ShowArea = false
 #-------------------------------
 [181]   # Piso del bloque verde
+MapPosition = 0,10,12
 Name = Piso del bloque verde
 ShowArea = false
 #-------------------------------
 [182]   # Casa rosa de la plaza
+MapPosition = 0,10,12
 Name = Casa rosa de la plaza
 ShowArea = false
 #-------------------------------
 [183]   # Casa de madera de la plaza
+MapPosition = 0,10,12
 Name = Casa de madera de la plaza
 ShowArea = false
 #-------------------------------
 [184]   # Casa verde de la plaza
+MapPosition = 0,10,12
 Name = Casa verde de la plaza
 ShowArea = false
 #-------------------------------
 [185]   # Casa roja de la plaza
+MapPosition = 0,10,12
 Name = Casa roja de la plaza
 ShowArea = false
 #-------------------------------
 [186]   # Sendero de Abantos
+MapPosition = 0,22,2
 Name = Sendero de Abantos
 Outdoor = true
 SnapEdges = true
@@ -962,6 +1074,7 @@ ShowArea = true
 BattleBack = field
 #-------------------------------
 [187]   # Calle de las Afueras
+MapPosition = 0,13,12
 Name = Calle de las Afueras
 Outdoor = true
 SnapEdges = true
@@ -969,6 +1082,7 @@ ShowArea = true
 BattleBack = city
 #-------------------------------
 [188]   # Calle del Huerto
+MapPosition = 0,14,11
 Name = Calle del Huerto
 Outdoor = true
 SnapEdges = true
@@ -976,6 +1090,7 @@ ShowArea = true
 BattleBack = city
 #-------------------------------
 [189]   # Cementerio de El Escorial
+MapPosition = 0,14,13
 Name = Cementerio de El Escorial
 Outdoor = true
 SnapEdges = true
@@ -983,70 +1098,87 @@ ShowArea = true
 BattleBack = city
 #-------------------------------
 [190]   # Casa de madera de las Afueras
+MapPosition = 0,13,12
 Name = Casa de madera de las Afueras
 ShowArea = false
 #-------------------------------
 [191]   # Casa verde de las Afueras
+MapPosition = 0,13,12
 Name = Casa verde de las Afueras
 ShowArea = false
 #-------------------------------
 [192]   # Casa verde baja de las Afueras
+MapPosition = 0,13,12
 Name = Casa verde baja de las Afueras
 ShowArea = false
 #-------------------------------
 [193]   # Casa de madera baja de las Afueras
+MapPosition = 0,13,12
 Name = Casa de madera baja de las Afueras
 ShowArea = false
 #-------------------------------
 [201]   # Casa roja de las Afueras - Planta de arriba
+MapPosition = 0,13,12
 Name = Casa roja de las Afueras
 ShowArea = false
 #-------------------------------
 [194]   # Casa roja de las Afueras
+MapPosition = 0,13,12
 Name = Casa roja de las Afueras
 ShowArea = false
 #-------------------------------
 [202]   # Casa rosa del Huerto - Planta de arriba
+MapPosition = 0,14,11
 Name = Casa rosa del Huerto
 ShowArea = false
 #-------------------------------
 [195]   # Casa rosa del Huerto
+MapPosition = 0,14,11
 Name = Casa rosa del Huerto
 ShowArea = false
 #-------------------------------
 [203]   # Casa marrón del Huerto - Planta de arriba
+MapPosition = 0,14,11
 Name = Casa marrón del Huerto
 ShowArea = false
 #-------------------------------
 [196]   # Casa marrón del Huerto
+MapPosition = 0,14,11
 Name = Casa marrón del Huerto
 ShowArea = false
 #-------------------------------
 [197]   # Casa de madera del Huerto
+MapPosition = 0,14,11
 Name = Casa de madera del Huerto
 ShowArea = false
 #-------------------------------
 [204]   # Casa rosa de entramado del Huerto - Planta de arriba
+MapPosition = 0,14,11
 Name = Casa rosa de entramado del Huerto
 ShowArea = false
 #-------------------------------
 [198]   # Casa rosa de entramado del Huerto
+MapPosition = 0,14,11
 Name = Casa rosa de entramado del Huerto
 ShowArea = false
 #-------------------------------
 [199]   # Casa verde del Huerto
+MapPosition = 0,14,11
 Name = Casa verde del Huerto
 ShowArea = false
 #-------------------------------
 [205]   # Casa roja del Huerto - Planta de arriba
+MapPosition = 0,14,11
 Name = Casa roja del Huerto
 ShowArea = false
 #-------------------------------
 [200]   # Casa roja del Huerto
+MapPosition = 0,14,11
 Name = Casa roja del Huerto
 ShowArea = false
 #-------------------------------
 [206]   # Paseo de Carlos III
+MapPosition = 0,13,6
 Name = Paseo de Carlos III
 Outdoor = true
 SnapEdges = true
@@ -1054,6 +1186,7 @@ ShowArea = true
 BattleBack = city
 #-------------------------------
 [207]   # Herrería - Cuesta de los Pastores
+MapPosition = 0,13,4
 Name = La Herrería
 Outdoor = true
 SnapEdges = true
@@ -1061,6 +1194,7 @@ ShowArea = true
 BattleBack = forest
 #-------------------------------
 [208]   # Herrería - Fresnos y golf
+MapPosition = 0,10,4
 Name = La Herrería
 Outdoor = true
 SnapEdges = true
@@ -1068,6 +1202,7 @@ ShowArea = true
 BattleBack = forest
 #-------------------------------
 [209]   # Herrería - Cruz de los Romeros
+MapPosition = 0,7,4
 Name = La Herrería
 Outdoor = true
 SnapEdges = true
@@ -1075,6 +1210,7 @@ ShowArea = true
 BattleBack = forest
 #-------------------------------
 [210]   # La Plaza (partido) - copia de La Plaza para la escena del partido
+MapPosition = 0,12,14
 Outdoor = true
 SnapEdges = true
 ShowArea = false
@@ -1137,6 +1273,7 @@ ShowArea = false
 BattleBack = cave1
 #-------------------------------
 [219]   # Base del Team Magreb - Planta baja
+MapPosition = 0,12,14
 Name = Base del Team Magreb
 Outdoor = false
 SnapEdges = true
@@ -1144,6 +1281,7 @@ ShowArea = true
 BattleBack = indoor1
 #-------------------------------
 [220]   # Base del Team Magreb - Planta 1
+MapPosition = 0,12,14
 Name = Base del Team Magreb
 Outdoor = false
 SnapEdges = true
@@ -1151,6 +1289,7 @@ ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [221]   # Base del Team Magreb - Planta 2 (laboratorio)
+MapPosition = 0,12,14
 Name = Base del Team Magreb
 Outdoor = false
 SnapEdges = true
@@ -1158,6 +1297,7 @@ ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [222]   # Base del Team Magreb - Planta 3 (jefe)
+MapPosition = 0,12,14
 Name = Base del Team Magreb
 Outdoor = false
 SnapEdges = true
@@ -1165,6 +1305,7 @@ ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [223]   # El Ensanche - Entrada
+MapPosition = 0,17,14
 Name = El Ensanche
 Outdoor = true
 SnapEdges = true
@@ -1172,6 +1313,7 @@ ShowArea = true
 BattleBack = field
 #-------------------------------
 [224]   # El Ensanche - Obras
+MapPosition = 0,19,14
 Name = El Ensanche
 Outdoor = true
 SnapEdges = true
@@ -1179,6 +1321,7 @@ ShowArea = false
 BattleBack = field
 #-------------------------------
 [225]   # El Ensanche - Campo
+MapPosition = 0,19,16
 Name = El Ensanche
 Outdoor = true
 SnapEdges = true
@@ -1186,6 +1329,7 @@ ShowArea = false
 BattleBack = field
 #-------------------------------
 [226]   # Nave friki - Planta baja
+MapPosition = 0,19,14
 Name = Guarida del Team Friki
 Outdoor = false
 SnapEdges = true
@@ -1193,6 +1337,7 @@ ShowArea = true
 BattleBack = indoor1
 #-------------------------------
 [227]   # Nave friki - Habitaciones
+MapPosition = 0,19,14
 Name = Guarida del Team Friki
 Outdoor = false
 SnapEdges = true
@@ -1200,6 +1345,7 @@ ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [228]   # Nave friki - Jefe
+MapPosition = 0,19,14
 Name = Guarida del Team Friki
 Outdoor = false
 SnapEdges = true
@@ -1207,6 +1353,7 @@ ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [229]   # La Plaza (feria medieval)
+MapPosition = 0,12,14
 Name = La Plaza
 Outdoor = true
 SnapEdges = true
@@ -1215,6 +1362,7 @@ LocationSign = Pt town
 BattleBack = city
 #-------------------------------
 [230]   # Los Jardines (feria medieval)
+MapPosition = 0,14,14
 Name = Los Jardines
 Outdoor = true
 SnapEdges = true
@@ -1223,6 +1371,7 @@ LocationSign = Pt park
 BattleBack = field
 #-------------------------------
 [231]   # Calle Plaza - Jardines (feria medieval)
+MapPosition = 0,11,14
 Name = Calle Plaza - Jardines
 Outdoor = true
 SnapEdges = true
@@ -1231,6 +1380,7 @@ LocationSign = Pt town
 BattleBack = city
 #-------------------------------
 [232]   # Estudio de tatuajes - Tienda
+MapPosition = 0,13,9
 Name = Estudio de tatuajes
 Outdoor = false
 SnapEdges = true
@@ -1238,6 +1388,7 @@ ShowArea = true
 BattleBack = indoor3
 #-------------------------------
 [233]   # Estudio de tatuajes - Sala de la tinta (azul vacío)
+MapPosition = 0,13,9
 Name = Estudio de tatuajes
 Outdoor = false
 SnapEdges = true
@@ -1259,6 +1410,7 @@ ShowArea = false
 BattleBack = indoor3
 #-------------------------------
 [236]   # Estudio de tatuajes - Sala de Duna
+MapPosition = 0,13,9
 Name = Estudio de tatuajes
 Outdoor = false
 SnapEdges = true
@@ -1266,6 +1418,7 @@ ShowArea = false
 BattleBack = indoor3
 #-------------------------------
 [237]   # Pueblo del Canal
+MapPosition = 0,26,16
 Name = Pueblo del Canal
 Outdoor = true
 SnapEdges = true
@@ -1273,6 +1426,7 @@ ShowArea = true
 BattleBack = city
 #-------------------------------
 [238]   # Pueblo en ruinas
+MapPosition = 0,26,14
 Name = Pueblo en ruinas
 Outdoor = true
 SnapEdges = true
@@ -1280,6 +1434,7 @@ ShowArea = true
 BattleBack = field
 #-------------------------------
 [239]   # Calle del Olmo
+MapPosition = 0,9,12
 Name = Calle del Olmo
 Outdoor = true
 SnapEdges = true
@@ -1287,6 +1442,7 @@ ShowArea = true
 BattleBack = city
 #-------------------------------
 [240]   # Barrio del Olmo
+MapPosition = 0,8,12
 Name = Barrio del Olmo
 Outdoor = true
 SnapEdges = true
@@ -1294,10 +1450,12 @@ ShowArea = true
 BattleBack = city
 #-------------------------------
 [241]   # Centro Pokémon San Lorenzo
+MapPosition = 0,11,9
 Name = Centro Pokémon de San Lorenzo
 ShowArea = false
 #-------------------------------
 [242]   # Safari: Nieve
+MapPosition = 0,7,18
 Name = Safari: Nieve
 Outdoor = true
 SnapEdges = true
@@ -1305,6 +1463,7 @@ ShowArea = true
 BattleBack = snow
 #-------------------------------
 [243]   # Safari: Ruinas
+MapPosition = 0,7,18
 Name = Safari: Ruinas
 Outdoor = true
 SnapEdges = true
@@ -1312,6 +1471,7 @@ ShowArea = true
 BattleBack = sand
 #-------------------------------
 [244]   # Safari: Pantano
+MapPosition = 0,7,18
 Name = Safari: Pantano
 Outdoor = true
 SnapEdges = true
@@ -1319,6 +1479,7 @@ ShowArea = true
 BattleBack = forest
 #-------------------------------
 [245]   # Safari: Volcán
+MapPosition = 0,7,18
 Name = Safari: Volcán
 Outdoor = true
 SnapEdges = true
@@ -1326,6 +1487,7 @@ ShowArea = true
 BattleBack = rocky
 #-------------------------------
 [246]   # La Plaza (tomada) - copia de La Plaza con el Team Magreb
+MapPosition = 0,12,14
 Name = La Plaza
 Outdoor = true
 SnapEdges = true
@@ -1334,6 +1496,7 @@ LocationSign = Pt town
 BattleBack = city
 #-------------------------------
 [247]   # Casa de Jorge
+MapPosition = 0,8,12
 Name = Casa de Jorge
 Outdoor = false
 SnapEdges = true
@@ -1341,6 +1504,7 @@ ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [248]   # Plató de Jorge
+MapPosition = 0,8,12
 Name = Casa de Jorge
 Outdoor = false
 SnapEdges = true
@@ -1348,6 +1512,7 @@ ShowArea = false
 BattleBack = indoor3
 #-------------------------------
 [249]   # Anfiteatro de La Manguilla
+MapPosition = 0,1,14
 Name = Anfiteatro de La Manguilla
 Outdoor = true
 SnapEdges = true
@@ -1356,6 +1521,7 @@ LocationSign = Pt park
 BattleBack = field
 #-------------------------------
 [250]   # Cima de Abantos
+MapPosition = 0,26,1
 Name = Cima de Abantos
 Outdoor = true
 SnapEdges = true
@@ -1364,6 +1530,7 @@ Weather = Snow,60
 BattleBack = snow
 #-------------------------------
 [251]   # Caseta del anciano
+MapPosition = 0,1,14
 Name = Caseta del anciano
 Outdoor = false
 SnapEdges = true
@@ -1371,6 +1538,7 @@ ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [252]   # Safari - Iniciales
+MapPosition = 0,7,18
 Name = Safari - Iniciales
 Outdoor = true
 SnapEdges = true
@@ -1378,6 +1546,7 @@ ShowArea = true
 BattleBack = field
 #-------------------------------
 [253]   # Ladera de Abantos
+MapPosition = 0,24,2
 Name = Ladera de Abantos
 Outdoor = true
 SnapEdges = true
@@ -1386,6 +1555,7 @@ Weather = Snow,100
 BattleBack = snow
 #-------------------------------
 [254]   # Cueva de la Ladera
+MapPosition = 0,24,2
 Name = Cueva de la Ladera
 Outdoor = false
 SnapEdges = true
@@ -1393,6 +1563,7 @@ ShowArea = true
 BattleBack = cave1
 #-------------------------------
 [255]   # Entrada del Monasterio
+MapPosition = 0,11,6
 Name = Monasterio
 Outdoor = false
 SnapEdges = true
@@ -1400,6 +1571,7 @@ ShowArea = true
 BattleBack = indoor1
 #-------------------------------
 [256]   # Patio de los Reyes
+MapPosition = 0,11,5
 Name = Patio de los Reyes
 Outdoor = true
 SnapEdges = true
@@ -1407,6 +1579,7 @@ ShowArea = true
 BattleBack = city
 #-------------------------------
 [257]   # Catacumbas del Monasterio
+MapPosition = 0,11,5
 Name = Catacumbas
 Outdoor = false
 SnapEdges = true
@@ -1414,6 +1587,7 @@ ShowArea = true
 BattleBack = indoor3
 #-------------------------------
 [258]   # Gimnasio de Rober
+MapPosition = 0,11,5
 Name = Panteón de Reyes
 Outdoor = false
 SnapEdges = true
@@ -1421,6 +1595,7 @@ ShowArea = false
 BattleBack = indoor3
 #-------------------------------
 [259]   # Casino
+MapPosition = 0,19,10
 Name = Casino
 Outdoor = false
 SnapEdges = true
@@ -1428,6 +1603,7 @@ ShowArea = true
 BattleBack = indoor1
 #-------------------------------
 [260]   # Gimnasio del casino
+MapPosition = 0,19,10
 Name = Casino: el reto
 Outdoor = false
 SnapEdges = true
@@ -1435,6 +1611,7 @@ ShowArea = true
 BattleBack = indoor1
 #-------------------------------
 [261]   # Casino: sala VIP
+MapPosition = 0,19,10
 Name = Sala VIP
 Outdoor = false
 SnapEdges = true
@@ -1442,491 +1619,589 @@ ShowArea = true
 BattleBack = indoor1
 #-------------------------------
 [262]   # Casa de los ad-libs
+MapPosition = 0,8,8
 Name = Casa de los ad-libs
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [263]   # Casa del anciano
+MapPosition = 0,8,8
 Name = Casa del anciano
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [264]   # Casa del chaval
+MapPosition = 0,8,8
 Name = Casa del chaval
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [265]   # Casa del corral
+MapPosition = 0,8,8
 Name = Casa del corral
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [266]   # Casa del reloj
+MapPosition = 0,8,8
 Name = Casa del reloj
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [267]   # Casa del amigo de Pedro
+MapPosition = 0,8,8
 Name = Casa del amigo de Pedro
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [268]   # Taberna
+MapPosition = 0,8,8
 Name = Taberna
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [269]   # Casa de la madre y el vago
+MapPosition = 0,8,8
 Name = Casa de la madre y el vago
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [270]   # Casa de los Filipinos
+MapPosition = 0,8,8
 Name = Casa de los Filipinos
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [271]   # Casa de los vídeos
+MapPosition = 0,8,8
 Name = Casa de los vídeos
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [272]   # Casa de la niña
+MapPosition = 0,11,7
 Name = Casa de la niña
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [273]   # Casa del pokémaniaco
+MapPosition = 0,11,7
 Name = Casa del pokémaniaco
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [274]   # Frutería
+MapPosition = 0,11,7
 Name = Frutería
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [275]   # Casa de los iniciales
+MapPosition = 0,11,7
 Name = Casa de los iniciales
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [276]   # Casa de las llaves
+MapPosition = 0,11,7
 Name = Casa de las llaves
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [277]   # Cafetería
+MapPosition = 0,11,7
 Name = Cafetería
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [278]   # Casa del piano
+MapPosition = 0,11,7
 Name = Casa del piano
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [279]   # Portal de Floridablanca
+MapPosition = 0,11,7
 Name = Portal de Floridablanca
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [280]   # Portal de Floridablanca: 1.º
+MapPosition = 0,11,7
 Name = Portal de Floridablanca: 1.º
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [281]   # Casa de la chimenea
+MapPosition = 0,11,9
 Name = Casa de la chimenea
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [282]   # Casa de los mosquitos
+MapPosition = 0,11,9
 Name = Casa de los mosquitos
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [283]   # Bar de la plaza
+MapPosition = 0,11,9
 Name = Bar de la plaza
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [284]   # Portal de la plaza
+MapPosition = 0,11,9
 Name = Portal de la plaza
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [285]   # Portal de la plaza: 1.º
+MapPosition = 0,11,9
 Name = Portal de la plaza: 1.º
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [286]   # Tienda de la plaza
+MapPosition = 0,11,9
 Name = Tienda de la plaza
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [287]   # Casa del vecino
+MapPosition = 0,13,9
 Name = Casa del vecino
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [288]   # Casa del matrimonio
+MapPosition = 0,13,9
 Name = Casa del matrimonio
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [289]   # Casa del fiestero
+MapPosition = 0,13,9
 Name = Casa del fiestero
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [290]   # Casa de la joven promesa
+MapPosition = 0,13,9
 Name = Casa de la joven promesa
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [291]   # Casa de las rocas
+MapPosition = 0,13,9
 Name = Casa de las rocas
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [292]   # Casa de los chavales
+MapPosition = 0,15,9
 Name = Casa de los chavales
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [293]   # Casa de la abuela
+MapPosition = 0,15,9
 Name = Casa de la abuela
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [294]   # Casa ocupada
+MapPosition = 0,15,9
 Name = Casa ocupada
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [295]   # Calle Juan de Toledo: casa 1
+MapPosition = 0,17,10
 Name = Calle Juan de Toledo: casa 1
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [296]   # Calle Juan de Toledo: casa 2
+MapPosition = 0,17,10
 Name = Calle Juan de Toledo: casa 2
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [297]   # Calle Juan de Toledo: casa 3
+MapPosition = 0,17,10
 Name = Calle Juan de Toledo: casa 3
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [298]   # Restaurante con terraza
+MapPosition = 0,17,10
 Name = Restaurante con terraza
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [299]   # Calle Juan de Toledo: casa 4
+MapPosition = 0,17,10
 Name = Calle Juan de Toledo: casa 4
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [300]   # Calle Juan de Toledo: casa 5
+MapPosition = 0,17,10
 Name = Calle Juan de Toledo: casa 5
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [301]   # Calle Juan de Toledo: casa 6
+MapPosition = 0,17,10
 Name = Calle Juan de Toledo: casa 6
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [302]   # Calle Juan de Toledo: casa 7
+MapPosition = 0,17,10
 Name = Calle Juan de Toledo: casa 7
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [303]   # Calle Juan de Toledo: casa 8
+MapPosition = 0,17,10
 Name = Calle Juan de Toledo: casa 8
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [304]   # Calle Juan de Toledo: casa 9
+MapPosition = 0,17,10
 Name = Calle Juan de Toledo: casa 9
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [305]   # Calle Juan de Toledo: casa 10
+MapPosition = 0,17,10
 Name = Calle Juan de Toledo: casa 10
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [306]   # La carpa de la vidente
+MapPosition = 0,19,10
 Name = La carpa de la vidente
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [307]   # Comisaría
+MapPosition = 0,19,10
 Name = Comisaría
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [308]   # Floristería
+MapPosition = 0,19,10
 Name = Floristería
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [309]   # Recreativos
+MapPosition = 0,19,10
 Name = Recreativos
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [310]   # Tienda de móviles (bajo el puente)
+MapPosition = 0,19,10
 Name = Tienda de móviles (bajo el puente)
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [311]   # Tienda de horóscopos
+MapPosition = 0,19,10
 Name = Tienda de horóscopos
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [312]   # Plaza de toros: patio y museo
+MapPosition = 0,21,10
 Name = Plaza de toros: patio y museo
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [313]   # Galería de arte
+MapPosition = 0,21,10
 Name = Galería de arte
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [314]   # Ultramarinos
+MapPosition = 0,21,10
 Name = Ultramarinos
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [315]   # Plaza de Toros: casa 1
+MapPosition = 0,21,10
 Name = Plaza de Toros: casa 1
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [316]   # Plaza de Toros: casa 2
+MapPosition = 0,21,10
 Name = Plaza de Toros: casa 2
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [317]   # Plaza de Toros: casa 3
+MapPosition = 0,21,10
 Name = Plaza de Toros: casa 3
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [318]   # Plaza de Toros: casa 4
+MapPosition = 0,21,10
 Name = Plaza de Toros: casa 4
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [319]   # Plaza de Toros: casa 5
+MapPosition = 0,21,10
 Name = Plaza de Toros: casa 5
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [320]   # Plaza de Toros: casa 6
+MapPosition = 0,21,10
 Name = Plaza de Toros: casa 6
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [321]   # Ahorramas
+MapPosition = 0,22,14
 Name = Ahorramas
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [322]   # Barrio de las Pozas: casa 1
+MapPosition = 0,22,14
 Name = Barrio de las Pozas: casa 1
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [323]   # Barrio de las Pozas: casa 2
+MapPosition = 0,22,14
 Name = Barrio de las Pozas: casa 2
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [324]   # Barrio de las Pozas: casa 3
+MapPosition = 0,22,14
 Name = Barrio de las Pozas: casa 3
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [325]   # Barrio de las Pozas: casa 4
+MapPosition = 0,22,14
 Name = Barrio de las Pozas: casa 4
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [326]   # Barrio de las Pozas: casa 5
+MapPosition = 0,22,14
 Name = Barrio de las Pozas: casa 5
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [327]   # Centro cultural
+MapPosition = 0,13,12
 Name = Centro cultural
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [328]   # Ensanche: casa 1
+MapPosition = 0,17,14
 Name = Ensanche: casa 1
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [329]   # Ensanche: casa 2
+MapPosition = 0,17,14
 Name = Ensanche: casa 2
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [330]   # Ensanche: casa 3
+MapPosition = 0,17,14
 Name = Ensanche: casa 3
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [331]   # Ensanche - Obras: casa 1
+MapPosition = 0,19,14
 Name = Ensanche - Obras: casa 1
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [332]   # Ensanche - Campo: casa 1
+MapPosition = 0,19,16
 Name = Ensanche - Campo: casa 1
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [333]   # Granero
+MapPosition = 0,19,16
 Name = Granero
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [334]   # Pueblo del Canal: casa 1
+MapPosition = 0,26,16
 Name = Pueblo del Canal: casa 1
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [335]   # Pueblo del Canal: casa 2
+MapPosition = 0,26,16
 Name = Pueblo del Canal: casa 2
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [336]   # Pueblo del Canal: casa 3
+MapPosition = 0,26,16
 Name = Pueblo del Canal: casa 3
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [337]   # Pueblo del Canal: casa 4
+MapPosition = 0,26,16
 Name = Pueblo del Canal: casa 4
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [338]   # Pueblo del Canal: casa 5
+MapPosition = 0,26,16
 Name = Pueblo del Canal: casa 5
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [339]   # Pueblo del Canal: casa 6
+MapPosition = 0,26,16
 Name = Pueblo del Canal: casa 6
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [340]   # Casa atrancada
+MapPosition = 0,26,16
 Name = Casa atrancada
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [341]   # Casa atrancada
+MapPosition = 0,26,16
 Name = Casa atrancada
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [342]   # Calle de en medio: casa 1
+MapPosition = 0,9,12
 Name = Calle de en medio: casa 1
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [343]   # Calle de en medio: casa 2
+MapPosition = 0,9,12
 Name = Calle de en medio: casa 2
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [344]   # Calle de en medio: casa 3
+MapPosition = 0,9,12
 Name = Calle de en medio: casa 3
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [345]   # Calle de en medio: casa 4
+MapPosition = 0,9,12
 Name = Calle de en medio: casa 4
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [346]   # Calle de en medio: casa 5
+MapPosition = 0,9,12
 Name = Calle de en medio: casa 5
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [347]   # Las dos calles: casa 1
+MapPosition = 0,8,12
 Name = Las dos calles: casa 1
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [348]   # Las dos calles: casa 2
+MapPosition = 0,8,12
 Name = Las dos calles: casa 2
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [349]   # Las dos calles: casa 3
+MapPosition = 0,8,12
 Name = Las dos calles: casa 3
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [350]   # Las dos calles: casa 4
+MapPosition = 0,8,12
 Name = Las dos calles: casa 4
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [351]   # Las dos calles: casa 5
+MapPosition = 0,8,12
 Name = Las dos calles: casa 5
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [352]   # Las dos calles: casa 6
+MapPosition = 0,8,12
 Name = Las dos calles: casa 6
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [353]   # Las dos calles: casa 7
+MapPosition = 0,8,12
 Name = Las dos calles: casa 7
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [354]   # Las dos calles: casa 8
+MapPosition = 0,8,12
 Name = Las dos calles: casa 8
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [355]   # Las dos calles: casa 9
+MapPosition = 0,8,12
 Name = Las dos calles: casa 9
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [356]   # Las dos calles: casa 10
+MapPosition = 0,8,12
 Name = Las dos calles: casa 10
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [357]   # Las dos calles: casa 11
+MapPosition = 0,8,12
 Name = Las dos calles: casa 11
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [358]   # Casa de Raúl
+MapPosition = 0,8,12
 Name = Casa de Raúl
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
 [359]   # Casa de Raúl: el búnker
+MapPosition = 0,8,12
 Name = Casa de Raúl: el búnker
 ShowArea = false
 BattleBack = indoor1

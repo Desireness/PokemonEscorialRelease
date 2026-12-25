@@ -100,16 +100,16 @@ class Battle
       trainerName = pbGetOwnerName(idxBattler)
       case battler.pokemon.megaMessage
       when 1
-        pbDisplay(_INTL("{1}'s fervent wish has reached {2}!", trainerName, battler.pbThis))
+        pbDisplay(_INTL("¡El ferviente deseo de {1} ha llegado hasta {2}!", trainerName, battler.pbThis))
       else
-        pbDisplay(_INTL("{1}'s {2} is reacting to {3}'s {4}!",
+        pbDisplay(_INTL("¡La {2} de {1} está reaccionando al {4} de {3}!",
                         battler.pbThis, battler.itemName, trainerName, pbGetMegaRingName(idxBattler)))
       end
     end
     pbAnimateMegaEvolution(battler)
     megaName = battler.pokemon.megaName
     megaName = _INTL("Mega {1}", battler.pokemon.speciesName) if nil_or_empty?(megaName)
-    pbDisplay(_INTL("{1} has Mega Evolved into {2}!", battler.pbThis, megaName))
+    pbDisplay(_INTL("¡{1} ha megaevolucionado en {2}!", battler.pbThis, megaName))
     side  = battler.idxOwnSide
     owner = pbGetOwnerIndexFromBattlerIndex(idxBattler)
     @megaEvolution[side][owner] = -2

@@ -27,6 +27,7 @@ module EscorialSafari
       pbMessage(_INTL("La estamos preparando. Te llamaremos cuando esté lista."))
     end
     NameBox.dispose
+    EscorialTelefono.guarda_safari if defined?(EscorialTelefono)   # Te pide el número
   end
 
   # Zona que toca anunciar por teléfono, o nil.

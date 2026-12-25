@@ -9,6 +9,10 @@
 #===============================================================================
 module EscorialAlfas
   DATOS = {
+    :UNFEZANT => {
+      :forma => 0, :nivel => 66, :barras => 2, :habilidad => :SUPERLUCK,
+      :ataques => [:BRAVEBIRD, :NIGHTSLASH, :UTURN, :ROOST]
+    },
     :FURRET => {
       :forma => 1, :nivel => 57, :barras => 2, :habilidad => :HURTOESPECIALIZADO,
       :ataques => [:LATIGAZOSALVAJE, :DOUBLEEDGE, :SUCKERPUNCH, :UTURN]

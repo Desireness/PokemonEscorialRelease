@@ -7384,3 +7384,15 @@ Pocket = 1
 Price = 0
 FieldUse = OnPokemon
 Description = Granito del Monasterio. Hace que Sceptile, Infernape o Inteleon adopten su Forma Escorial.
+
+#-------------------------------
+[TM156]
+Name = MT156
+NamePlural = MT156s
+Pocket = 4
+Price = 3000
+BPPrice = 32
+FieldUse = TM
+Flags = Fling_90
+Move = METEORBEAM
+Description =

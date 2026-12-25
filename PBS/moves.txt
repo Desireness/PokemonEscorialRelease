@@ -10204,3 +10204,25 @@ Target = NearOther
 FunctionCode = EscorialLanzaOsario
 Flags = CanProtect,CanMirrorMove
 Description = Arroja su arma como último recurso. Al perderla, el usuario deja de ser de tipo Acero.
+#-------------------------------
+[CORONAPETREA]
+Name = Corona Pétrea
+Type = ROCK
+Category = Status
+Accuracy = 0
+TotalPP = 10
+Target = User
+FunctionCode = EscorialCoronaPetrea
+Description = La corona despierta: sube el Ataque, la Defensa y la Defensa Especial.
+#-------------------------------
+[COLADELOCASO]
+Name = Cola del Ocaso
+Type = ROCK
+Category = Physical
+Power = 35
+Accuracy = 95
+TotalPP = 10
+Target = NearOther
+FunctionCode = EscorialColaOcaso
+Flags = Contact,CanProtect,CanMirrorMove
+Description = Golpea tres veces seguidas con la cola y sus pinchos.

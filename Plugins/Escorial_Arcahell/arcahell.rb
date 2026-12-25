@@ -5,7 +5,7 @@
 # Devuelve true solo si el jugador lo derrota.
 #===============================================================================
 module EscorialArcahell
-  NIVEL       = 43
+  NIVEL       = 66
   BARRAS_VIDA = 2   # multiplica sus PS (1 = PS normales)
 end
 

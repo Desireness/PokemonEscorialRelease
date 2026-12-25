@@ -1,0 +1,5 @@
+Name       = Escorial_Taxi
+Version    = 1.0
+Essentials = 21.1
+Requires   = Escorial_Telefono
+Credits    = Pokemon Escorial

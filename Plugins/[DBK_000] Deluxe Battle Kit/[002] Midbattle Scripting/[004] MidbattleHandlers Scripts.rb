@@ -223,7 +223,7 @@ MidbattleHandlers.add(:midbattle_global, :wild_mega_battle,
       PBDebug.log("[Midbattle Global] #{logname} damage cap reached")
       foe.unMega
       battle.disablePokeBalls = false
-      battle.pbDisplayPaused(_INTL("{1}'s Mega Evolution faded!\nIt may now be captured!", foe.pbThis))
+      battle.pbDisplayPaused(_INTL("¡La megaevolución de {1} se ha desvanecido!\n¡Ya se puede capturar!", foe.pbThis))
     #---------------------------------------------------------------------------
     # Tracks player's win count.
     when "BattleEndWin"

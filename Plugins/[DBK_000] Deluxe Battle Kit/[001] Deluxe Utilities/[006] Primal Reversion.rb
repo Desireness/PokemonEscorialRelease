@@ -35,7 +35,7 @@ class Battle
     pbDeluxeTriggers(idxBattler, nil, "BeforePrimalReversion", battler.species, *battler.pokemon.types)
     @scene.pbAnimateSubstitute(idxBattler, :hide)
     pbAnimatePrimalReversion(battler)
-    pbDisplay(_INTL("{1}'s Primal Reversion!\nIt reverted to its primal form!", battler.pbThis))
+    pbDisplay(_INTL("¡Regresión primigenia de {1}!\n¡Ha recuperado su forma primigenia!", battler.pbThis))
     pbDeluxeTriggers(idxBattler, nil, "AfterPrimalReversion", battler.species, *battler.pokemon.types)
     @scene.pbAnimateSubstitute(idxBattler, :show)
   end
