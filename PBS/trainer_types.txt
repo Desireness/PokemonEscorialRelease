@@ -606,6 +606,7 @@ Gender = Male
 BaseMoney = 70
 SkillLevel = 80
 Flags = ReserveLastPokemon
+BattleBGM = TemaHita
 #-------------------------------
 [RECLUTAMAGREB2]
 Name = Recluta Magrebí
@@ -663,7 +664,7 @@ Gender = Male
 BaseMoney = 100
 SkillLevel = 100
 Flags = ReserveLastPokemon
-BattleBGM = Battle Gym Leader
+BattleBGM = TemaCachundra
 #-------------------------------
 [PEDROSANCHEZ]
 Name = Jefe Magrebí
@@ -728,9 +729,11 @@ Name = Colega
 Gender = Male
 BaseMoney = 80
 SkillLevel = 100
+BattleBGM = TemaChar
 #-------------------------------
 [PROFEPEDRO]
 Name = Profesor
 Gender = Male
 BaseMoney = 80
 SkillLevel = 100
+BattleBGM = TemaProfPedro

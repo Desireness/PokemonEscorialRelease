@@ -230,7 +230,7 @@ module EscorialTelefono
       }
     },
     :pedro => {
-      :nombre => "Profesor Pedro", :art => "el profesor Pedro", :grafico => "trainer_SCIENTIST", :donde => 125,
+      :nombre => "Profesor Pedro", :art => "el profesor Pedro", :grafico => "Pedro", :donde => 125,
       :cuando => proc { sw(148) },   # Ya te ha llamado él
       :llamar => proc {
         next ["Chaval, han visto un Pokémon raro.", "Está en la Casita del Príncipe. Ve con cuidado."] if !sw(152)

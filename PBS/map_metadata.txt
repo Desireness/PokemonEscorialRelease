@@ -2207,3 +2207,51 @@ Name = Casa de Raúl: el búnker
 ShowArea = false
 BattleBack = indoor1
 #-------------------------------
+#-------------------------------
+[360]   # Sala de la Muerte
+Name = Sala de la Muerte
+Outdoor = false
+SnapEdges = true
+ShowArea = true
+BattleBack = elite1
+#-------------------------------
+[361]   # Sala de la Guerra
+Name = Sala de la Guerra
+Outdoor = false
+SnapEdges = true
+ShowArea = true
+BattleBack = elite2
+#-------------------------------
+[362]   # Sala de la Peste
+Name = Sala de la Peste
+Outdoor = false
+SnapEdges = true
+ShowArea = true
+BattleBack = elite3
+#-------------------------------
+[363]   # Sala del Hambre
+Name = Sala del Hambre
+Outdoor = false
+SnapEdges = true
+ShowArea = true
+BattleBack = elite4
+#-------------------------------
+[364]   # Sala del Campeón
+Name = Sala del Campeón
+Outdoor = false
+SnapEdges = true
+ShowArea = true
+BattleBack = elite5
+#-------------------------------
+[365]   # Sala del Alto Mando
+Name = Sala del Alto Mando
+Outdoor = false
+SnapEdges = true
+ShowArea = true
+BattleBack = elite1
+#-------------------------------
+[366]   # Camino de las Medallas
+Name = Camino de las Medallas
+Outdoor = false
+SnapEdges = true
+ShowArea = true

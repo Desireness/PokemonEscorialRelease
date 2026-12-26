@@ -9,11 +9,12 @@ module EscorialLevelCap
   POR_MEDALLAS = [15, 24, 30, 38, 45, 52, 60, 68]   # 0, 1, 2... medallas
 
   # Con las 8 medallas: [interruptor ya activado, tope]. Manda el primero que lo esté.
-  # 280-283 Jinetes (Félix, Hita, Mister, Wael) y 284 campeón: LOS TIENE QUE PONER LA LIGA.
-  LIGA = [[284, 100], [283, 85], [282, 84], [281, 83], [280, 82],
+  # 280-282 Félix, Wael y Hita (orden libre), 283 Mister, 284 campeón.
+  LIGA = [[284, 100], [283, 85],
           [278, 81],   # torneo de Abantos ganado, Liga abierta
           [274, 80]]   # Aron derrotado
   CON_OCHO = 72
+  EN_LIGA = [280, 281, 282]   # Félix, Wael, Hita en cualquier orden: 82, 83, 84
 
   module_function
 
@@ -21,6 +22,10 @@ module EscorialLevelCap
     maximo = GameData::GrowthRate.max_level
     medallas = $player.badge_count
     return [POR_MEDALLAS[medallas], maximo].min if medallas < POR_MEDALLAS.length
+    hechos = EN_LIGA.count { |sw| $game_switches && $game_switches[sw] }
+    if hechos > 0 && !($game_switches[283] || $game_switches[284])
+      return [81 + hechos, maximo].min
+    end
     paso = LIGA.find { |sw, _| $game_switches && $game_switches[sw] }
     return [paso ? paso[1] : CON_OCHO, maximo].min
   end

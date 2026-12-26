@@ -19,7 +19,7 @@ module EscorialVecinos
   suelto = proc { |k| proc { e(:perros) && !e(k) } }
   v 139, 14, 4, 2, "Followers/SNUBBULL", "Snubbull", ["(Un Snubbull escondido. Le han hecho burla por ser rosa.)"],
     :id => :snubbull, :hace => :perro, :vivo => true, :si => suelto.call(:snubbull)
-  v 84, 21, 31, 2, "Followers/YAMPER", "Yamper", ["(Un Yamper. Persigue trenes. Todavía no ha pillado ninguno.)"],
+  v 84, 32, 36, 2, "Followers/YAMPER", "Yamper", ["(Un Yamper. Persigue trenes. Todavía no ha pillado ninguno.)"],
     :id => :yamper, :hace => :perro, :vivo => true, :si => suelto.call(:yamper)
   v 207, 30, 13, 2, "Followers/ROCKRUFF", "Rockruff", ["(Un Rockruff vigila una piedra. Es SU piedra.)"],
     :id => :rockruff, :hace => :perro, :vivo => true, :si => suelto.call(:rockruff)

@@ -21,9 +21,7 @@ def pbCombateAlfaAnfiteatro
   pkmn.shiny = false
   pkmn.forget_all_moves
   EscorialAlfaAnfiteatro::ATAQUES.each { |m| pkmn.learn_move(m) }
-  pkmn.hp_level = EscorialAlfaAnfiteatro::BARRAS_VIDA
-  pkmn.calc_stats
-  pkmn.hp = pkmn.totalhp
+  EscorialAlfaFuerza.dar(pkmn, EscorialAlfaAnfiteatro::BARRAS_VIDA)
   setBattleRule("disablePokeBalls")
   setBattleRule("cannotRun")
   setBattleRule("battleBGM", "Battle roaming")

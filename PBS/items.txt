@@ -7396,3 +7396,13 @@ FieldUse = TM
 Flags = Fling_90
 Move = METEORBEAM
 Description =
+[BOTONVICTORIA]
+Name = Botón de Victoria
+NamePlural = Botones de Victoria
+Pocket = 7
+Price = 0
+FieldUse = Direct
+BattleUse = Direct
+Flags = KeyItem
+Description = Solo para pruebas. Gana los combates por ti.
+#-------------------------------

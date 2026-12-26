@@ -35,9 +35,7 @@ module EscorialAlfas
     pkmn.item = nil
     pkmn.forget_all_moves
     d[:ataques].each { |m| pkmn.learn_move(m) }
-    pkmn.hp_level = d[:barras]
-    pkmn.calc_stats
-    pkmn.hp = pkmn.totalhp
+    EscorialAlfaFuerza.dar(pkmn, d[:barras])
     return pkmn
   end
 end

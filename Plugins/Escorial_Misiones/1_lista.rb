@@ -251,10 +251,10 @@ module EscorialMisiones
       :antes => "Le ganaste a Rober. Ya tienes la 7ª medalla.",
       :hecho => proc { sw(10) } },
     # Guion12
-    { :donde => "Casita del Príncipe",
+    { :donde => "Ermita de la Virgen de Gracia",
       :que   => "Encárgate del perro rabioso.",
-      :pista => "En el jardín de atrás de la Casita.",
-      :antes => "Te encargaste del alfa de la Casita.",
+      :pista => "Junto a la cueva, al lado de la ermita.",
+      :antes => "Te encargaste del alfa de la ermita.",
       :hecho => proc { sw(262) } },
     { :donde => "Los Jardines",
       :que   => "Acaba con la plaga de Pidoves.",

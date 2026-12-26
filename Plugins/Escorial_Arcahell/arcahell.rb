@@ -13,9 +13,7 @@ def pbCombateArcahell
   pkmn = Pokemon.new(:ARCAHELL, EscorialArcahell::NIVEL)
   GameData::Stat.each_main { |s| pkmn.iv[s.id] = Pokemon::IV_STAT_LIMIT }
   pkmn.shiny = false
-  pkmn.hp_level = EscorialArcahell::BARRAS_VIDA
-  pkmn.calc_stats
-  pkmn.hp = pkmn.totalhp
+  EscorialAlfaFuerza.dar(pkmn, EscorialArcahell::BARRAS_VIDA)
   setBattleRule("disablePokeBalls")
   setBattleRule("cannotRun")
   setBattleRule("battleBGM", "Battle roaming")
