@@ -8,11 +8,21 @@
 module EscorialLevelCap
   POR_MEDALLAS = [15, 24, 30, 38, 45, 52, 60, 68]   # 0, 1, 2... medallas
 
+  # Con las 8 medallas: [interruptor ya activado, tope]. Manda el primero que lo esté.
+  # 280-283 Jinetes (Félix, Hita, Mister, Wael) y 284 campeón: LOS TIENE QUE PONER LA LIGA.
+  LIGA = [[284, 100], [283, 85], [282, 84], [281, 83], [280, 82],
+          [278, 81],   # torneo de Abantos ganado, Liga abierta
+          [274, 80]]   # Aron derrotado
+  CON_OCHO = 72
+
   module_function
 
   def tope
     maximo = GameData::GrowthRate.max_level
-    return [POR_MEDALLAS[$player.badge_count] || maximo, maximo].min
+    medallas = $player.badge_count
+    return [POR_MEDALLAS[medallas], maximo].min if medallas < POR_MEDALLAS.length
+    paso = LIGA.find { |sw, _| $game_switches && $game_switches[sw] }
+    return [paso ? paso[1] : CON_OCHO, maximo].min
   end
 
   # Experiencia con la que se llega justo al nivel del tope
@@ -27,6 +37,8 @@ module EscorialLevelCap
   def avisa(pkmn, scene)
     if tope >= GameData::GrowthRate.max_level
       scene.pbDisplay(_INTL("No tendría ningún efecto."))
+    elsif $player.badge_count >= POR_MEDALLAS.length
+      scene.pbDisplay(_INTL("{1} no puede pasar del Nv. {2} por ahora.", pkmn.name, tope))
     else
       scene.pbDisplay(_INTL("{1} no puede pasar del Nv. {2} hasta que consigas otra medalla.", pkmn.name, tope))
     end

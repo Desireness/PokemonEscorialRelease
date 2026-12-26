@@ -26491,3 +26491,27 @@ Category = Corona Solar
 Pokedex = Se cree que proviene de otro mundo. El brillo que emite su cuerpo es tal que puede hacer que la noche más profunda parezca pleno día.
 Generation = 8
 Flags = Legendary
+#-------------------------------
+[URSORUM]
+Name = Ursorum
+Types = GROUND,GRASS
+BaseStats = 150,150,130,60,90,100
+GenderRatio = Genderless
+GrowthRate = Slow
+BaseExp = 340
+EVs = ATTACK,3
+CatchRate = 3
+Happiness = 0
+Abilities = THICKFAT
+Moves = 0,WOODHAMMER,1,HEADLONGRUSH,1,HORNLEECH,1,CRUNCH,1,SWORDSDANCE
+TutorMoves = AERIALACE,AVALANCHE,BODYPRESS,BODYSLAM,BRICKBREAK,BULKUP,BULLDOZE,CHARM,CLOSECOMBAT,CRUNCH,CURSE,DIG,DOUBLEEDGE,DRAINPUNCH,EARTHPOWER,EARTHQUAKE,ENDURE,FACADE,FAKETEARS,FIREPUNCH,FLING,FOCUSPUNCH,GIGAIMPACT,GUNKSHOT,HARDPRESS,HEAVYSLAM,HELPINGHAND,HIGHHORSEPOWER,HYPERBEAM,HYPERVOICE,ICEPUNCH,LOWKICK,METALCLAW,METRONOME,PLAYROUGH,PROTECT,RAINDANCE,REST,ROAR,ROCKSLIDE,ROCKTOMB,SCARYFACE,SEEDBOMB,SHADOWCLAW,SLEEPTALK,SMACKDOWN,STOMPINGTANTRUM,STONEEDGE,SUBSTITUTE,SUNNYDAY,SUPERCELLSLAM,SWIFT,SWORDSDANCE,TAKEDOWN,TAUNT,THIEF,THROATCHOP,THUNDERPUNCH,TRAILBLAZE,UPROAR
+EggGroups = Undiscovered
+HatchSteps = 30720
+Height = 2.4
+Weight = 290.0
+Color = Brown
+Shape = Quadruped
+Habitat = Mountain
+Category = Orbe
+Pokedex = Duerme dentro del Orbe de la Vida. Despierta absorbiendo la energía de quienes tiene cerca.
+Generation = 8

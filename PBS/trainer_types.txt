@@ -722,3 +722,15 @@ SkillLevel = 100
 Flags = ReserveLastPokemon
 BattleBGM = TemaOlmo
 #-------------------------------
+#-------------------------------
+[CHARLIE]
+Name = Colega
+Gender = Male
+BaseMoney = 80
+SkillLevel = 100
+#-------------------------------
+[PROFEPEDRO]
+Name = Profesor
+Gender = Male
+BaseMoney = 80
+SkillLevel = 100

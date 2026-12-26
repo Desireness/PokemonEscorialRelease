@@ -1,25 +1,39 @@
 #===============================================================================
-# Pokémon Escorial - Partidas de antes de que existiera el aviso de la plaza
+# Pokémon Escorial - Partidas de versiones anteriores
 #
-# Al salir del gimnasio de Hernán (mapa 130, evento 34) el prota dice "Debería
-# acercarme a la plaza" y se enciende el 124, que lanza la escena del partido en
-# La Plaza (48). Quien ganó a Hernán antes de que se añadiera, o no llegó a verlo,
-# se quedaba sin escena. Con esto, al entrar en La Plaza con la 3ª medalla y sin
-# haber avanzado más, la escena salta igual. En partidas normales no hace nada.
+# Quien pasó por un punto antes de que se añadiera la escena siguiente se queda
+# parado. Esto lo detecta al entrar en un mapa y al dar un paso, y enciende lo
+# que falta. En partidas normales no hace nada. Para añadir un caso, meter otro
+# "if" en revisar.
 #===============================================================================
-EventHandlers.add(:on_enter_map, :escorial_partidas_antiguas,
-  proc { |_old_map_id|
-    next if !$player || !$game_switches || !$game_map
-    next if !$player.badges[2]
-    # La medalla ya está: que la historia también lo sepa
-    if !$game_switches[6]
-      $game_switches[6] = true
-      $game_map.need_refresh = true
+module EscorialPartidasAntiguas
+  module_function
+
+  def revisar
+    return if !$player || !$game_switches || !$game_map
+    return if !$player.badges[2]
+    s = $game_switches
+    antes = [s[6], s[124], s[139]]
+    # 3ª medalla ganada, pero la historia no lo sabe
+    s[6] = true if !s[6]
+    # Ganó a Hernán antes de que existiera el aviso de la plaza (13 dic)
+    if $game_map.map_id == 48 && [124, 125, 126, 127, 131, 139, 142, 7].none? { |i| s[i] }
+      s[124] = true
     end
-    next if $game_map.map_id != 48
-    # 124: aviso dado. 125: escena vista. Los demás son de más adelante.
-    next if [124, 125, 126, 127, 131, 139, 142, 7].any? { |s| $game_switches[s] }
-    $game_switches[124] = true
-    $game_map.need_refresh = true
-  }
+    # Recuperó el balón y vio la escena de Hita y los frikis con la versión del
+    # 22 dic, que acababa ahí: la feria medieval (139) no llegaba a empezar.
+    # 135 y 136 están encendidos mientras duran esas escenas.
+    if s[126] && s[131] && [135, 136, 139, 142, 7].none? { |i| s[i] }
+      s[139] = true
+    end
+    $game_map.need_refresh = true if antes != [s[6], s[124], s[139]]
+  end
+end
+
+EventHandlers.add(:on_enter_map, :escorial_partidas_antiguas,
+  proc { |_old_map_id| EscorialPartidasAntiguas.revisar }
+)
+
+EventHandlers.add(:on_player_step_taken, :escorial_partidas_antiguas,
+  proc { EscorialPartidasAntiguas.revisar }
 )
