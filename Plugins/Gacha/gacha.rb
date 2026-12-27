@@ -21,8 +21,8 @@ module Gacha
   PITY_LIMIT = 30   # a la tirada 30 sin premio raro o epico, la siguiente es epica
 
   # Probabilidades de cada rareza (son pesos, no hace falta que sumen 100)
-  TIER_WEIGHTS     = { :comun => 70, :raro => 25, :epico => 5 }
-  TIER_WEIGHTS_ORO = { :raro => 80, :epico => 20 }   # la dorada nunca da comun
+  TIER_WEIGHTS     = { :comun => 78, :raro => 19, :epico => 3 }
+  TIER_WEIGHTS_ORO = { :raro => 88, :epico => 12 }   # la dorada nunca da comun
 
   # Tabla de premios. Cada linea: [peso, tipo, dato, extra]
   #   :money   -> [peso, :money, cantidad]
@@ -48,7 +48,7 @@ module Gacha
     [12, :item, :ULTRABALL, 5],
     [10, :item, :MAXREVIVE, 2],
     [8,  :item, :FULLRESTORE, 3],
-    [8,  :item, :RARECANDY, 2],
+    [8,  :item, :RARECANDY, 1],
     [6,  :item, :FIRESTONE, 1],
     [6,  :item, :WATERSTONE, 1],
     [5,  :item, :THUNDERSTONE, 1],
@@ -61,8 +61,8 @@ module Gacha
     [2,  :pokemon, :RIOLU, 15]
   ],
   :epico => [
-    [15, :item, :RARECANDY, 5],
-    [12, :item, :MASTERBALL, 1],
+    [15, :item, :RARECANDY, 3],
+    [4,  :item, :MASTERBALL, 1],
     [10, :item, :ABILITYCAPSULE, 1],
     [8,  :item, :ABILITYPATCH, 1],
     [8,  :item, :LIFEORB, 1],

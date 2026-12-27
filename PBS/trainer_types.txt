@@ -725,7 +725,7 @@ BattleBGM = TemaOlmo
 #-------------------------------
 #-------------------------------
 [CHARLIE]
-Name = Colega
+Name = Rubia falsa
 Gender = Male
 BaseMoney = 80
 SkillLevel = 100
@@ -737,3 +737,44 @@ Gender = Male
 BaseMoney = 80
 SkillLevel = 100
 BattleBGM = TemaProfPedro
+#-------------------------------
+[JINETE_FELIX]
+Name = Jinete del Apocalipsis
+Gender = Male
+BaseMoney = 150
+SkillLevel = 100
+Flags = ReserveLastPokemon
+BattleBGM = TemaJineteFelix
+#-------------------------------
+[JINETE_WAEL]
+Name = Jinete del Apocalipsis
+Gender = Male
+BaseMoney = 150
+SkillLevel = 100
+Flags = ReserveLastPokemon
+BattleBGM = TemaJineteWael
+#-------------------------------
+[JINETE_HITA]
+Name = Jinete del Apocalipsis
+Gender = Male
+BaseMoney = 150
+SkillLevel = 100
+Flags = ReserveLastPokemon
+BattleBGM = TemaJineteHita
+#-------------------------------
+[JINETE_MISTER]
+Name = Jinete del Apocalipsis
+Gender = Male
+BaseMoney = 150
+SkillLevel = 100
+Flags = ReserveLastPokemon
+BattleBGM = TemaJineteMister
+#-------------------------------
+[CHATGPT]
+Name = Campeón
+Gender = Unknown
+BaseMoney = 200
+SkillLevel = 100
+Flags = ReserveLastPokemon
+BattleBGM = TemaChatGPT
+#-------------------------------

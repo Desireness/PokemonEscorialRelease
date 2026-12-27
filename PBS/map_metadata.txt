@@ -2255,3 +2255,10 @@ Name = Camino de las Medallas
 Outdoor = false
 SnapEdges = true
 ShowArea = true
+#-------------------------------
+[367]   # Casa Char (pasillo)
+Name = Casa Char
+MapPosition = 0,12,14
+Outdoor = false
+SnapEdges = true
+BattleBack = indoor1
