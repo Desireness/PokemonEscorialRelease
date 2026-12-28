@@ -4384,7 +4384,7 @@ BPPrice = 32
 FieldUse = TM
 Flags = Fling_10
 Move = HAIL
-Description = Tormenta de granizo que dura cinco turnos. Hiere a s, excepto a los de tipo Hielo.
+Description = Tormenta de granizo que dura cinco turnos. Hiere a todos, excepto a los de tipo Hielo.
 #-------------------------------
 [TM08]
 Name = MT08
@@ -4714,7 +4714,7 @@ BPPrice = 32
 FieldUse = TM
 Flags = Fling_10
 Move = SANDSTORM
-Description = Tormenta de arena que dura cinco turnos y hiere a s, excepto a los de tipo Roca, Tierra y Acero.
+Description = Tormenta de arena que dura cinco turnos y hiere a todos, excepto a los de tipo Roca, Tierra y Acero.
 #-------------------------------
 [TM38]
 Name = MT38

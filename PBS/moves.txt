@@ -4590,7 +4590,7 @@ Accuracy = 0
 TotalPP = 10
 Target = BothSides
 FunctionCode = StartHailWeather
-Description = Tormenta de granizo que dura cinco turnos. Hiere a s, excepto a los de tipo Hielo.
+Description = Tormenta de granizo que dura cinco turnos. Hiere a todos, excepto a los de tipo Hielo.
 #-------------------------------
 [HAZE]
 Name = Niebla
@@ -7909,7 +7909,7 @@ TotalPP = 10
 Target = BothSides
 FunctionCode = StartSandstormWeather
 Flags = Wind
-Description = Tormenta de arena que dura cinco turnos y hiere a s, excepto a los de tipo Roca, Tierra y Acero.
+Description = Tormenta de arena que dura cinco turnos y hiere a todos, excepto a los de tipo Roca, Tierra y Acero.
 #-------------------------------
 [STEALTHROCK]
 Name = Trampa Rocas
