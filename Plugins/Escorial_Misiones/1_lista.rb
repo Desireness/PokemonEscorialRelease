@@ -20,6 +20,7 @@ module EscorialMisiones
   module_function
 
   def sw(n);                   return $game_switches[n] == true; end
+  def estuvo?(mapa);           return $PokemonGlobal.visitedMaps[mapa] == true; end
   def auto(mapa, ev, letra);   return $game_self_switches[[mapa, ev, letra]] == true; end
   def medallas;                return $player.badge_count; end
   def objeto?(id);             return $bag.has?(id); end
@@ -224,26 +225,31 @@ module EscorialMisiones
     { :donde => "Monasterio",
       :que   => "El profe dice que vayas al Monasterio.",
       :pista => "El Team Magreb anda allí.",
-      :antes => "El profe dice que vayas al Monasterio.",
+      :antes => "Echaste a Wael y a los suyos del Monasterio.",
       :hecho => proc { sw(248) } },
     # Guion6
     { :donde => "Base del Team Magreb",
       :que   => "Asalta la base del Team Magreb.",
       :pista => "Está detrás de la casa del cuadro, cerca de Los Jardines.",
-      :antes => "Asalta la base del Team Magreb.",
+      :antes => "Asaltaste la base del Team Magreb.",
       :hecho => proc { sw(253) } },
     # Guion6
     { :donde => "Monte Abantos",
       :que   => "Javi te espera en Abantos.",
       :pista => "Se sube por el Paseo de Carlos III.",
-      :antes => "Javi te espera en Abantos.",
+      :antes => "Te encontraste con Javi en Abantos.",
       :hecho => proc { sw(254) } },
     # Guion7
     { :donde => "Cima de Abantos",
       :que   => "Sube a la cima de Abantos.",
       :pista => "El Team Friki anda por el camino.",
-      :antes => "Sube a la cima de Abantos.",
+      :antes => "Le ganaste a Aron, el líder del Team Friki, en la cima de Abantos.",
       :hecho => proc { sw(257) } },
+    { :donde => "Casa del profesor Pedro",
+      :que   => "Cuéntale al profe lo que ha pasado en Abantos.",
+      :pista => "El profe os espera en su casa. Está todo el grupo.",
+      :antes => "Os reunisteis en casa del profesor Pedro.",
+      :hecho => proc { sw(258) || sw(10) } },
     { :donde => "Catacumbas del Monasterio",
       :que   => "Gana a Rober y consigue la 7ª medalla.",
       :pista => "Entra por la puerta de la Lonja y habla con el guía. Abajo, enciende los dos candelabros. Rober usa Acero.",
@@ -263,7 +269,7 @@ module EscorialMisiones
       :hecho => proc { sw(263) } },
     { :donde => "Bajada de San Lorenzo",
       :que   => "Gana las tres fichas del reto.",
-      :pista => "El casino es el edificio negro y rojo de la Bajada de San Lorenzo. Habla con Cachundra y gana en la ruleta, en las cartas y en las tragaperras.",
+      :pista => "El casino es el edificio negro y rojo de la Bajada de San Lorenzo. Habla con Cachundra y gana en la ruleta, las cartas y las tragaperras.",
       :progreso => proc { [[205, 206, 207].count { |n| EscorialMisiones.sw(n) }, 3] },
       :antes => "Ganaste las tres fichas del casino.",
       :hecho => proc { sw(209) } },
@@ -271,7 +277,66 @@ module EscorialMisiones
       :que   => "Gana a Cachundra.",
       :pista => "Está detrás de la puerta de las tres fichas. Sus Pokémon son muy fuertes, pero todos tienen algún fallo.",
       :antes => "Le ganaste a Cachundra.",
-      :hecho => proc { sw(210) } }
+      :hecho => proc { sw(210) || sw(264) } },
+    { :donde => "Sala VIP del casino",
+      :que   => "Gana a Lorena y consigue la 8ª medalla.",
+      :pista => "Lorena usa Pokémon de tipo Hada. Los ataques de Acero y Veneno le hacen daño.",
+      :antes => "Le ganaste a Lorena. Ya tienes la 8ª medalla.",
+      :hecho => proc { sw(264) } },
+    { :donde => "Bajada de San Lorenzo",
+      :que   => "Sal del casino.",
+      :pista => "Te van a llamar al móvil en cuanto salgas a la calle.",
+      :antes => "Aron te llamó: tiene a uno de los tuyos en su base.",
+      :hecho => proc { sw(266) } },
+    { :donde => "Nave del Team Friki, en el Ensanche",
+      :que   => "Entra en la base del Team Friki.",
+      :pista => "Desde la Calle de las Afueras, coge la calle de la derecha. La nave azul está en las obras del Ensanche.",
+      :antes => "Entraste en la base del Team Friki.",
+      :hecho => proc { sw(267) || sw(274) } },
+    { :donde => "Nave del Team Friki, en el Ensanche",
+      :que   => "Gana a los admins y llega hasta Aron.",
+      :pista => "Están repartidos por las dos plantas de la nave. Aron está arriba del todo. Cúrate antes de subir.",
+      :progreso => proc { [[268, 269, 271, 272, 273].count { |n| EscorialMisiones.sw(n) }, 5] },
+      :antes => "Derrotaste a Aron y a todo el Team Friki.",
+      :hecho => proc { sw(274) } },
+    { :donde => "Nave del Team Friki, en el Ensanche",
+      :que   => "Sal de la nave.",
+      :pista => "Fuera te espera la policía.",
+      :antes => "La policía se llevó al Team Friki.",
+      :hecho => proc { sw(275) } },
+    { :donde => "Casa del profesor Pedro",
+      :que   => "Escucha lo que tiene que decirte el profe.",
+      :pista => "El profe quiere proponerte un reto antes de la Liga.",
+      :antes => "El profesor Pedro te retó a un torneo en Abantos.",
+      :hecho => proc { sw(277) } },
+    { :donde => "Cima de Abantos",
+      :que   => "Gana a todo el grupo.",
+      :pista => "Van en el orden que tú quieras. Pedro te retará él solo cuando hayas ganado a los demás.",
+      :progreso => proc { [TORNEO_ABANTOS.keys.count { |id| EscorialMisiones.auto(250, id, "A") }, TORNEO_ABANTOS.length] },
+      :antes => "Ganaste el torneo de Abantos. ¡A por la Liga!",
+      :hecho => proc { sw(278) } },
+    { :donde => "Monasterio",
+      :que   => "Entra en la Liga y enseña tus medallas.",
+      :pista => "Se entra por el Monasterio. Cada líder querrá ver la suya.",
+      :progreso => proc { [(287..294).count { |n| EscorialMisiones.sw(n) }, 8] },
+      :antes => "Llegaste al Salón del Alto Mando.",
+      :hecho => proc { sw(285) } },
+    { :donde => "Salón del Alto Mando",
+      :que   => "Gana a los tres primeros Jinetes.",
+      :pista => "Félix, Wael y Hita, en el orden que quieras. El cuarto no abre hasta que caigan los tres.",
+      :progreso => proc { [(280..282).count { |n| EscorialMisiones.sw(n) }, 3] },
+      :antes => "Ganaste a Félix, a Wael y a Hita.",
+      :hecho => proc { sw(283) || (sw(280) && sw(281) && sw(282)) } },
+    { :donde => "Sala del Hambre",
+      :que   => "Gana a Mister, el último Jinete.",
+      :pista => "Está viendo Discord. Insiste. Y no te fíes: después del primer combate hay otro.",
+      :antes => "Ganaste a Mister. Dos veces.",
+      :hecho => proc { sw(283) } },
+    { :donde => "Sala del Campeón",
+      :que   => "Gana al campeón.",
+      :pista => "Guarda antes de entrar. Y lleva algo de Fuego, de Lucha o de Tierra.",
+      :antes => "Ganaste la Liga. ¡Eres el campeón!",
+      :hecho => proc { sw(284) } }
   ]
 
   SECUNDARIAS = [
@@ -292,6 +357,16 @@ module EscorialMisiones
         next "Habla con el señor de la despensa."
       },
       :hecha  => proc { sw(113) } },
+    { :nombre => "La señora de luto",
+      :donde  => "Colindante Jardines",
+      :premio => "Greavard o un Hechizo",
+      :sale   => proc { sw(118) },
+      :empezada => proc { sw(118) },
+      :paso   => proc {
+        next "Vuelve con la señora de luto." if sw(300)
+        next "Busca a Greavard al fondo del cementerio."
+      },
+      :hecha  => proc { sw(301) } },
     { :nombre => "Billete de revisor perdido",
       :donde  => "RENFE",
       :premio => "2 Superpociones y 3 Super Ball",
@@ -347,9 +422,11 @@ module EscorialMisiones
       :sale   => proc { sw(215) },
       :empezada => proc { sw(215) },
       :paso   => proc {
-        next "Llévale el huevo al profesor Pedro."
+        next "Llévale el huevo al profesor Pedro." if !sw(216)
+        next "Pedro investiga el huevo. Vuelve con 4 medallas." if medallas < 4
+        next "Vuelve a hablar con el profesor Pedro."
       },
-      :hecha  => proc { sw(216) } },
+      :hecha  => proc { sw(217) } },
     { :nombre => "El hijo vago",
       :donde  => "Cuesta de San Lorenzo",
       :premio => "MT101 Espabila",
@@ -378,7 +455,99 @@ module EscorialMisiones
         next "Devuélvele las llaves a su dueño." if sw(228)
         next "Busca al Pokémon llavero en la Casita del Príncipe."
       },
-      :hecha  => proc { sw(229) } }
+      :hecha  => proc { sw(229) } },
+    # --- Añadidas el 28 dic: existían en el juego y no salían aquí ---
+    { :nombre => "El motor del ingeniero",
+      :donde  => "Detrás Renfe",
+      :premio => "Magearna y el taller",
+      :sale   => proc { sw(115) },
+      :empezada => proc { sw(115) },
+      :paso   => proc {
+        next "Lleva las 5 piezas metálicas al ingeniero." if !sw(116)
+        next "Magearna duerme en la Casita. Vuelve con 8 medallas." if medallas < 8
+        next "Despierta a Magearna en la Casita del Príncipe."
+      },
+      :hecha  => proc { sw(117) } },
+    { :nombre => "Galope en el cementerio",
+      :donde  => "Cementerio",
+      :premio => "Charcadet y su armadura",
+      :sale   => proc { sw(306) },
+      :empezada => proc { sw(306) },
+      :paso   => proc { "Busca al alfa de noche, delante del panteón." },
+      :hecha  => proc { sw(307) } },
+    { :nombre => "Se busca Growlithe",
+      :donde  => "Cuesta de San Lorenzo",
+      :premio => "MT28 Excavar",
+      :sale   => proc { sw(303) },
+      :empezada => proc { sw(303) },
+      :paso   => proc {
+        next "Vuelve con el señor de los carteles." if sw(304)
+        next "Busca al Growlithe por Los Jardines."
+      },
+      :hecha  => proc { sw(305) } },
+    { :nombre => "Un recado de Gerardo",
+      :donde  => "Sala de entrenamiento",
+      :premio => "Otro Huevo Suerte",
+      :sale   => proc { !EscorialHuevo.datos[:recado].nil? },
+      :empezada => proc { true },
+      :paso   => proc {
+        next "Vuelve con Gerardo, que te debe algo." if EscorialHuevo.datos[:recado] == :entregado
+        next "El huevo se ha roto. Pídele otro a Gerardo." if EscorialHuevo.datos[:recado] == :roto
+        next "Lleva el huevo a la Ermita sin que caiga ninguno de tus Pokémon."
+      },
+      :hecha  => proc { EscorialHuevo.datos[:recado] == :hecho } },
+    { :nombre => "Los tres ad-libs",
+      :donde  => "Cuesta de San Lorenzo",
+      :premio => "Una piedra evolutiva a elegir",
+      :sale   => proc { estuvo?(262) },
+      :paso   => proc { "Adivina de quién es cada ad-lib." },
+      :hecha  => proc { sw(211) } },
+    { :nombre => "¿Quién se pica más?",
+      :donde  => "Cuesta de San Lorenzo",
+      :premio => "Cinta Aguante",
+      :sale   => proc { estuvo?(264) },
+      :paso   => proc { "Ordena al grupo por quién se enfada más en las carreras del GTA." },
+      :hecha  => proc { sw(213) } },
+    { :nombre => "Un Doduo para el corral",
+      :donde  => "Cuesta de San Lorenzo",
+      :premio => "Un Pinsir",
+      :sale   => proc { estuvo?(265) },
+      :empezada => proc { en_equipo?(:DODUO) },
+      :paso   => proc { (en_equipo?(:DODUO)) ? "Enséñale tu Doduo a la señora." : "Consigue un Doduo para la señora." },
+      :hecha  => proc { sw(214) } },
+    { :nombre => "Devoción por Magikarp",
+      :donde  => "Calle Floridablanca",
+      :premio => "MT102 Hidroariete",
+      :sale   => proc { estuvo?(273) },
+      :empezada => proc { en_equipo?(:MAGIKARP) },
+      :paso   => proc { "Pesca un Magikarp y enséñaselo al pokémaniaco." },
+      :hecha  => proc { sw(222) } },
+    { :nombre => "El Magikarp de nivel 100",
+      :donde  => "Calle Floridablanca",
+      :premio => "Un Magikarp muy especial",
+      :sale   => proc { sw(222) },
+      :paso   => proc { "Dicen que hay uno en Los Jardines. Llévaselo al pokémaniaco." },
+      :hecha  => proc { sw(223) } },
+    { :nombre => "Un Vulpix por un Tepig",
+      :donde  => "Plaza de la Constitución",
+      :premio => "Un Tepig",
+      :sale   => proc { estuvo?(285) },
+      :empezada => proc { en_equipo?(:VULPIX) },
+      :paso   => proc { (en_equipo?(:VULPIX)) ? "Cámbiale tu Vulpix al señor." : "Consigue un Vulpix para el señor." },
+      :hecha  => proc { sw(238) } },
+    { :nombre => "Ganarle al líder",
+      :donde  => "Calle del Rey",
+      :premio => "MT51 Respiro",
+      :sale   => proc { estuvo?(287) },
+      :empezada => proc { sw(6) },
+      :paso   => proc { (sw(6)) ? "Cuéntale al señor que le has ganado a Hernán." : "Gana a Hernán y vuelve a ver al señor." },
+      :hecha  => proc { sw(240) } },
+    { :nombre => "Un compañero de piedra",
+      :donde  => "Calle del Rey",
+      :premio => "MT71 Roca Afilada",
+      :sale   => proc { estuvo?(291) },
+      :paso   => proc { "Dale un Pokémon de tipo Roca al señor. Ojo, que no lo devuelve." },
+      :hecha  => proc { sw(242) } }
   ]
 
   #-----------------------------------------------------------------------------

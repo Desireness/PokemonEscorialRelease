@@ -587,6 +587,18 @@ Pokedex = Los colores vivísimos que presenta su cuerpo se deben a las constante
 Generation = 7
 Flags = InheritFormWithEverStone
 #-------------------------------
+[NIDOKING,1]
+FormName = Mega Nidoking
+MegaStone = NIDOKINGITE
+BaseStats = 81,112,112,105,85,110
+BaseExp = 303
+Abilities = HUGEPOWER
+HiddenAbilities = HUGEPOWER
+Height = 1.9
+Weight = 98.0
+Pokedex = La energía de la megaevolución le ha cubierto el lomo de púas. Embiste con tanta fuerza que ni él mismo es capaz de frenar.
+Generation = 6
+#-------------------------------
 [GENGAR,1]
 FormName = Mega Gengar
 MegaStone = GENGARITE
@@ -3716,6 +3728,7 @@ Pokedex = Variante regional de El Escorial. Se desliza sobre su patín por las c
 FormName = Forma Escorial
 Abilities = IMPULSOTOTODILE
 HiddenAbilities = WATERABSORB
+Moves = 1,DOSCABEZAS,0,SPICYEXTRACT,-1,FLAMETHROWER,1,LEER,1,FIREFANG,1,LEAFAGE,4,BITE,10,GROWTH,13,RAZORLEAF,17,SUNNYDAY,21,BULLETSEED,24,HEADBUTT,28,ZENHEADBUTT,33,WORRYSEED,38,CRUNCH,44,SEEDBOMB,48,SOLARBEAM,48,OVERHEAT
 Pokedex = Un Scovillain criado junto a un Totodile muy especial. Cuando lo tiene cerca, su picante arde más que nunca.
 #-------------------------------
 [CONKELDURR,1]
@@ -3902,3 +3915,9 @@ Pokedex = Un ejemplar enorme que ronda los osarios cubierto de huesos. Solo suel
 [UNFEZANT,2]
 FormName = Alfa
 #-------------------------------
+#-------------------------------
+[SALAZZLE,2]
+FormName = Forma Escorial
+Abilities = HUIDAHABIL
+HiddenAbilities = CORROSION
+Moves = 1,LENGUAVIPERINA,0,FIRELASH,1,KNOCKOFF,1,ENCORE,1,TORMENT,1,SWAGGER,1,DISABLE,1,SCRATCH,1,ENDEAVOR,1,POUND,1,POISONGAS,1,SMOG,1,EMBER,15,POISONFANG,20,SWEETSCENT,25,NASTYPLOT,30,INCINERATE,37,VENOSHOCK,44,DRAGONPULSE,51,VENOMDRENCH,51,FLAMETHROWER,58,TOXIC

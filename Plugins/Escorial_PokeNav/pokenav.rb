@@ -56,6 +56,7 @@ module EscorialPokeNav
     juntos = {}
     huecos.each do |peso, id, nivel_min, nivel_max|
       nivel_max ||= nivel_min
+      nivel_min, nivel_max = EscorialNiveles.rango(nivel_min, nivel_max)
       e = (juntos[id] ||= Entrada.new(id, nivel_min, nivel_max, 0, nil))
       e.peso += peso
       e.nivel_min = [e.nivel_min, nivel_min].min

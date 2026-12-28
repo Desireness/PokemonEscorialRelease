@@ -5,6 +5,7 @@
 #     113 Despensa: recompensa entregada    114 Payaso: piedra entregada
 #     115 Ingeniero: encargo aceptado       116 Ingeniero: motor construido
 #     117 Magearna capturada (abre el taller) 118 Vieja de luto: encargo aceptado
+#     300 Greavard encontrado   301 Luto: hecha   302 Greavard se queda en casa
 #   Variables:
 #     35 Piezas metálicas entregadas        36 Resultado del combate de misión
 #===============================================================================
@@ -165,43 +166,96 @@ module EscorialQuests
   end
 
   def munchlax_amigo
-    pbPlayCry(:MUNCHLAX) rescue nil
+    Pokemon.play_cry(:MUNCHLAX)
     pbMessage(_INTL("Munchlax: ¡Munch, munch!"))
   end
 
   #-----------------------------------------------------------------------------
-  # Vieja de luto (Colindante Jardines, Map135)
-  # Pendiente: mapa del cementerio y Pokémon especial de la misión.
+  # Señora de luto (Colindante Jardines, Map135). Su Greavard está perdido al
+  # fondo del cementerio (Map189). Idea de Raúl (28 dic); textos de Claude.
+  #   118 encargo aceptado   300 Greavard encontrado
+  #   301 misión hecha       302 Greavard se queda en casa
   #-----------------------------------------------------------------------------
+  LUTO_NIVELES = [12, 20, 26, 33, 40, 47, 55, 63, 67]   # según tus medallas
+
   def vieja
     n = "Señora de luto"
-    if $game_switches[118]
-      say(n, _INTL("Las flores ya las tengo preparadas. Cuando vayas hacia el cementerio, avísame, cielo."))
-      return
-    end
-    say(n, _INTL("..."),
-           _INTL("Ay, perdona. No te había oído entrar."),
-           _INTL("Hace poco se fue mi compañero de toda la vida. Mi Pokémon."),
-           _INTL("Me gustaría llevarle unas flores al cementerio, pero no me atrevo a ir sola..."))
-    if yes?(n, _INTL("¿Me acompañarías?"))
-      $game_switches[118] = true
-      say(n, _INTL("Gracias, de verdad. Cuando vayas hacia allí, avísame y vamos juntos."))
+    if $game_switches[302]
+      say(n, _INTL("Ahora duerme en el sofá. Y yo, en la silla."))
+    elsif $game_switches[301]
+      say(n, _INTL("¿Cómo está mi Greavard? Dale un beso de mi parte."))
+    elsif $game_switches[300]
+      luto_final(n)
+    elsif $game_switches[118]
+      say(n, _INTL("El cementerio está en las Afueras, pasada la Plaza del Ayuntamiento."),
+             _INTL("Mira al fondo del todo, cielo. Le encanta escarbar."))
     else
-      say(n, _INTL("Lo entiendo. Si cambias de idea, aquí estaré."))
+      say(n, _INTL("..."),
+             _INTL("Ay, perdona. No te había oído entrar."),
+             _INTL("Hace poco se fue mi compañero de toda la vida. Mi Greavard."),
+             _INTL("Se escapó al cementerio y no ha vuelto."),
+             _INTL("Yo ya me he puesto de luto, por si acaso."))
+      if yes?(n, _INTL("¿Me lo buscarías?"))
+        $game_switches[118] = true
+        refresh
+        say(n, _INTL("Gracias, cielo. El cementerio está en las Afueras, pasada la Plaza del Ayuntamiento."))
+      else
+        say(n, _INTL("Lo entiendo. Si cambias de idea, aquí estaré."))
+      end
     end
+  end
+
+  def greavard_cementerio
+    Pokemon.play_cry(:GREAVARD)
+    pbMessage(_INTL("Greavard: ¡Guau!"))
+    pbMessage(_INTL("(Lleva un hueso en la boca. Mejor no preguntar de quién.)"))
+    pbMessage(_INTL("(Le dices que su dueña le está esperando.)"))
+    Pokemon.play_cry(:GREAVARD)
+    pbFadeOutIn { $game_switches[300] = true; refresh; $scene.updateSpritesets(true) rescue nil }
+    pbMessage(_INTL("(Greavard ha salido corriendo para casa.)"))
+  end
+
+  def luto_final(n)
+    say(n, _INTL("¡Ha vuelto! ¡Ha entrado él solo por la puerta!"),
+           _INTL("Está helado, el pobre. Y a ratos se le ve la pared por detrás."),
+           _INTL("Será el hambre."),
+           _INTL("Yo ya no tengo piernas para sacarlo a pasear."))
+    if yes?(n, _INTL("¿Te lo quieres llevar contigo?"))
+      pk = Pokemon.new(:GREAVARD, LUTO_NIVELES[[$player.badge_count, 8].min])
+      pk.ability_index = 2
+      pk.calc_stats
+      if pbAddPokemon(pk)
+        $game_switches[301] = true
+        refresh
+        say(n, _INTL("Pórtate bien, mi niño. Y tú, tráemelo de visita."))
+      end
+    else
+      say(n, _INTL("Pues aquí se queda. Toma, esto lo ha traído él del cementerio."))
+      if pbReceiveItem(:SPELLTAG)
+        $game_switches[301] = true
+        $game_switches[302] = true
+        refresh
+      end
+    end
+  end
+
+  def greavard_casa
+    Pokemon.play_cry(:GREAVARD)
+    pbMessage(_INTL("Greavard: ¡Guau, guau!"))
   end
 
   #-----------------------------------------------------------------------------
   # Ingeniero frustrado (Detrás de la Renfe, Map138)
-  # Pendiente: Magearna dormida (dónde está) y el combate para despertarla.
+  # Magearna duerme en la Casita del Príncipe (Map122). Solo despierta con el
+  # motor (116) y las 8 medallas. Lugar y condición, de Raúl (28 dic).
   #-----------------------------------------------------------------------------
   def ingeniero
     n = "Ingeniero"
     if $game_switches[117]
       taller(n)
     elsif $game_switches[116]
-      say(n, _INTL("El motor está listo. Ahora solo falta llevarlo hasta el Pokémon dormido..."),
-             _INTL("Cuando lo encuentres, avísame. Yo me encargo de instalarlo."))
+      say(n, _INTL("El motor es tuyo. Ahora falta ponérselo al Pokémon dormido."),
+             _INTL("Dicen que está en la Casita del Príncipe, entre los relojes parados."))
     elsif $game_switches[115]
       piezas(n)
     else
@@ -234,10 +288,42 @@ module EscorialQuests
       pbWait(0.6)
       say(n, _INTL("¡Listo! Un motor de los de antes, de cuando los trenes llegaban a su hora."),
              _INTL("Dicen que hay un Pokémon mecánico que lleva siglos dormido por aquí cerca..."),
-             _INTL("Con este motor podría despertarlo. Si lo encuentras, avísame."))
+             _INTL("Está en la Casita del Príncipe, entre los relojes parados."),
+             _INTL("Llévate tú el motor. Yo no salgo del taller desde 2009."))
       $game_switches[116] = true
     else
       say(n, _INTL("Ya van {1} de {2}. ¡Sigue buscando!", pbGet(35), PIEZAS_NECESARIAS))
+    end
+  end
+
+  MAGEARNA_NIVEL    = 70
+  MAGEARNA_MEDALLAS = 8
+
+  def magearna
+    if !$game_switches[116]
+      pbMessage(_INTL("(Una figura de metal. Tiene hueco para un motor, pero está vacío.)"))
+      return
+    end
+    pbMessage(_INTL("(El motor del ingeniero encaja perfecto.)"))
+    if $player.badge_count < MAGEARNA_MEDALLAS
+      pbMessage(_INTL("(Magearna abre un ojo, te cuenta las medallas y lo vuelve a cerrar.)"))
+      pbMessage(_INTL("(Se ve que con menos de {1} no se levanta.)", MAGEARNA_MEDALLAS))
+      return
+    end
+    return if pbMessage(_INTL("¿Arrancar el motor?"), [_INTL("Sí"), _INTL("No")], 2) != 0
+    pbSEPlay("Battle damage weak")
+    pbWait(0.6)
+    Pokemon.play_cry(:MAGEARNA)
+    pbMessage(_INTL("¡Magearna se ha despertado!"))
+    pbSet(36, 0)
+    setBattleRule("outcome", 36)
+    WildBattle.start(:MAGEARNA, MAGEARNA_NIVEL)
+    if pbGet(36) == 4   # capturada
+      $game_switches[117] = true
+      refresh
+      pbMessage(_INTL("(El ingeniero tiene que enterarse de esto.)"))
+    elsif pbGet(36) != 2
+      pbMessage(_INTL("(A Magearna se le ha acabado la cuerda. Se ha vuelto a dormir.)"))
     end
   end
 

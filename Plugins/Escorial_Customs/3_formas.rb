@@ -10,7 +10,8 @@ MultipleForms.register(:SPINDA, {
   }
 })
 
-# Piedra Escorial: cambia a los iniciales a su Forma Escorial
+# Piedra Escorial: ya no hace falta, el inicial evoluciona solo (5_inicial.rb).
+# No se consigue en ningún sitio, a propósito.
 module EscorialCustoms
   INICIALES = {   # especie => [número de forma, movimiento propio]
     :SCEPTILE  => [2, :CHUSTADECENIZA],

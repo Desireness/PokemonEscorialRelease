@@ -10226,3 +10226,41 @@ Target = NearOther
 FunctionCode = EscorialColaOcaso
 Flags = Contact,CanProtect,CanMirrorMove
 Description = Golpea tres veces seguidas con la cola y sus pinchos.
+#-------------------------------
+[ZARPAZOMADRONO]
+Name = Zarpazo Madroño
+Type = GRASS
+Category = Physical
+Power = 90
+Accuracy = 100
+TotalPP = 10
+Target = NearOther
+FunctionCode = EscorialZarpazoMadrono
+Flags = Contact,CanProtect,CanMirrorMove
+EffectChance = 30
+Description = Hace caer madroños fermentados sobre el rival. Puede confundirlo o bajar su Velocidad.
+#-------------------------------
+[LENGUAVIPERINA]
+Name = Lengua Viperina
+Type = POISON
+Category = Special
+Power = 70
+Accuracy = 100
+TotalPP = 20
+Target = NearOther
+FunctionCode = PoisonTarget
+Flags = Contact,CanProtect,CanMirrorMove,HighCriticalHitRate
+EffectChance = 10
+Description = Lengüetazo que puede envenenar al objetivo. Suele ser crítico.
+#-------------------------------
+[DOSCABEZAS]
+Name = Dos Cabezas
+Type = FIRE
+Category = Special
+Power = 35
+Accuracy = 100
+TotalPP = 15
+Target = NearOther
+FunctionCode = EscorialDosCabezas
+Flags = CanProtect,CanMirrorMove
+Description = Ataca una vez con cada cabeza: la roja pega de tipo Fuego y la verde, de tipo Planta.

@@ -15,6 +15,14 @@ module EscorialNiveles
     return [EscorialLevelCap.tope, 85].min - MARGEN
   end
 
+  # Niveles con los que sale de verdad un salvaje que en la tabla va de minimo a
+  # maximo. Lo usa el PokéNav.
+  def rango(minimo, maximo)
+    s = suelo
+    return [minimo, maximo] if minimo >= s - 2
+    return [s - 2, [maximo, s + 2].max]
+  end
+
   # Cambia el nivel; si llevaba los ataques propios de su nivel, se le ponen los del nuevo.
   def subir(pkmn, nivel)
     antes = pkmn.moves.map(&:id)

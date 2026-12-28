@@ -7416,6 +7416,12 @@ FrontSprite = 4,10
 ShadowX = 0
 ShadowSize = 3
 #-------------------------------
+[NIDOKING,1]
+BackSprite = 0,0
+FrontSprite = -1,18
+ShadowX = 0
+ShadowSize = 3
+#-------------------------------
 [MAGEARNA,2]
 BackSprite = 0,0
 FrontSprite = 1,8

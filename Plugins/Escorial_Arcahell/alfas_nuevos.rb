@@ -1,7 +1,7 @@
 #===============================================================================
 # Pokémon Escorial - Alfas nuevos: Furret y Ceruledge
 #
-# Todavía no salen en ningún mapa. Para ponerlos, en un evento:
+# Furret: 171. Ceruledge: cementerio, 189 (ceruledge.rb). Para usarlos en un evento:
 #   pbCombateAlfa(:FURRET)          pbCombateAlfa(:CERULEDGE)
 # o con otro nivel: pbCombateAlfa(:FURRET, 55)
 # Como los demás alfas: se derrota, pero no se captura ni se huye. Devuelve true
@@ -18,7 +18,7 @@ module EscorialAlfas
       :ataques => [:LATIGAZOSALVAJE, :DOUBLEEDGE, :SUCKERPUNCH, :UTURN]
     },
     :CERULEDGE => {
-      :forma => 1, :nivel => 65, :barras => 2, :habilidad => :CAMINANTEDELOSARIO,
+      :forma => 1, :nivel => 70, :barras => 2, :habilidad => :CAMINANTEDELOSARIO,
       :ataques => [:LANZADELOSARIO, :BITTERBLADE, :SHADOWCLAW, :SHADOWSNEAK]
     }
   }

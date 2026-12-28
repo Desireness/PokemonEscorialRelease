@@ -4,7 +4,7 @@
 #   Pendiente de Raúl: rellenar estas constantes y esa misión se abre sola.
 #===============================================================================
 module EscorialSanLorenzo
-  HUEVO   = nil   # Especie del huevo que regala Pedro desde la 4.ª medalla (ej.: :LARVITAR)
+  HUEVO   = :LARVITAR   # Especie del huevo que regala Pedro desde la 4.ª medalla (Raúl, 28 dic)
   ROSARIO = nil   # Objeto que da el de las gafas de sol (Floridablanca 6)
 
   SW = { :adlibs => 211, :lol => 212, :gta => 213, :pinsir => 214, :huevo => 215,
@@ -154,10 +154,44 @@ module EscorialSanLorenzo
     h(n, "¡Ay, qué bonito! ¡Y viene con dos cabezas!")
   end
 
+  # Growlithe perdido en Los Jardines (Map79 y Map230). Pokémon elegido por Raúl.
+  #   303 aceptada   304 encontrado   305 hecha
   def perdido
-    h("Señor", "¿No habrás visto a mi Pokémon? Se me perdió por Los Jardines.",
-      "Estoy haciendo carteles, pero dibujo fatal y no se le reconoce.",
-      "En cuanto los tenga listos, te doy uno y me ayudas a buscarlo.")
+    n = "Señor"
+    if $game_switches[305]
+      h(n, "Ya no se escapa. Ahora cava aquí dentro.")
+    elsif $game_switches[304]
+      h(n, "¡Ha vuelto! ¿Ves? Si el cartel era clavado.", "Toma, que te lo has ganado. Me la enseñó él.")
+      if pbReceiveItem(:TM28)
+        $game_switches[305] = true
+        $game_map.need_refresh = true
+      end
+    elsif $game_switches[303]
+      h(n, "Es un Growlithe. Se me perdió por Los Jardines.", "En el cartel parece un Tauros, pero es un Growlithe.")
+    else
+      h(n, "¿No habrás visto a mi Pokémon? Se me perdió por Los Jardines.",
+        "Estoy haciendo carteles, pero dibujo fatal y no se le reconoce.",
+        "Es un Growlithe. Eso de ahí es la cola, no otra pata.")
+      if si?(n, "¿Me ayudas a buscarlo?")
+        $game_switches[303] = true
+        h(n, "¡Gracias! Toma un cartel, por si sirve de algo.")
+      else
+        h(n, "Pues seguiré dibujando.")
+      end
+    end
+  end
+
+  def growlithe_jardines
+    Pokemon.play_cry(:GROWLITHE)
+    pbMessage(_INTL("Growlithe: ¡Grrr... guau!"))
+    pbMessage(_INTL("(Le enseñas el cartel. No se reconoce.)"))
+    pbMessage(_INTL("(Se come el cartel y se va para casa.)"))
+    pbFadeOutIn { $game_switches[304] = true; $game_map.need_refresh = true; $scene.updateSpritesets(true) rescue nil }
+  end
+
+  def growlithe_casa
+    Pokemon.play_cry(:GROWLITHE)
+    pbMessage(_INTL("Growlithe: ¡Guau!"))
   end
 
   def huevo

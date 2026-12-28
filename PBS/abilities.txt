@@ -1383,3 +1383,11 @@ Description = Roba el objeto del rival al atacar. Si necesita curarse, roba una 
 [CAMINANTEDELOSARIO]
 Name = Caminante del Osario
 Description = Durante los dos primeros turnos tiene mucha más defensa.
+#-------------------------------
+[PROTECTORCORONA]
+Name = Protector de la Corona
+Description = La primera vez que entra en combate, aumenta su Defensa y su Velocidad.
+#-------------------------------
+[HUIDAHABIL]
+Name = Huida Hábil
+Description = Al cambiarlo por otro, no se pierde el turno: el Pokémon que entra puede atacar.

@@ -251,9 +251,9 @@ class EscorialBuildeo::TutorScreen < UI::MoveReminder
     @moves = []
     return if !@pokemon || @pokemon.egg?
     @pokemon.species_data.tutor_moves.uniq.each do |m|
-      @moves.push(m) if GameData::Move.exists?(m) && !@pokemon.hasMove?(m)
+      @moves.push([m, _INTL("Tutor")]) if GameData::Move.exists?(m) && !@pokemon.hasMove?(m)
     end
-    @moves.sort_by! { |m| GameData::Move.get(m).name }
+    @moves.sort_by! { |m| GameData::Move.get(m[0]).name }
   end
 end
 

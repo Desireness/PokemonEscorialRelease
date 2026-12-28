@@ -63,7 +63,22 @@ module EscorialVecinos
     { :nombre => "Cinco Mareep", :donde => "Pueblo del Canal", :premio => "Imán",
       :sale => proc { e(:mareep) }, :paso => proc { "Llevas #{van(MAREEPS)} de 5: tres en el pueblo y dos en las ruinas." }, :hecha => proc { e(:mareep_ok) } },
     { :nombre => "El pez del jarrón", :donde => "Pueblo del Canal", :premio => "Escama Bella",
-      :sale => proc { e(:pez) }, :paso => proc { "Enséñale un Feebas al pescador. Pican junto al jarrón roto." }, :hecha => proc { e(:pez_ok) } }
+      :sale => proc { e(:pez) }, :paso => proc { "Enséñale un Feebas al pescador. Pican junto al jarrón roto." }, :hecha => proc { e(:pez_ok) } },
+    { :nombre => "El rumor", :donde => "Casas de todo el pueblo", :premio => "Una llamada",
+      :sale => proc { !(e(:rumor_en) || []).empty? }, :paso => proc { "Se lo has oído a #{(e(:rumor_en) || []).length} de #{RUMOR.length} vecinos." },
+      :hecha => proc { (e(:rumor_en) || []).length >= RUMOR.length } },
+    { :nombre => "Lo del fregadero", :donde => "Calle Juan de Toledo", :premio => "Lodo Negro",
+      :sale => proc { e(:visto_300_1) }, :paso => proc { "Habla con lo que vive en el fregadero de los estudiantes." }, :hecha => proc { e(:muk) } },
+    { :nombre => "El menú del día", :donde => "Calle Juan de Toledo", :premio => "Restos",
+      :sale => proc { e(:visto_298_1) }, :paso => proc { "Tres combates seguidos en el restaurante, sin curarte." }, :hecha => proc { e(:menu) } },
+    { :nombre => "El hipnotizador", :donde => "Calle Juan de Toledo", :premio => "Tu dinero y un cromo",
+      :sale => proc { cuenta(:hipno) > 0 }, :paso => proc { "Gánale un combate para que te devuelva los 500." }, :hecha => proc { e(:hipno_ok) } },
+    { :nombre => "El récord de los recreativos", :donde => "Bajada de San Lorenzo", :premio => "3 fichas y Mejora",
+      :sale => proc { e(:visto_309_1) },
+      :paso => proc { e(:record) ? "Vuelve otro día: el del récord ha mandado a su primo." : "Haz más de #{RECORD} puntos en la máquina." },
+      :hecha => proc { e(:primo) } },
+    { :nombre => "Lo que lleva el camión", :donde => "Barrio de las Pozas", :premio => "Snorlax",
+      :sale => proc { e(:visto_324_1) }, :paso => proc { "Enséñale al camionero un Magikarp de nivel 45." }, :hecha => proc { e(:camion) } }
   ]
 end
 
