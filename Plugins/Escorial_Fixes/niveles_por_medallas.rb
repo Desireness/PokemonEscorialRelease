@@ -48,6 +48,10 @@ EventHandlers.add(:on_wild_pokemon_created, :escorial_salvajes_por_medallas,
 EventHandlers.add(:on_trainer_load, :escorial_entrenadores_por_medallas,
   proc { |trainer|
     next if !trainer || trainer.party.empty?
+    # El Rattata de Wael en la primera escena se queda al 1 (Raúl, 29 dic)
+    next if trainer.trainer_type == :SEGARRO && trainer.party.length == 1 && trainer.party[0].species == :RATTATA
+    # Los retos de Raúl van siempre al 30 y al 68 (reto_raul.rb)
+    next if trainer.trainer_type == :HACKER && trainer.party.map(&:level).max <= 68
     falta = EscorialNiveles.suelo - trainer.party.map(&:level).max
     next if falta <= 0
     trainer.party.each { |pkmn| EscorialNiveles.subir(pkmn, pkmn.level + falta) }

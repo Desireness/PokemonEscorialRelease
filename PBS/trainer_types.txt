@@ -778,3 +778,15 @@ SkillLevel = 100
 Flags = ReserveLastPokemon
 BattleBGM = TemaChatGPT
 #-------------------------------
+[VIGILANTE]
+Name = Vigilante
+Gender = Male
+BaseMoney = 60
+SkillLevel = 60
+#-------------------------------
+[JEFESEGURIDAD]
+Name = Jefe de seguridad
+Gender = Male
+BaseMoney = 100
+SkillLevel = 80
+#-------------------------------

@@ -7,6 +7,9 @@ ESCORIAL_TITULOS = {
   [:LEADER_ROBER, "Rober", 1]   => ["Político", "Rober"],      # torneo de Abantos
   [:LEADER_JAVI, "Javi", 1]     => ["Deportista de élite", "Javi"],   # torneo de Abantos
   [:LEADER_HERNAN, "Hernán", 1] => ["Piloto", "Hernán"],       # torneo de Abantos
+  [:FEMBOY, "Félix", 2]         => ["Elfa", "Felixia"],        # torneo de la feria
+  [:LEADER_JAVI, "Javi", 2]     => ["Corredor", "Javi"],       # la Herrería
+  [:LEADER_HERNAN, "Hernán", 2] => ["Piloto", "Hernán"],       # el Ensanche
   [:HACKER, "Raul", nil]        => [nil, "Raúl"]               # todos sus combates (solo la tilde)
 }
 

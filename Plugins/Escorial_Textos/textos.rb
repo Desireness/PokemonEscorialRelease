@@ -75,6 +75,21 @@ module EscorialTextos
     "Fight" => "Luchar", "Bag" => "Mochila", "Run" => "Huir", "Call" => "Llamar",
     "Cancel" => "Cancelar", "Cheer" => "Animar", "Launch" => "Lanzar",
 
+    #--- Frases en español que salían con las palabras cambiadas de sitio ------
+    "¡{1} copió {2} del {3}!" => "¡{1} ha copiado {3} de {2}!",
+    "¡{1} ha copiado la habilidad {2} de {3}!" => "¡{1} ha copiado la habilidad {3} de {2}!",
+    "¡La habilidad {2} de {1} hizo que se mueva más rápido!" =>
+      "¡La habilidad {1} de {2} hizo que se mueva más rápido!",
+    "¡{1} de {2} fue deshabilitado!" => "¡{2} de {1} fue deshabilitado!",
+    "¡{1} de {2} fue deshabilitado por la habilidad {4} de {3}!" =>
+      "¡{2} de {1} fue deshabilitado por la habilidad {4} de {3}!",
+    "¡{1} de {2} ha explotado!" => "¡{2} de {1} ha explotado!",
+    "¡{1} enemigo no puede usar objetos!" => "¡{1} no puede usar objetos!",
+    "¡{1} enemigo se ha liberado de Caída Libre!" => "¡{1} se ha liberado de Caída Libre!",
+    "¡{1} enemigo ha absorbido el lodo líquido!" => "¡{1} ha absorbido el lodo líquido!",
+    "¡Truco defensa protegió a {1}!" => "¡Truco Defensa protegió a {1}!",
+    "!{1} echó raíces!" => "¡{1} echó raíces!",
+
     #--- Existen, pero hoy no salen en el juego --------------------------------
     "What?" => "¿Eh?",
     "{1} is evolving!" => "¡{1} está evolucionando!",

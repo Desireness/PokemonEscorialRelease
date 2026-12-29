@@ -342,7 +342,7 @@ module EscorialMisiones
   SECUNDARIAS = [
     { :nombre => "El reto de Raúl",
       :donde  => "Extensión Manguilla",
-      :premio => "Una carga más del Curaportátil",
+      :premio => "Curaportátil y Mineral Evolutivo",
       :sale   => proc { sw(91) },
       :paso   => proc { "Gana a Raúl. Lleva el equipo al nivel 30." },
       :hecha  => proc { auto(86, 16, "A") } },
@@ -406,6 +406,7 @@ module EscorialMisiones
       },
       :hecha  => proc { auto(48, 53, "A") } },
     { :nombre => "El Sentret fugado",
+      :perdible => true,   # se va con la feria
       :donde  => "Los Jardines, en la feria",
       :premio => "Cascabel Alivio",
       :sale   => proc { auto(230, 231, "A") || (sw(139) && !sw(7)) },

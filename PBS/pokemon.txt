@@ -15712,7 +15712,7 @@ Weight = 22.0
 Color = Blue
 Shape = Finned
 Category = Electropez
-Pokedex = Pokémon de apetito voraz. En cuanto encuentra una presa, la paraliza con electricidad y la engulle
+Pokedex = Pokémon de apetito voraz. En cuanto encuentra una presa, la paraliza con electricidad y la engulle.
 Generation = 5
 Evolution = EELEKTROSS,Item,THUNDERSTONE
 #-------------------------------
@@ -22984,7 +22984,7 @@ Weight = 105.0
 Color = Gray
 Shape = Bipedal
 Category = Kung-fu
-Pokedex = Vive en en zonas montañosas en áreas recónditas, donde entrena corriendo por escarpados riscos para fortalecer sus piernas y refinar su técnica.
+Pokedex = Vive en zonas montañosas en áreas recónditas, donde entrena corriendo por escarpados riscos para fortalecer sus piernas y refinar su técnica.
 Generation = 8
 Flags = Legendary
 #-------------------------------

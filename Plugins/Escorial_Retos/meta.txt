@@ -1,0 +1,10 @@
+Name       = Escorial_Retos
+Version    = 1.0
+Essentials = 21.1
+Requires   = Escorial_Fixes
+Requires   = Escorial_Misiones
+Requires   = Escorial_Telefono
+Requires   = Escorial_Buildeo
+Requires   = Escorial_Vecinos
+Requires   = Escorial_Feria
+Credits    = Pokemon Escorial

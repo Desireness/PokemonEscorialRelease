@@ -1,0 +1,7 @@
+Name       = Escorial_Logros
+Version    = 1.0
+Essentials = 21.1
+Requires   = Escorial_Misiones
+Requires   = Escorial_Vecinos
+Requires   = Gacha
+Credits    = Pokemon Escorial
