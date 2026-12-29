@@ -76,6 +76,7 @@ module EscorialLogros
     { :id => :reto_reser, :nombre => "Sube el volumen", :que => "Gana a Reser en el casino.", :hecho => proc { EscorialRetos.ganado?(:reser) } },
     { :id => :reto_raul, :nombre => "Paciencia infinita", :que => "Gana a Raúl en el búnker.", :hecho => proc { EscorialRetos.ganado?(:raul) } },
     { :id => :bunker_a_pelo, :nombre => "Ni una pocioncita", :que => "Gana a Raúl en el búnker sin usar objetos de la mochila.", :hecho => proc { c(:bunker_a_pelo) > 0 } },
+    { :id => :fosiles, :nombre => "Museo viviente", :que => "Revive los 15 Pokémon fósiles.", :hecho => proc { EscorialFosiles.completo? } },
     { :id => :alcalde, :nombre => "Alcalde honorario", :que => "Completa todas las misiones secundarias.", :hecho => proc { EscorialMisiones::SECUNDARIAS.all? { |m| m[:perdible] || EscorialMisiones.cumple?(m[:hecha]) } } }
   ]
 

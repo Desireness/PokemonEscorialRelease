@@ -54,7 +54,8 @@ module EscorialTiendas
              [:TM26, 15], [:TM75, 15], [:TM63, 15], [:TM36, 12], [:TM30, 12],
              [:TM53, 12], [:TM52, 15], [:TM38, 15], [:TM15, 18], [:TM68, 18], [:TM50, 15],
              [:TM22, 12], [:TM02, 10], [:TM59, 10], [:TM06, 10], [:TM61, 10], [:TM90, 10],
-             [:TM92, 12], [:TM62, 10], [:TM65, 10]]
+             [:TM92, 12], [:TM62, 10], [:TM65, 10],
+             [:FOSSILIZEDBIRD, 10], [:FOSSILIZEDFISH, 10], [:FOSSILIZEDDRAKE, 10], [:FOSSILIZEDDINO, 10]]
   PLANTAS = { :tienda0 => ["Maite", P0, 4000], :tienda1 => ["Begoña", P1, 8000],
               :tienda2 => ["Lourdes", P2, 4000], :tienda3 => ["Rocío", P3, 5000] }
   MEGA = 50_000

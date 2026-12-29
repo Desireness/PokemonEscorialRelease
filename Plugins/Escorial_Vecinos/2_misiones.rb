@@ -562,10 +562,18 @@ module EscorialVecinos
       dice(nil, "(El Rotom sigue centrifugando. Te ha ganado una lavadora.)")
       return true
     end
-    e!(:rotom)
-    e!(:apagon)
-    dice(nil, "(Vuelve la luz en medio pueblo. Se oye a un chaval gritar.)")
-    se_va(f[:clave])
+    return true if r == 3   # huir: sigue ahí
+    if !e(:rotom)
+      e!(:rotom)
+      e!(:apagon)
+      dice(nil, "(Vuelve la luz en medio pueblo. Se oye a un chaval gritar.)")
+    end
+    # Hasta que no lo captures, no se va
+    if $player.owned?(:ROTOM)
+      se_va(f[:clave])
+    else
+      dice(nil, "(La lavadora sigue aquí. Quiere la revancha.)")
+    end
     return true
   end
 

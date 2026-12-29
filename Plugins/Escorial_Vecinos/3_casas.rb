@@ -96,7 +96,7 @@ module EscorialVecinos
     :otra => ["Es taxista. Dice que el suyo vuela.", "Yo le digo que eso es lo que corre."]
   v 193, 7, 9, 2, "trainer_COOLTRAINER_M", "Erasmus", ["Yo vine para seis meses.", "De eso hace nueve años. ¿Qué día es hoy?"], :hace => :erasmus
   v 194, 7, 10, 2, "ESC_Lorenzo", "Señor con paraguas", ["Arriba hay alguien poniendo lavadoras.", "Yo no tengo lavadora."], :hace => :paraguas
-  v 201, 9, 8, 2, "Followers/ROTOM", "Lavadora", [], :vivo => true, :hace => :rotom, :id => :rotom201, :si => proc { !e(:rotom) }
+  v 201, 9, 8, 2, "Followers/ROTOM", "Lavadora", [], :vivo => true, :hace => :rotom, :id => :rotom201, :si => proc { !e(:rotom) || !$player.owned?(:ROTOM) }
   v 201, 13, 9, 4, "ESC_PunkF", "Inquilina", ["Yo alquilé el piso de arriba. Con lavadora, ponía.", "No ponía que discutiera."], :si => proc { e(:rotom) }
   v 327, 10, 9, 2, "trainer_CRUSHGIRL", "Monitora de zumba", ["Lunes, zumba. Martes, zumba.", "Miércoles, el fisio."], :hace => :monitora
   v 327, 7, 10, 6, "ESC_Viejo", "Jubilado", ["Yo venía a la charla de D. Alfredo.", "«Antes todo esto era campo. Y sigue siéndolo».", "Me he equivocado de puerta y llevo tres kilos menos."]

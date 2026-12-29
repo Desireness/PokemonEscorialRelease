@@ -8,9 +8,13 @@ ESCORIAL_TENSION = {
   228 => 274
 }
 
+ESCORIAL_TENSION_EMPIEZA = 137   # "Nave friki: abierta", tras la llamada de Aron
+
 def escorial_tension?(map_id)
   sw = ESCORIAL_TENSION[map_id]
   return false if !sw || !$game_switches
+  # Antes del asalto (escena de Hita entrando en la banda) suena la musica normal
+  return false if !$game_switches[ESCORIAL_TENSION_EMPIEZA]
   return !$game_switches[sw]
 end
 

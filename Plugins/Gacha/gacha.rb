@@ -11,6 +11,7 @@
 #===============================================================================
 class PokemonGlobalMetadata
   attr_accessor :gacha_pity
+  attr_accessor :gacha_pokemon_oro   # Pokemon que ya han salido con fichas doradas
 end
 
 module Gacha
@@ -124,6 +125,20 @@ module Gacha
     return false
   end
 
+  # Con la ficha dorada: como mucho un Pokemon por cada medalla que tengas, y
+  # nunca uno que ya hayas tenido. Si no toca, sale dinero u objeto.
+  def self.premios(tier, oro)
+    lista = REWARDS[tier]
+    return lista if !oro
+    quedan = $player.badge_count - ($PokemonGlobal.gacha_pokemon_oro || 0)
+    return lista.reject { |r| r[1] == :pokemon && (quedan <= 0 || $player.owned?(r[2])) }
+  end
+
+  def self.apunta_pokemon(premio)
+    return if premio[1] != :pokemon
+    $PokemonGlobal.gacha_pokemon_oro = ($PokemonGlobal.gacha_pokemon_oro || 0) + 1
+  end
+
   # oro    = true  -> usa la ficha dorada
   # gratis = true  -> no gasta ficha (regalo de un personaje)
   def self.pull(oro = false, gratis = false)
@@ -151,7 +166,9 @@ module Gacha
     efecto(tier)
     pbMessage(_INTL("¡Premio épico!")) if tier == :epico
     pbMessage(_INTL("¡Premio raro!")) if tier == :raro
-    if give(pick(REWARDS[tier]))
+    premio = pick(premios(tier, oro))
+    if give(premio)
+      apunta_pokemon(premio) if oro
       $PokemonGlobal.gacha_pity = 0 if tier != :comun
       return true
     end
