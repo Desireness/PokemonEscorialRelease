@@ -531,6 +531,16 @@ module EscorialVecinos
   def apagon_chaval(f)
     n = f[:nombre]
     if e(:apagon_ok)
+      # El Catálogo Rotom, después de ganar a Hernán (Raúl)
+      if !e(:catalogo)
+        if !$game_switches[6]
+          return dice(n, "Ya guardo cada cinco minutos.", "He pedido un catálogo para tu Rotom. El de Correos no llega.",
+                      "Vuelve cuando le hayas ganado al piloto, a Hernán.")
+        end
+        dice(n, "¡Ha llegado el catálogo! Lo traía un avión.", "Salen neveras, hornos, lavadoras... Tu Rotom se mete en lo que elijas.")
+        e!(:catalogo) if da(:ROTOMCATALOG)
+        return true
+      end
       return dice(n, "Ya guardo cada cinco minutos.", "Y cuando parpadea la luz, lloro.")
     end
     if e(:rotom)

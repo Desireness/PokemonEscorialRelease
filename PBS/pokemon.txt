@@ -25756,7 +25756,7 @@ Habitat = Urban
 Category = Cofre
 Pokedex = El cofre en el que nació data de hace 1500 años aproximadamente. Absorbe la energía vital de los granujas que intentan hacerse con su tesoro.
 Generation = 9
-Evolution = GHOLDENGO,LevelCoins,999
+Evolution = GHOLDENGO,LevelCoins,100
 #-------------------------------
 [GHOLDENGO]
 Name = Gholdengo

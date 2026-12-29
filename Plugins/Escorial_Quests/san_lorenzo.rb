@@ -529,7 +529,7 @@ module EscorialSanLorenzo
   def verde
     n = "Señor de las apuestas"
     if on?(:gimmi)
-      h(n, "¡TODO AL VERDEEEE!")
+      h(n, "¿El bicho no crece? Dale de comer, chaval. Come fichas del casino.", "Lleva cien encima y que suba de nivel. Se las traga TODAS.", "¡TODO AL VERDEEEE!")
       return
     end
     h(n, "Chaval, las apuestas son una mierda.", "O eso diría un perdedor.", "Mira, te voy a dar al Pokémon apuesta por excelencia.",

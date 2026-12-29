@@ -46,7 +46,7 @@ module EscorialVecinos
       :paso => proc { [nil, "Pide el sello al presidente, en la Calle de en medio.", "Consigue una fotocopia en el centro cultural.",
                        "Vuelve con el presidente.", "Llévaselo todo al funcionario."][cuenta(:ventanilla)] },
       :hecha => proc { cuenta(:ventanilla) >= 5 } },
-    { :nombre => "El apagón", :donde => "Plaza del Ayuntamiento", :premio => "Cordón Unión",
+    { :nombre => "El apagón", :donde => "Plaza del Ayuntamiento", :premio => "Cordón Unión y, tras ganar a Hernán, el Catálogo Rotom",
       :sale => proc { e(:apagon) }, :paso => proc { e(:rotom) ? "Díselo al chaval de la casa rosa." : "Sigue el cable hasta la casa roja de las Afueras." },
       :hecha => proc { e(:apagon_ok) } },
     { :nombre => "Sigue a la Misdreavus", :donde => "Calle de la Iglesia", :premio => "Misdreavus",
