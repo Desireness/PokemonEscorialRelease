@@ -27,3 +27,13 @@ def pbCombateAlfaAnfiteatro
   setBattleRule("battleBGM", "Battle roaming")
   return WildBattle.start_core(pkmn) == Battle::Outcome::WIN
 end
+
+# Pausa entre los combates seguidos del anfiteatro (Raúl, 30 dic 2026).
+# Cura con el Curaportátil sin gastar carga, así siempre sirve en las dos pausas.
+def pbDescansoAnfiteatro
+  return if $player.party.all? { |p| p.egg? || (p.hp == p.totalhp && p.status == :NONE && p.moves.all? { |m| m.pp == m.total_pp }) }
+  return if !pbConfirmMessage(_INTL("Tienes un momento de respiro.\n¿Usas el Curaportátil?"))
+  $player.heal_party
+  pbMEPlay("Pkmn healing")
+  pbMessage(_INTL("¡Tu equipo Pokémon se ha curado al completo!"))
+end
