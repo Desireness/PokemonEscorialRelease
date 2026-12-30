@@ -292,8 +292,8 @@ end
 module Graphics
   class << self
     alias escorial_logros_update update unless method_defined?(:escorial_logros_update)
-    def update
-      escorial_logros_update
+    def update(*args)   # el multijugador le pasa un dato
+      escorial_logros_update(*args)
       EscorialLogros::Aviso.update
     end
   end
