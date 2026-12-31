@@ -78,7 +78,7 @@ class Game_Map
         escorial_nuevo(900, m.nuevo(900, 10, 8, "Duna tienda", "Duna", "EscorialBuildeo.duna_tienda"))
       end
     end
-    if map_id == 359 && m.abierto?(:ralf)
+    if map_id == 359 && m.abierto?(:ralf) && !$game_switches[309]
       escorial_nuevo(901, m.nuevo(901, 22, 7, "Ralf hacker", "ralf2", "EscorialBuildeo.ralf_bunker"))
     end
     d = m::ESCONDIDAS[map_id]

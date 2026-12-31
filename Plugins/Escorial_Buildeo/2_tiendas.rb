@@ -48,7 +48,10 @@ module EscorialTiendas
         :STRAWBERRYSWEET,
         :GENGARITE, :ALAKAZITE, :TYRANITARITE, :SALAMENCITE, :METAGROSSITE, :GARCHOMPITE,
         :BLAZIKENITE, :SWAMPERTITE, :SCEPTILITE, :PINSIRITE, :HERACRONITE, :HOUNDOOMINITE,
-        :MAWILITE, :ABSOLITE, :LOPUNNITE, :AMPHAROSITE]
+        :MAWILITE, :ABSOLITE, :LOPUNNITE, :AMPHAROSITE,
+        :BEEDRILLITE, :PIDGEOTITE, :SLOWBRONITE, :NIDOKINGITE, :KANGASKHANITE, :AERODACTYLITE,
+        :STEELIXITE, :SABLENITE, :MEDICHAMITE, :MANECTITE, :SHARPEDONITE, :CAMERUPTITE,
+        :ALTARIANITE, :BANETTITE, :GLALITITE, :ABOMASITE, :GALLADITE, :AUDINITE, :FLOETTITE]
   # Casino: [objeto, fichas]
   PREMIOS = [[:LEFTOVERS, 20], [:LIFEORB, 30], [:CHOICEBAND, 25], [:CHOICESPECS, 25],
              [:CHOICESCARF, 25], [:ASSAULTVEST, 20], [:EVIOLITE, 20], [:TOXICORB, 8], [:FLAMEORB, 8],
@@ -69,6 +72,8 @@ module EscorialTiendas
     r = EscorialBuildeo.elige(nombre, "¿Qué querías?", ["Comprar", "Hablar", "Nada"])
     return false if r == 1
     return true if r != 0
+    # Las de la galería de arte, cuando ya se ha elegido una allí (si no, se perderían)
+    lista += EscorialVecinos::PIEDRAS_MEGA if id == :tienda3 && EscorialVecinos.cuenta(:trueque) >= 9
     stock = lista.select { |i| GameData::Item.exists?(i) }
     ya = $PokemonGlobal.escorial_buildeo
     interp = pbMapInterpreter

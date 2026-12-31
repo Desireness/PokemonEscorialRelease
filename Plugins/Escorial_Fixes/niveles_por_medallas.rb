@@ -3,7 +3,7 @@
 # Salvajes y entrenadores que se han quedado atrás suben con las medallas, hasta
 # unos 10 niveles por debajo del level cap. Nunca se baja a nadie.
 #   Medallas:  0  1   2   3   4   5   6   7+
-#   Suben a:   5  14  20  28  35  42  50  58   (con 8: 62 a 75 según la Liga)
+#   Suben a:   5  14  20  28  35  42  50  58   (con 8: 62 a 69 según la Liga; 75 tras el campeón)
 #===============================================================================
 module EscorialNiveles
   MARGEN = 10

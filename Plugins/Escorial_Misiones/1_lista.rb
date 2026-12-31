@@ -336,7 +336,49 @@ module EscorialMisiones
       :que   => "Gana al campeón.",
       :pista => "Guarda antes de entrar. Y lleva algo de Fuego, de Lucha o de Tierra.",
       :antes => "Ganaste la Liga. ¡Eres el campeón!",
-      :hecho => proc { sw(284) } }
+      :hecho => proc { sw(284) } },
+    # Postliga
+    { :donde => "Casa de Charlie",
+      :postliga => true,   # De aquí en adelante no sale si EscorialPostliga::ABIERTA es false
+      :que   => "Ve a ver a Charlie. Están todos allí.",
+      :pista => "Date una vuelta por la calle. Charlie te va a escribir.",
+      :antes => "Los del grupo te felicitaron. Raúl y Mohsin han desaparecido.",
+      :hecho => proc { sw(310) } },
+    { :donde => "Callejón del BM",
+      :que   => "Busca pistas en casa de Mohsin.",
+      :pista => "Es la casa del Callejón del BM. Mira bien los muebles.",
+      :antes => "Leíste el diario de Mohsin. Faltaban hojas.",
+      :hecho => proc { sw(311) } },
+    { :donde => "Ermita de la Virgen de Gracia",
+      :que   => "Ayuda a la Guardia Civil en la ermita.",
+      :pista => "La ermita está pasada La Herrería.",
+      :antes => "En la ermita se pegaban el Team Facha y el Team Magreb.",
+      :hecho => proc { sw(312) || sw(313) } },
+    { :donde => "Cueva de la ermita",
+      :que   => "Entra en la cueva y mira qué traman.",
+      :pista => "La puerta de la ermita que siempre estaba cerrada ya se puede cruzar.",
+      :antes => "Hita y Osama abrieron un agujero en la cueva. Trabajan juntos.",
+      :hecho => proc { sw(313) } },
+    { :donde => "Claro de la ermita",
+      :que   => "Sigue a Hita y a Osama.",
+      :pista => "Se fueron por el agujero del fondo de la cueva.",
+      :antes => "Ganaste a Oscar. Frikis, fachas y magrebíes siguen a un mismo jefe.",
+      :hecho => proc { sw(314) } },
+    { :donde => "Casa de Raúl",
+      :que   => "Busca pistas en casa de Raúl.",
+      :pista => "Está en Las dos calles. Baja al búnker y llega hasta el fondo.",
+      :antes => "La casa de Raúl estaba destrozada. Alex tampoco sabe nada de él.",
+      :hecho => proc { sw(315) } },
+    { :donde => "Las dos calles",
+      :que   => "Sal de casa de Raúl.",
+      :pista => "Alguien te va a escribir.",
+      :antes => "Alguien te ha amenazado. Y hay más ataques.",
+      :hecho => proc { sw(316) } },
+    { :donde => "Anfiteatro, Abantos, Ensanche y Plaza de Toros",
+      :que   => "Hay criminales en cuatro sitios. Continuará...",
+      :pista => "De momento no hay más.",
+      :antes => "Pusiste orden en los cuatro sitios.",
+      :hecho => proc { false } }
   ]
 
   SECUNDARIAS = [
@@ -569,8 +611,13 @@ module EscorialMisiones
   end
 
   # Paso actual de la historia (nil si ya no queda nada hecho)
+  def historia
+    return HISTORIA if EscorialPostliga.abierta?
+    return HISTORIA.take_while { |h| !h[:postliga] }
+  end
+
   def paso_historia
-    return HISTORIA.find { |h| !cumple?(h[:hecho]) }
+    return historia.find { |h| !cumple?(h[:hecho]) }
   end
 
   # [estado, misión]: :en_curso, :nueva, :hecha o :bloqueada, en ese orden

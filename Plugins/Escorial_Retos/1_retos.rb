@@ -169,7 +169,7 @@ end
   { :nombre => "El aguante de Raúl",
     :donde  => "Búnker de Raúl",
     :premio => "Parche Habilidad",
-    :sale   => proc { EscorialRetos.abierto?(:raul) },
+    :sale   => proc { EscorialRetos.abierto?(:raul) && !$game_switches[309] },   # Desaparecido en la postliga
     :paso   => proc { "Gana a Raúl. Lleva mucha paciencia." },
     :hecha  => proc { EscorialRetos.ganado?(:raul) } }
 ].each do |m|

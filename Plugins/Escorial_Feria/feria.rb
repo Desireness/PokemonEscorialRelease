@@ -18,6 +18,30 @@ module EscorialFeria
   NORMAL = MAPAS.invert
   PRIMER_EVENTO_PROPIO = 200    # los eventos de la feria van del 200 en adelante
 
+  # Llegadas que en la feria caen dentro de un puesto (el jugador se quedaba
+  # encerrado). [mapa de la feria] => { donde caía => donde se le pone }
+  LLEGADAS = {
+    229 => { [5, 9] => [4, 8] },
+    231 => { [4, 14] => [8, 14], [5, 14] => [8, 14], [6, 14] => [8, 14], [7, 14] => [8, 14],
+             [16, 14] => [19, 14], [17, 14] => [19, 14], [18, 14] => [19, 14],
+             [16, 12] => [15, 12], [12, 12] => [12, 13], [27, 11] => [28, 11] }
+  }
+
+  def self.llegada(mapa, x, y)
+    return (LLEGADAS[mapa] || {})[[x, y]] || [x, y]
+  end
+
+  # Partida guardada ya encerrado: se le saca al cargar
+  def self.rescata
+    return if !$game_map || !$game_player || !LLEGADAS[$game_map.map_id]
+    x, y = $game_player.x, $game_player.y
+    if $game_map.map_id == 231 && y == 14
+      x = 7 if x < 7
+    end
+    nuevo = llegada($game_map.map_id, x, y)
+    $game_player.moveto(nuevo[0], nuevo[1]) if nuevo != [x, y]
+  end
+
   def self.activa?
     return false if !$game_switches
     return $game_switches[PUESTA] && !$game_switches[FIN]
@@ -38,6 +62,8 @@ module EscorialFeria::Traslado
   def transfer_player(*args)
     antes = $game_map.map_id
     $game_temp.player_new_map_id = EscorialFeria.destino($game_temp.player_new_map_id)
+    $game_temp.player_new_x, $game_temp.player_new_y =
+      EscorialFeria.llegada($game_temp.player_new_map_id, $game_temp.player_new_x, $game_temp.player_new_y)
     super
     # Al salir de la feria a una calle sin música propia, que no siga sonando
     if EscorialFeria::NORMAL[antes] && !EscorialFeria::NORMAL[$game_map.map_id]
@@ -59,3 +85,5 @@ end
 
 Scene_Map.prepend(EscorialFeria::Traslado)
 Game_SelfSwitches.prepend(EscorialFeria::Interruptores)
+
+EventHandlers.add(:on_game_load, :escorial_feria_rescate, proc { EscorialFeria.rescata })

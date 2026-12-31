@@ -109,6 +109,7 @@ module EscorialBuscapelea
     return if party.empty? || trainer.party.empty?
     media_jugador = (party.sum { |p| p.level } / party.length.to_f).round
     tope = TOPE_POR_MEDALLAS[[$player.badge_count, TOPE_POR_MEDALLAS.length - 1].min]
+    tope = [tope, EscorialLevelCap.tope].min   # con las 8 medallas manda el level cap
     media_rival = (trainer.party.sum { |p| p.level } / trainer.party.length.to_f).round
     objetivo = [[media_jugador, tope].min, media_rival].max
     subida = objetivo - media_rival

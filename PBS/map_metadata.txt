@@ -2262,3 +2262,31 @@ MapPosition = 0,12,14
 Outdoor = false
 SnapEdges = true
 BattleBack = gs_casa
+#-------------------------------
+[368]   # Cueva de la ermita
+Name = Cueva de la ermita
+MapPosition = 0,4,4
+Outdoor = false
+SnapEdges = true
+ShowArea = true
+BattleBack = gs_cueva
+#-------------------------------
+[369]   # Claro de la ermita
+Name = Claro de la ermita
+MapPosition = 0,4,4
+Outdoor = true
+SnapEdges = true
+ShowArea = true
+BattleBack = gs_campo
+#-------------------------------
+[370]   # Casa de Raúl (destrozada)
+Name = Casa de Raúl
+MapPosition = 0,8,12
+ShowArea = false
+BattleBack = gs_casa
+#-------------------------------
+[371]   # Casa de Raúl: el búnker (destrozada)
+Name = Casa de Raúl: el búnker
+MapPosition = 0,8,12
+ShowArea = false
+BattleBack = gs_casa

@@ -5,13 +5,13 @@
 #             Veneno X y está solo en PBS/moves.txt
 #===============================================================================
 
-# Ursorum - Protector de la Corona: +1 Defensa y +1 Velocidad al entrar, solo la
-# primera vez de cada combate
+# Ursorum - Protector de la Corona: +1 Defensa al entrar, solo la primera vez de
+# cada combate (30 dic: Raúl pidió bajarla; antes subía también la Velocidad)
 Battle::AbilityEffects::OnSwitchIn.add(:PROTECTORCORONA,
   proc { |ability, battler, battle, switch_in|
     next if battler.abilityUsedOnce?
     battler.markAbilityUsedOnce
-    stats = [:DEFENSE, :SPEED].select { |s| battler.pbCanRaiseStatStage?(s, battler) }
+    stats = [:DEFENSE].select { |s| battler.pbCanRaiseStatStage?(s, battler) }
     next if stats.empty?
     battle.pbShowAbilitySplash(battler)
     anim = true

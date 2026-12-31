@@ -1386,7 +1386,7 @@ Description = Durante los dos primeros turnos tiene mucha más defensa.
 #-------------------------------
 [PROTECTORCORONA]
 Name = Protector de la Corona
-Description = La primera vez que entra en combate, aumenta su Defensa y su Velocidad.
+Description = La primera vez que entra en combate, aumenta su Defensa.
 #-------------------------------
 [HUIDAHABIL]
 Name = Huida Hábil

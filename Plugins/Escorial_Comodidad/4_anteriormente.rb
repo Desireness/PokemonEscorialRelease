@@ -17,7 +17,7 @@ module EscorialAnteriormente
 
   # [lo último que pasó, lo que toca]
   def textos
-    lista = EscorialMisiones::HISTORIA
+    lista = EscorialMisiones.historia
     paso  = EscorialMisiones.paso_historia
     i     = (paso) ? lista.index(paso) : lista.length
     antes = (i > 0) ? lista[i - 1][:antes] : nil

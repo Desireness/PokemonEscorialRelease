@@ -10,11 +10,13 @@ module EscorialLevelCap
 
   # Con las 8 medallas: [interruptor ya activado, tope]. Manda el primero que lo esté.
   # 280-282 Félix, Wael y Hita (orden libre), 283 Mister, 284 campeón.
-  LIGA = [[284, 100], [283, 85],
-          [278, 81],   # torneo de Abantos ganado, Liga abierta
-          [274, 80]]   # Aron derrotado
+  # Postgame poco a poco (Raúl, 31 dic: "a lo mucho súbele 1 nivel"): 80 ahora. Al
+  # meter cada parte, añadir su interruptor DELANTE: [[nuevo, 81], [284, 80], ...
+  LIGA = [[284, 80], [283, 79],
+          [278, 75],   # torneo de Abantos ganado, Liga abierta
+          [274, 74]]   # Aron derrotado
   CON_OCHO = 72
-  EN_LIGA = [280, 281, 282]   # Félix, Wael, Hita en cualquier orden: 82, 83, 84
+  EN_LIGA = [280, 281, 282]   # Félix, Wael, Hita en cualquier orden: 76, 77, 78
 
   module_function
 
@@ -24,7 +26,7 @@ module EscorialLevelCap
     return [POR_MEDALLAS[medallas], maximo].min if medallas < POR_MEDALLAS.length
     hechos = EN_LIGA.count { |sw| $game_switches && $game_switches[sw] }
     if hechos > 0 && !($game_switches[283] || $game_switches[284])
-      return [81 + hechos, maximo].min
+      return [75 + hechos, maximo].min
     end
     paso = LIGA.find { |sw, _| $game_switches && $game_switches[sw] }
     return [paso ? paso[1] : CON_OCHO, maximo].min
