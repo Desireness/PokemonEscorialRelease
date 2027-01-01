@@ -374,10 +374,20 @@ module EscorialMisiones
       :pista => "Alguien te va a escribir.",
       :antes => "Alguien te ha amenazado. Y hay más ataques.",
       :hecho => proc { sw(316) } },
-    { :donde => "Anfiteatro, Abantos, Ensanche y Plaza de Toros",
-      :que   => "Hay criminales en cuatro sitios. Continuará...",
+    { :donde => "El Ensanche",
+      :que   => "Echa al Team Magreb del Ensanche.",
+      :pista => "Desde la Calle de las Afueras, coge la calle de la derecha. Busca en la finca del fondo.",
+      :antes => "Osama y los suyos huyeron del Ensanche, pero ya han montado todas las torres.",
+      :hecho => proc { sw(317) } },
+    { :donde => "El Ensanche",
+      :que   => "Mira la torre que han montado en la finca.",
+      :pista => "Está en el huerto, con una pantalla al lado.",
+      :antes => "En la torre del Ensanche salía otro punto.",
+      :hecho => proc { sw(318) } },
+    { :donde => "Anfiteatro de La Manguilla",
+      :que   => "Ve al punto que salía en la torre. Continuará...",
       :pista => "De momento no hay más.",
-      :antes => "Pusiste orden en los cuatro sitios.",
+      :antes => "Pusiste orden en el anfiteatro.",
       :hecho => proc { false } }
   ]
 

@@ -4995,3 +4995,138 @@ Pokemon = AEGISLASH,80
 	EV = 4,252,0,252,0,0
 	Moves = KINGSSHIELD,SHADOWSNEAK,IRONHEAD,SACREDSWORD
 #-------------------------------
+# Postliga, parte 3: incursión del Ensanche
+[RECLUTAMAGREB,Marouane]
+LoseText = ...
+Pokemon = LIEPARD,76
+Pokemon = SKUNTANK,77
+#-------------------------------
+[RECLUTAMAGREB2,Ismail]
+LoseText = ...
+Pokemon = SCRAFTY,76
+Pokemon = ARBOK,77
+#-------------------------------
+[RECLUTAMAGREBF,Fatiha]
+LoseText = ...
+Pokemon = MISMAGIUS,77
+Pokemon = WEAVILE,77
+#-------------------------------
+[RECLUTAMAGREB2,Zouhair]
+LoseText = ...
+Pokemon = KROOKODILE,76
+Pokemon = WEEZING,77
+#-------------------------------
+[RECLUTAMAGREB,Khalid]
+LoseText = ...
+Pokemon = HOUNDOOM,77
+Pokemon = MUK,77
+#-------------------------------
+[RECLUTAMAGREBF,Khadija]
+LoseText = ...
+Pokemon = HONCHKROW,77
+Pokemon = CACTURNE,78
+#-------------------------------
+[RECLUTAMAGREB2,Othmane]
+LoseText = ...
+Pokemon = DRAPION,77
+Pokemon = MIGHTYENA,78
+#-------------------------------
+[RECLUTAMAGREB,Hakim]
+LoseText = ...
+Pokemon = PERSIAN,77
+Pokemon = CROBAT,78
+#-------------------------------
+[RECLUTAMAGREBF,Naima]
+LoseText = ...
+Pokemon = SPIRITOMB,78
+Pokemon = MANDIBUZZ,78
+#-------------------------------
+[RECLUTAMAGREB2,Tawfik]
+LoseText = ...
+Pokemon = TOXICROAK,78
+Pokemon = SHARPEDO,78
+#-------------------------------
+[RECLUTAMAGREB,Badr]
+LoseText = ...
+Pokemon = THIEVUL,77
+Pokemon = SNEASLER,78
+#-------------------------------
+[RECLUTAMAGREBF,Houda]
+LoseText = ...
+Pokemon = GENGAR,78
+Pokemon = ZOROARK,78
+#-------------------------------
+[OSAMA,Osama,2]
+LoseText = ¡Ahhh, tabon dyemmak!
+Pokemon = SCOLIPEDE,78
+	Item = FOCUSSASH
+	Nature = JOLLY
+	IV = 0,0,0,0,0,0
+	EV = 0,0,0,0,0,0
+	Moves = TOXICSPIKES,MEGAHORN,POISONJAB,PROTECT
+Pokemon = TOXICROAK,78
+	Item = BLACKSLUDGE
+	Nature = JOLLY
+	IV = 0,0,0,0,0,0
+	EV = 0,0,0,0,0,0
+	Moves = DRAINPUNCH,GUNKSHOT,SUCKERPUNCH,SWORDSDANCE
+Pokemon = DRAPION,78
+	Nature = JOLLY
+	IV = 0,0,0,0,0,0
+	EV = 0,0,0,0,0,0
+	Moves = KNOCKOFF,POISONJAB,EARTHQUAKE,AQUATAIL
+Pokemon = KLAWF,79
+	Nature = ADAMANT
+	IV = 0,0,0,0,0,0
+	EV = 0,0,0,0,0,0
+	Moves = STEALTHROCK,STONEEDGE,CRABHAMMER,KNOCKOFF
+Pokemon = GLIMMORA,79
+	Item = LEFTOVERS
+	Nature = TIMID
+	IV = 0,0,0,0,0,0
+	EV = 0,0,0,0,0,0
+	Moves = SPIKES,POWERGEM,SLUDGEBOMB,EARTHPOWER
+Pokemon = KROOKODILE,80
+	Item = LIFEORB
+	Nature = JOLLY
+	IV = 0,0,0,0,0,0
+	EV = 0,0,0,0,0,0
+	Moves = EARTHQUAKE,CRUNCH,STONEEDGE,CLOSECOMBAT
+#-------------------------------
+[OSAMA,Osama,102]
+LoseText = ¡Ahhh, tabon dyemmak!
+Pokemon = SCOLIPEDE,78
+	Item = FOCUSSASH
+	Nature = JOLLY
+	IV = 31,31,31,31,31,31
+	EV = 4,252,0,252,0,0
+	Moves = TOXICSPIKES,MEGAHORN,POISONJAB,PROTECT
+Pokemon = TOXICROAK,78
+	Item = BLACKSLUDGE
+	Nature = JOLLY
+	IV = 31,31,31,31,31,31
+	EV = 4,252,0,252,0,0
+	Moves = DRAINPUNCH,GUNKSHOT,SUCKERPUNCH,SWORDSDANCE
+Pokemon = DRAPION,78
+	Nature = JOLLY
+	IV = 31,31,31,31,31,31
+	EV = 4,252,0,252,0,0
+	Moves = KNOCKOFF,POISONJAB,EARTHQUAKE,AQUATAIL
+Pokemon = KLAWF,79
+	Nature = ADAMANT
+	IV = 31,31,31,31,31,31
+	EV = 4,252,0,252,0,0
+	Moves = STEALTHROCK,STONEEDGE,CRABHAMMER,KNOCKOFF
+Pokemon = GLIMMORA,79
+	Item = LEFTOVERS
+	Nature = TIMID
+	IV = 31,31,31,31,31,31
+	EV = 4,252,0,252,0,0
+	Moves = SPIKES,POWERGEM,SLUDGEBOMB,EARTHPOWER
+Pokemon = KROOKODILE,80
+	Item = LIFEORB
+	Nature = JOLLY
+	IV = 31,31,31,31,31,31
+	EV = 4,252,0,252,0,0
+	Moves = EARTHQUAKE,CRUNCH,STONEEDGE,CLOSECOMBAT
+#-------------------------------

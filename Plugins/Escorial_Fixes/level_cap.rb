@@ -10,8 +10,8 @@ module EscorialLevelCap
 
   # Con las 8 medallas: [interruptor ya activado, tope]. Manda el primero que lo esté.
   # 280-282 Félix, Wael y Hita (orden libre), 283 Mister, 284 campeón.
-  # Postgame poco a poco (Raúl, 31 dic: "a lo mucho súbele 1 nivel"): 80 ahora. Al
-  # meter cada parte, añadir su interruptor DELANTE: [[nuevo, 81], [284, 80], ...
+  # Postgame: 80, y +1 por cada incursión defendida (Raúl, 31 dic), contando cuántas
+  # y no cuáles: EscorialPostliga::INCURSIONES, en Escorial_Postliga/3_incursiones.rb
   LIGA = [[284, 80], [283, 79],
           [278, 75],   # torneo de Abantos ganado, Liga abierta
           [274, 74]]   # Aron derrotado
@@ -29,7 +29,8 @@ module EscorialLevelCap
       return [75 + hechos, maximo].min
     end
     paso = LIGA.find { |sw, _| $game_switches && $game_switches[sw] }
-    return [paso ? paso[1] : CON_OCHO, maximo].min
+    extra = ($game_switches && $game_switches[284]) ? EscorialPostliga.incursiones : 0   # +1 por incursión defendida
+    return [(paso ? paso[1] : CON_OCHO) + extra, maximo].min
   end
 
   # Experiencia con la que se llega justo al nivel del tope

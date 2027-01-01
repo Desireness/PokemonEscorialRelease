@@ -31,8 +31,14 @@ end
 # Pausa entre los combates seguidos del anfiteatro (Raúl, 30 dic 2026).
 # Cura con el Curaportátil sin gastar carga, así siempre sirve en las dos pausas.
 def pbDescansoAnfiteatro
+  pbDescansoCombate(_INTL("Tienes un momento de respiro.\n¿Usas el Curaportátil?"))
+end
+
+# Igual, para cualquier pausa entre dos combates. Sin nombrar el Curaportátil,
+# que puede no tenerse (jardín, mapa 171: entre los esbirros y Hita).
+def pbDescansoCombate(pregunta = _INTL("Tienes un momento de respiro.\n¿Curas a tu equipo?"))
   return if $player.party.all? { |p| p.egg? || (p.hp == p.totalhp && p.status == :NONE && p.moves.all? { |m| m.pp == m.total_pp }) }
-  return if !pbConfirmMessage(_INTL("Tienes un momento de respiro.\n¿Usas el Curaportátil?"))
+  return if !pbConfirmMessage(pregunta)
   $player.heal_party
   pbMEPlay("Pkmn healing")
   pbMessage(_INTL("¡Tu equipo Pokémon se ha curado al completo!"))
